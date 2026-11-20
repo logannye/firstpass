@@ -41,9 +41,20 @@ export type BlockQuestion = {
   // The explanation in the order it is read, when it is one written in
   // parts: see teachingOf. null when it is not, or when there is none.
   teaching: Teaching | null;
+  distinction?: ReviewDistinction;
   // The bank's own keys for the question's system and disciplines. null and
   // [] when the row carries none.
   system: string | null; disciplines: string[];
+};
+
+export type ReviewDistinction = {
+  finding: {
+    why: string;
+    target: { kind: 'phrase'; partIndex: number; quote: string }
+      | { kind: 'matrix'; rowLabel: string; columnIndex: number }
+      | { kind: 'figure'; figureIndex: number; region: { x: number; y: number; width: number; height: number } };
+  };
+  counterfactual: string | null;
 };
 
 export type OptionMatrix = {
@@ -236,7 +247,7 @@ export function buildBlockReview(input: {
   items: ReviewItem[];
   responses: { item_id: string; chosen: string | null; marked: boolean }[];
   activity: { item_id: string; seconds_open: number; answers: AnswerChange[] }[];
-}): BlockReview {
+}, distinctionFor?: (item: ReviewItem, question: BlockQuestion) => ReviewDistinction | undefined): BlockReview {
   const items = new Map(input.items.map((row) => [row.id, row]));
   const responses = new Map(input.responses.map((row) => [row.item_id, row]));
   // A block that was open when recording was turned on has a record that
@@ -262,7 +273,7 @@ export function buildBlockReview(input: {
     const recorded = activity.get(id);
     const seconds = recorded ? recorded.seconds_open : null;
     const letters = recorded ? lettersOf(recorded.answers, chosen) : [];
-    return {
+    const question: BlockQuestion = {
       number: index + 1,
       chosen, chosenText: text(chosen),
       answer: item.answer, answerText,
@@ -281,6 +292,9 @@ export function buildBlockReview(input: {
         ? item.disciplines.filter((key): key is string => typeof key === 'string' && key !== '')
         : [],
     };
+    const distinction = distinctionFor?.(item, question);
+    if (distinction) question.distinction = distinction;
+    return question;
   });
 
   return {

@@ -19,6 +19,7 @@
 import { pageOf } from './report';
 import { REPORTS_START, inPieces, readAll } from './report-core';
 import { approvedExplanation, approvedParts } from './explanations';
+import { reviewDistinction } from './review-findings';
 import { buildBlockReview, type BlockReview, type ReviewItem } from './block-review-core';
 
 type Db = any;
@@ -91,5 +92,5 @@ export async function loadBlockReview(db: Db, userId: string, blockId: string): 
       seconds_open: Number(row.seconds_open),
       answers: Array.isArray(row.answers) ? row.answers : [],
     })),
-  });
+  }, reviewDistinction);
 }

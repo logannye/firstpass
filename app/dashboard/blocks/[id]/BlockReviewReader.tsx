@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, type MouseEvent } from 'react';
+import { useEffect, type MouseEvent, type ReactNode } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { LocalTime } from '@/components/site/LocalTime';
@@ -67,7 +67,7 @@ function BlockSummary({ id, review }: { id: string; review: BlockReview }) {
                 <a key={filter}
                   id={index === 0 ? 'reviewBlock' : undefined}
                   autoFocus={index === 0}
-                  href={`${reviewHref(id, filter, null)}${filter === 'all' ? '' : '#question'}`}
+                  href={`${reviewHref(id, filter, null)}#question`}
                   className={index === 0 ? primary : 'inline-flex min-h-11 items-center justify-center rounded-md border border-rule px-4 py-2 text-center font-semibold text-chrome hover:bg-mist'}
                 >{label}</a>
               ))}
@@ -145,7 +145,38 @@ function Rail({ id, review, filter, shown, current }: {
   );
 }
 
-function AnswerMatrix({ matrix, chosen, answer }: { matrix: OptionMatrix; chosen: string | null; answer: string }) {
+type ReviewFinding = NonNullable<BlockQuestion['distinction']>['finding'];
+type MatrixFinding = Extract<ReviewFinding['target'], { kind: 'matrix' }>;
+
+// Native fragment navigation keeps the browser's focus, Back and copy-link
+// behaviour; the annotation is shown only while its original evidence is targeted.
+function FindingEvidence({ finding, children }: { finding: ReviewFinding; children: ReactNode }) {
+  return (
+    <section id="decisive-finding" tabIndex={-1} aria-label="Decisive finding" className="review-finding scroll-mt-5 rounded-sm">
+      <div className="finding-caption mb-3 border-l-4 border-chrome bg-mist px-4 py-3 leading-snug">
+        <h3 className="font-semibold text-chrome">Decisive finding</h3>
+        <p className="mt-1 text-ink">{finding.why}</p>
+        <a href="#review-reasoning" className={`mt-2 inline-block text-sm ${link}`}>Back to reasoning</a>
+      </div>
+      {children}
+    </section>
+  );
+}
+
+function StemParagraph({ text, finding, partIndex }: { text: string; finding?: ReviewFinding; partIndex: number }) {
+  const target = finding?.target;
+  if (!finding || target?.kind !== 'phrase' || target.partIndex !== partIndex) {
+    return <p className="whitespace-pre-line">{text}</p>;
+  }
+  const start = text.indexOf(target.quote);
+  return (
+    <FindingEvidence finding={finding}>
+      <p className="whitespace-pre-line">{text.slice(0, start)}<span data-finding-mark>{target.quote}</span>{text.slice(start + target.quote.length)}</p>
+    </FindingEvidence>
+  );
+}
+
+function AnswerMatrix({ matrix, chosen, answer, target }: { matrix: OptionMatrix; chosen: string | null; answer: string; target?: MatrixFinding }) {
   const selected = matrix.rows.find((row) => row.label === chosen);
   const correct = matrix.rows.find((row) => row.label === answer);
   const differs = matrix.headers.map((_, index) => selected && correct &&
@@ -178,7 +209,7 @@ function AnswerMatrix({ matrix, chosen, answer }: { matrix: OptionMatrix; chosen
                   {key && <span className="block text-sm text-chrome">Correct answer</span>}
                 </th>
                 {row.cells.map((cell, index) => (
-                  <td key={index} className={`border-b border-l border-rule px-3 py-2.5 align-top ${(given || key) && differs[index] ? 'bg-mist font-semibold' : ''}`}>
+                  <td key={index} data-finding-mark={target?.rowLabel === row.label && target.columnIndex === index || undefined} className={`border-b border-l border-rule px-3 py-2.5 align-top ${(given || key) && differs[index] ? 'bg-mist font-semibold' : ''}`}>
                     {cellWord(cell) === cell ? cell : <><span aria-hidden="true">{cell}</span><span className="sr-only">{cellWord(cell)}</span></>}
                   </td>
                 ))}
@@ -191,28 +222,58 @@ function AnswerMatrix({ matrix, chosen, answer }: { matrix: OptionMatrix; chosen
   );
 }
 
-function Question({ q, of, progress }: { q: BlockQuestion; of: number; progress: string | null }) {
+function Question({ q, of, progress, next, nextLabel }: {
+  q: BlockQuestion; of: number; progress: string | null; next: string | null; nextLabel: string;
+}) {
   // The bank's own names for what the question is about. A key the names do
   // not know is not printed.
   const disciplines = q.disciplines.map((key) => LABELS.disciplines[key]).filter(Boolean).join(', ');
   const about = [q.system ? LABELS.systems[q.system] : null, disciplines].filter(Boolean).join(' · ');
-  const firstRationale = progress && q.teaching ? q.teaching.given ?? q.teaching.right : null;
+  const teaching = q.teaching;
+  const rationale = teaching?.given ?? teaching?.right;
+  const finding = q.distinction?.finding;
+  const target = finding?.target;
+  const matrix = q.matrix && <AnswerMatrix matrix={q.matrix} chosen={q.chosen} answer={q.answer}
+    target={target?.kind === 'matrix' ? target : undefined} />;
   return (
     <article id={QUESTION} tabIndex={-1} aria-labelledby="question-title" className="group/question min-w-0 scroll-mt-6 break-words focus-visible:outline-none">
       {progress && <p className="mb-1 text-sm font-semibold text-chrome">{progress}</p>}
-      <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
-        <h2 id="question-title" tabIndex={-1} className="rounded-sm font-display text-2xl text-ink group-focus-visible/question:outline-2 group-focus-visible/question:outline-offset-2 group-focus-visible/question:outline-chrome">{`Question ${q.number} of ${of}`}</h2>
-        <span className={`text-sm font-semibold ${q.chosen !== null && !q.correct ? 'text-alert' : 'text-ink'}`}>{resultOf(q)}</span>
-        {q.marked && <span className="text-sm text-muted">Marked</span>}
+      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+        <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+          <h2 id="question-title" tabIndex={-1} className="rounded-sm font-display text-2xl text-ink group-focus-visible/question:outline-2 group-focus-visible/question:outline-offset-2 group-focus-visible/question:outline-chrome">{`Question ${q.number} of ${of}`}</h2>
+          <span className={`text-sm font-semibold ${q.chosen !== null && !q.correct ? 'text-alert' : 'text-ink'}`}>{resultOf(q)}</span>
+          {q.marked && <span className="text-sm text-muted">Marked</span>}
+        </div>
+        {teaching && (next
+          ? <a href={next} className={`inline-flex min-h-8 items-center text-sm ${link}`}>{nextLabel}<span aria-hidden="true" className="ml-1">→</span></a>
+          : <Link href="/dashboard" className={`inline-flex min-h-8 items-center text-sm ${link}`}>Finish this review</Link>)}
       </div>
-      {firstRationale && (
-        <section aria-label="Answer reasoning" className="mt-4 max-w-[70ch] rounded-md border border-rule bg-mist px-4 py-3 leading-relaxed text-ink">
-          <h3 className="font-semibold">
-            {firstRationale.label === q.answer ? 'Correct answer' : 'Your answer'} · {firstRationale.label}
-            {!q.matrix && `. ${firstRationale.label === q.answer ? q.answerText : q.chosenText ?? q.chosen}`}
-          </h3>
-          <p className="mt-1">{firstRationale.why}</p>
-          {q.matrix && <a href="#answer-matrix" className={`mt-2 inline-block ${link}`}>See answer matrix</a>}
+      {teaching && rationale && (
+        <section aria-label="Answer reasoning" id="review-reasoning" tabIndex={-1} className="mt-4 grid min-w-0 scroll-mt-5 rounded-md border border-rule text-ink md:grid-cols-2">
+          <div className="min-w-0 rounded-t-md border-b border-rule px-4 py-3 md:rounded-l-md md:rounded-tr-none md:border-r md:border-b-0">
+            <h3 className="font-semibold leading-snug">
+              {rationale.label === q.answer ? 'Correct answer' : 'Your answer'} · {rationale.label}
+              {!q.matrix && `. ${rationale.label === q.answer ? q.answerText : q.chosenText ?? q.chosen}`}
+            </h3>
+            <p className="mt-1.5 leading-snug">{rationale.why}</p>
+            {q.distinction?.counterfactual && (
+              <details className="mt-3 border-t border-rule pt-2">
+                <summary className="cursor-pointer text-sm font-semibold text-chrome">When would my answer be right?</summary>
+                <p className="mt-2 leading-snug">{q.distinction.counterfactual}</p>
+              </details>
+            )}
+            {q.matrix && <a href="#answer-matrix" className={`mt-2 inline-block text-sm ${link}`}>See answer matrix</a>}
+          </div>
+          <div className="min-w-0 rounded-b-md bg-mist px-4 py-3 md:rounded-r-md md:rounded-bl-none">
+            <h3 className="font-semibold leading-snug text-chrome">Teaching point</h3>
+            {q.chosen !== null && !q.correct && (
+              <p className="mt-1 text-sm font-semibold leading-snug">
+                Correct answer · {q.matrix ? `Row ${q.answer}` : `${q.answer}. ${q.answerText}`}
+              </p>
+            )}
+            <p className="mt-1.5 leading-snug">{teaching.point}</p>
+            {finding && <a href="#decisive-finding" className={`mt-2 inline-block text-sm ${link}`}>Show the decisive finding</a>}
+          </div>
         </section>
       )}
       {about && <p className="mt-2 text-sm text-muted">{about}</p>}
@@ -225,7 +286,7 @@ function Question({ q, of, progress }: { q: BlockQuestion; of: number; progress:
 
       <div className="mt-6 max-w-[70ch] space-y-3 leading-relaxed text-ink">
         {q.parts.map((part, index) => part.kind === 'text'
-          ? <p key={index} className="whitespace-pre-line">{part.text}</p>
+          ? <StemParagraph key={index} text={part.text} finding={finding} partIndex={index} />
           : part.kind === 'heading' ? <h3 key={index} className="font-semibold">{part.text}</h3>
           : part.kind === 'table' ? (
             <div key={index} className="overflow-x-auto">
@@ -257,15 +318,25 @@ function Question({ q, of, progress }: { q: BlockQuestion; of: number; progress:
               {part.caption && <figcaption className="mt-2 text-sm text-muted">{part.caption}</figcaption>}
             </figure>
           ))}
-        {q.figures.map((figure) => (
-          // A plain image: the file is the exam's own, behind the same sign-in.
-          <img key={figure.src} src={figure.src} alt={figure.alt} className="max-w-full" />
-        ))}
+        {q.figures.map((figure, index) => {
+          if (!finding || target?.kind !== 'figure' || target.figureIndex !== index) {
+            return <img key={figure.src} src={figure.src} alt={figure.alt} className="max-w-full" />;
+          }
+          const { x, y, width, height } = target.region;
+          return <FindingEvidence key={figure.src} finding={finding}>
+            <div className="relative w-fit max-w-full">
+              <img src={figure.src} alt={figure.alt} className="block max-w-full" />
+              <span aria-hidden="true" className="finding-region pointer-events-none absolute box-border rounded-sm border-2 border-chrome outline-2 outline-white"
+                style={{ left: `${x}%`, top: `${y}%`, width: `${width}%`, height: `${height}%` }} />
+            </div>
+          </FindingEvidence>;
+        })}
       </div>
 
       {/* The answer given and the correct answer, marked where they are: in
           words, with colour only beside them. */}
-      {q.matrix ? <AnswerMatrix matrix={q.matrix} chosen={q.chosen} answer={q.answer} /> : (
+      {matrix ? (finding && target?.kind === 'matrix'
+        ? <FindingEvidence finding={finding}>{matrix}</FindingEvidence> : matrix) : (
         <ul aria-label="Answer options" className="mt-6 max-w-[70ch] space-y-2 leading-relaxed text-ink">
           {q.options.map((option) => {
             const key = option.label === q.answer;
@@ -287,24 +358,18 @@ function Question({ q, of, progress }: { q: BlockQuestion; of: number; progress:
       )}
 
       {q.teaching
-        // In parts, in the order they are read (teachingOf): the point, why
-        // the answer given is not correct, why the key is, the other options.
+        // The full option-by-option reference remains below the question.
         ? (
           <section aria-label="Explanation" className="mt-8 max-w-[70ch] space-y-3 leading-relaxed text-ink">
             <h3 className="font-semibold">Explanation</h3>
-            <p>{q.teaching.point}</p>
-            {q.teaching.given && firstRationale !== q.teaching.given && (
+            {q.teaching.given && (
               <>
                 <h4 className="pt-2 font-semibold">{`Why ${q.teaching.given.label} is not correct`}</h4>
                 <p>{q.teaching.given.why}</p>
               </>
             )}
-            {firstRationale !== q.teaching.right && (
-              <>
-                <h4 className="pt-2 font-semibold">{`Why ${q.teaching.right.label} is correct`}</h4>
-                <p>{q.teaching.right.why}</p>
-              </>
-            )}
+            <h4 className="pt-2 font-semibold">{`Why ${q.teaching.right.label} is correct`}</h4>
+            <p>{q.teaching.right.why}</p>
             {q.teaching.others.length > 0 && (
               <>
                 <h4 className="pt-2 font-semibold">The other options</h4>
@@ -351,12 +416,17 @@ export function BlockReviewReader({ id, review, initialShow, initialQuestion, in
     : 'Study block | firstpass';
   useEffect(() => {
     document.title = title;
-    if (window.location.hash === '#question') {
-      const heading = document.getElementById('question-title');
-      heading?.focus({ preventScroll: true });
-      document.getElementById(QUESTION)?.scrollIntoView({ block: 'start' });
-    }
-  }, [title, show, q]);
+    if (summary) return;
+    // History links can land without a fragment. Returning to a different item
+    // with Back can restore its evidence fragment after the reader re-renders.
+    const destination = window.location.hash.slice(1) || QUESTION;
+    if (![QUESTION, 'decisive-finding', 'review-reasoning', 'answer-matrix'].includes(destination)) return;
+    const section = document.getElementById(destination);
+    if (!section) return;
+    const focus = destination === QUESTION ? document.getElementById('question-title') ?? section : section;
+    focus.focus({ preventScroll: true });
+    section.scrollIntoView({ behavior: 'instant', block: 'start' });
+  }, [title, show, q, summary]);
 
   function followQuestion(event: MouseEvent<HTMLElement>) {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
@@ -397,7 +467,7 @@ export function BlockReviewReader({ id, review, initialShow, initialQuestion, in
             {offeredFilters(review).map((filter) => (
               <li key={filter}>
                 <a
-                  href={reviewHref(id, filter, null)}
+                  href={`${reviewHref(id, filter, null)}#question`}
                   aria-current={filter === view.filter ? 'page' : undefined}
                   className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-md border px-3 text-sm font-semibold ${
                     filter === view.filter ? 'border-chrome bg-mist text-ink' : 'border-rule text-chrome hover:bg-mist'}`}
@@ -413,17 +483,18 @@ export function BlockReviewReader({ id, review, initialShow, initialQuestion, in
           <Rail id={id} review={review} filter={view.filter} shown={view.shown} current={view.current} />
           {view.current === null
             ? (
-              <div className="space-y-4">
+              <div id={QUESTION} tabIndex={-1} className="scroll-mt-6 space-y-4">
                 <p className="leading-relaxed text-muted">
                   {view.filter === 'wrong' ? 'You answered every question correctly.' :
                     view.filter === 'marked' ? 'You didn’t mark any questions in this block.' : 'No questions in this set.'}
                 </p>
-                <a href={reviewHref(id, 'all', null)} className={link}>Review all questions</a>
+                <a href={`${reviewHref(id, 'all', null)}#question`} className={link}>Review all questions</a>
               </div>
             )
             : (
               <div className="min-w-0">
-                <Question q={view.current} of={review.questions.length} progress={progress} />
+                <Question key={view.current.number} q={view.current} of={review.questions.length} progress={progress}
+                  next={next} nextLabel={view.filter === 'wrong' ? 'Next miss' : view.filter === 'marked' ? 'Next marked' : 'Next question'} />
                 <nav aria-label="Previous and next question" className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-rule pt-4">
                   {previous && <a href={previous} className={`inline-flex min-h-11 items-center ${link}`}>{setName ? `Previous ${setName.toLowerCase()} question` : `Previous: question ${view.previous!.number}`}</a>}
                   {next

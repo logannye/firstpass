@@ -27,6 +27,15 @@ body { font-family: var(--font-sans); }
   .on-chrome :focus-visible { outline-color: #fff; }
 }
 
+/* Only reveal the editorial interpretation on a learner's jump to the evidence.
+   Native fragment navigation restores the original view with Back or the return link. */
+.review-finding .finding-caption, .review-finding .finding-region { display: none; }
+.review-finding:target .finding-caption, .review-finding:target .finding-region { display: block; }
+.review-finding:target [data-finding-mark] {
+  background: #fff3af; color: var(--color-ink);
+  box-shadow: inset 0 -2px var(--color-chrome); font-weight: 600;
+}
+
 /* Long-form reading on /privacy and /terms (components/site/Legal). In the
    components layer so a utility on an element still wins. */
 @layer components {

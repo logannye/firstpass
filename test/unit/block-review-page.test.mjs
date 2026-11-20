@@ -164,7 +164,7 @@ test('the saved summary counts blanks among misses and links to each explanation
   assert.deepEqual(linksOf(actions).map((a) => [a.text, a.href]), [
     ['Review 2 missed questions', at(BLOCK_ID, '?show=wrong#question')],
     ['Review 1 marked question', at(BLOCK_ID, '?show=marked#question')],
-    ['Review all 3 questions', at(BLOCK_ID)],
+    ['Review all 3 questions', at(BLOCK_ID, '#question')],
   ]);
   const key = html.match(/<details([^>]*)>(.*?)<\/details>/s);
   assert.ok(key);
@@ -199,7 +199,7 @@ test('a perfect summary prioritizes marked questions, then all questions when no
     const html = await blockPage(world({ review }))({ view: 'summary' });
     assert.match(html, /<h1[^>]*>3 of 3 correct<\/h1>/);
     assert.deepEqual(linksOf(navOf(html, 'Review this block')).map((a) => a.href),
-      marked ? [at(BLOCK_ID, '?show=marked#question'), at(BLOCK_ID)] : [at(BLOCK_ID)]);
+      marked ? [at(BLOCK_ID, '?show=marked#question'), at(BLOCK_ID, '#question')] : [at(BLOCK_ID, '#question')]);
   }
 });
 
@@ -252,7 +252,7 @@ test('the title names the question on the page, and only a question that is on i
 // A link to a question lands on the question, not on the top of the page: on
 // a phone the rail of a long block is taller than the screen, and every Next
 // would otherwise begin with a scroll past it.
-test('a link to a question lands on the question; a link to a filter lands on the top of the page', async () => {
+test('question and filter links land on the current question', async () => {
   const w = world();
   const html = await blockPage(w)({ q: '2' });
   assert.match(html, /<article id="question"/);
@@ -261,7 +261,7 @@ test('a link to a question lands on the question; a link to a filter lands on th
   }
   assert.match(w.keys.previous, /#question$/);
   assert.match(w.keys.next, /#question$/);
-  for (const a of linksOf(navOf(html, 'Questions shown'))) assert.doesNotMatch(a.href, /#/, a.href);
+  for (const a of linksOf(navOf(html, 'Questions shown'))) assert.match(a.href, /#question$/, a.href);
 });
 
 test('the page shows one question, whole: its stem, its options, what happened and its explanation', async () => {
@@ -399,8 +399,8 @@ test('the filters are links with their counts, and the current one is named as c
     ['All (3)', 'Missed (2)', 'Marked (1)', 'Over 90 seconds (1)', 'Changed answer (1)']);
   assert.deepEqual(all.map((a) => a.current), ['page', null, null, null, null]);
   assert.deepEqual(all.map((a) => a.href), [
-    at(BLOCK_ID), at(BLOCK_ID, '?show=wrong'), at(BLOCK_ID, '?show=marked'),
-    at(BLOCK_ID, '?show=slow'), at(BLOCK_ID, '?show=changed'),
+    at(BLOCK_ID, '#question'), at(BLOCK_ID, '?show=wrong#question'), at(BLOCK_ID, '?show=marked#question'),
+    at(BLOCK_ID, '?show=slow#question'), at(BLOCK_ID, '?show=changed#question'),
   ]);
   const slow = linksOf(navOf(await page({ show: 'slow' }), 'Questions shown'));
   assert.deepEqual(slow.map((a) => a.current), [null, null, null, 'page', null]);
@@ -413,7 +413,7 @@ test('a filter with no question says so, and the rail still lists the block', as
   const w = world({ review: none });
   const html = await blockPage(w)({ show: 'marked' });
   assert.ok(html.includes('You didn’t mark any questions in this block.'));
-  assert.equal(linksOf(html).find((link) => link.text === 'Review all questions')?.href, at(BLOCK_ID));
+  assert.equal(linksOf(html).find((link) => link.text === 'Review all questions')?.href, at(BLOCK_ID, '#question'));
   assert.doesNotMatch(html, /<article|<h2/);
   assert.deepEqual(linksOf(navOf(html, 'Questions of this block')).map((a) => [a.href, a.current]),
     [[at(BLOCK_ID, '?q=1#question'), null], [at(BLOCK_ID, '?q=2#question'), null], [at(BLOCK_ID, '?q=3#question'), null]]);
@@ -583,19 +583,71 @@ const IN_PARTS = core.buildBlockReview({
     { ...ITEMS[2], parts: { ...PARTS, right: 'Why C.', wrong: { A: 'Not A.', B: 'Not B.', D: 'Not D.', E: 'Not E.' } } }],
 });
 
-test('focused review presents the applicable rationale once, ahead of the vignette', async () => {
+test('review places the tailored rationale and teaching point before the vignette and keeps the full option reference below', async () => {
   const page = blockPage(world({ review: IN_PARTS }));
   const missed = await page({ show: 'wrong' });
   assert.match(missed, />Your answer · D\. Option D</);
-  assert.equal(missed.split('>Not D.</p>').length - 1, 1);
+  assert.equal(missed.split('>Not D.</p>').length - 1, 2);
+  assert.equal(missed.split('>The point of it.</p>').length - 1, 1);
+  assert.ok(missed.indexOf('The point of it.') < missed.indexOf('Stem of q2'));
+  assert.doesNotMatch(missed, /Show the decisive finding|When would my answer be right/);
+  assert.ok(linksOf(missed).some(a => a.text.startsWith('Next miss') && a.href.endsWith('#question')));
   assert.ok(missed.indexOf('>Not D.</p>') < missed.indexOf('Stem of q2'));
   const blank = await page({ show: 'wrong', q: '3' });
   assert.match(blank, />Correct answer · C\. Option C</);
-  assert.equal(blank.split('>Why C.</p>').length - 1, 1);
+  assert.equal(blank.split('>Why C.</p>').length - 1, 2);
   const onlyMark = await page({ show: 'marked' });
   assert.match(onlyMark, />Marked question 1 of 1</);
   assert.deepEqual(linksOf(navOf(onlyMark, 'Previous and next question')).map((a) => [a.text, a.href]),
     [['Finish review', '/dashboard']]);
+});
+
+test('the teaching point identifies the key beside an attempted miss, with just the row label for a matrix', async () => {
+  const q = IN_PARTS.questions[1];
+  const panelFor = async (question) => {
+    const review = { ...IN_PARTS, questions: [IN_PARTS.questions[0], question, IN_PARTS.questions[2]] };
+    const html = await blockPage(world({ review }))({ q: '2' });
+    return html.match(/<section aria-label="Answer reasoning"[^>]*>(.*?)<\/section>/s)[1];
+  };
+  const standard = await panelFor(q);
+  assert.match(standard, />Your answer · D\. Option D</);
+  assert.match(standard, />Teaching point<\/h3>\s*<p[^>]*>Correct answer · B\. Option B<\/p>\s*<p[^>]*>The point of it\.<\/p>/);
+
+  const matrix = await panelFor({ ...q, matrix: { headers: ['Value'], rows: [{ label: 'B', cells: ['High'] }, { label: 'D', cells: ['Low'] }] } });
+  assert.match(matrix, />Correct answer · Row B</);
+  assert.match(matrix, /href="#answer-matrix"[^>]*>See answer matrix</);
+  assert.doesNotMatch(matrix, /Option B/);
+
+  for (const chosen of [null, q.answer]) {
+    const result = await panelFor({ ...q, chosen, correct: chosen === q.answer, teaching: { ...q.teaching, given: null } });
+    assert.equal(result.split('Correct answer · B. Option B').length - 1, 1);
+    assert.match(result, />Teaching point<\/h3>\s*<p[^>]*>The point of it\.<\/p>/);
+  }
+});
+
+test('an editorial finding links to the specific original evidence and only its selected comparison', async () => {
+  const base = IN_PARTS.questions[1];
+  const fixture = (target, fields = {}, counterfactual = 'The readout would need to be lower.') => {
+    const annotated = { ...base, ...fields, distinction: { finding: { target, why: 'The high readout is decisive.' }, counterfactual } };
+    return blockPage(world({ review: { ...IN_PARTS, questions: [IN_PARTS.questions[0], annotated, IN_PARTS.questions[2]] } }))({ q: '2' });
+  };
+  const phrase = await fixture({ kind: 'phrase', partIndex: 1, quote: 'second' });
+  assert.match(phrase, /href="#decisive-finding"[^>]*>Show the decisive finding</);
+  assert.match(phrase, /id="decisive-finding"[^>]*aria-label="Decisive finding"/);
+  assert.match(phrase, /Its <span data-finding-mark="true">second<\/span> paragraph/);
+  assert.match(phrase, /href="#review-reasoning"[^>]*>Back to reasoning</);
+  assert.match(phrase, /When would my answer be right\?<\/summary>.*The readout would need to be lower\./s);
+  const matrix = await fixture({ kind: 'matrix', columnIndex: 0, rowLabel: 'B' }, {
+    matrix: { headers: ['Value'], rows: [{ label: 'B', cells: ['High'] }, { label: 'D', cells: ['Low'] }] },
+  });
+  assert.match(matrix, /<td data-finding-mark="true"[^>]*>High<\/td>/);
+  assert.doesNotMatch(matrix, /<td data-finding-mark="true"[^>]*>Low<\/td>/);
+  const figure = await fixture({ kind: 'figure', figureIndex: 0, region: { x: 2, y: 4, width: 10, height: 15 } }, {
+    figures: [{ src: '/exam/img/readout.svg', alt: 'Recorded readout' }],
+  }, null);
+  assert.match(figure, /<img[^>]*alt="Recorded readout"/);
+  assert.match(figure, /left:2%;top:4%;width:10%;height:15%/);
+  assert.doesNotMatch(figure, /When would my answer be right/);
 });
 
 test('one miss can finish immediately, and a perfect block can return to all questions', async () => {
@@ -605,7 +657,7 @@ test('one miss can finish immediately, and a perfect block can return to all que
   }));
   const perfect = await pageFor(responses)({ show: 'wrong' });
   assert.match(perfect, />You answered every question correctly\.</);
-  assert.equal(linksOf(perfect).find((link) => link.text === 'Review all questions')?.href, at(BLOCK_ID));
+  assert.equal(linksOf(perfect).find((link) => link.text === 'Review all questions')?.href, at(BLOCK_ID, '#question'));
   assert.doesNotMatch(perfect, /<article|>Finish review</);
   const oneMiss = await pageFor([...responses.slice(0, 2), { ...responses[2], chosen: null }])({ show: 'wrong' });
   assert.match(oneMiss, />Missed question 1 of 1</);
@@ -634,21 +686,21 @@ const explanationOf = (html) => {
   };
 };
 
-test('an explanation in parts is shown in order: the point, why the answer given is not correct, why the key is, the other options', async () => {
+test('the detailed option reference starts with the selected distractor, then the key and other options', async () => {
   const shown = explanationOf(await blockPage(world({ review: IN_PARTS }))({ q: '2' }));
   assert.deepEqual(shown.headings, ['Explanation', 'Why D is not correct', 'Why B is correct', 'The other options']);
   assert.equal(shown.words,
-    'Explanation The point of it. Why D is not correct Not D. Why B is correct Why the key. '
+    'Explanation Why D is not correct Not D. Why B is correct Why the key. '
     + 'The other options A. Not A &lt;b&gt;x&lt;/b&gt;. C. Not C. E. Not E.');
   // The parts are shown, and the plain text written from them is not shown as well.
   assert.ok(!shown.html.includes('The plain text of it'));
   assert.doesNotMatch(shown.html, /<b>/);
 });
 
-test('with no wrong answer to explain first, the explanation is the point, the key and every other option', async () => {
+test('with no wrong answer to explain first, the option reference shows the key and every other option', async () => {
   const blank = explanationOf(await blockPage(world({ review: IN_PARTS }))({ q: '3' }));
   assert.deepEqual(blank.headings, ['Explanation', 'Why C is correct', 'The other options']);
-  assert.equal(blank.words, 'Explanation The point of it. Why C is correct Why C. The other options A. Not A. B. Not B. D. Not D. E. Not E.');
+  assert.equal(blank.words, 'Explanation Why C is correct Why C. The other options A. Not A. B. Not B. D. Not D. E. Not E.');
   // An explanation that is not in parts is shown as its paragraphs, as before.
   const plain = explanationOf(await blockPage(world({ review: IN_PARTS }))({ q: '1' }));
   assert.deepEqual(plain.headings, ['Explanation']);
