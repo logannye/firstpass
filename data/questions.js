@@ -1,4 +1,4 @@
-// A 7760-item BANK whose content mix matches the published USMLE Step 1 test
+// A 7800-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        157   2.02%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   843  10.86%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       917  11.82%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              766   9.87%  8-12
-//   Cardiovascular System                                    688   8.87%  7-11
-//   Respiratory & Renal/Urinary Systems                      994  12.81%  11-15
-//   Gastrointestinal System                                  613   7.90%  6-10
-//   Reproductive & Endocrine Systems                         1068  13.76%  12-16
-//   Multisystem Processes & Disorders                        759   9.78%  8-12
-//   Biostatistics & Epidemiology/Population Health           382   4.92%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  573   7.38%  6-9
+//   Human Development                                        157   2.01%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   847  10.86%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       923  11.83%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              770   9.87%  8-12
+//   Cardiovascular System                                    692   8.87%  7-11
+//   Respiratory & Renal/Urinary Systems                      1000  12.82%  11-15
+//   Gastrointestinal System                                  616   7.90%  6-10
+//   Reproductive & Endocrine Systems                         1074  13.77%  12-16
+//   Multisystem Processes & Disorders                        762   9.77%  8-12
+//   Biostatistics & Epidemiology/Population Health           384   4.92%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  575   7.37%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 5041  64.96%  60-70
-//   Patient Care: Diagnosis                                   1764  22.73%  20-25
-//   Communication and Interpersonal Skills                     573   7.38%  6-9
-//   Practice-based Learning & Improvement                      382   4.92%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 5066  64.95%  60-70
+//   Patient Care: Diagnosis                                   1775  22.76%  20-25
+//   Communication and Interpersonal Skills                     575   7.37%  6-9
+//   Practice-based Learning & Improvement                      384   4.92%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -118800,5 +118800,615 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Neither, postcapillary" }
     ],
     answer: "B"
+  },
+  {
+    id: "q7784",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pharmacology", "pathology"],
+    stem: "A 58-year-old woman has scaly rings and interconnected arcs across her upper chest, shoulders and outer arms, with relative sparing under her watch and clothing. She had a similar episode last summer that gradually cleared after she stopped omeprazole. Pantoprazole was started for reflux 8 weeks before this eruption. Biopsy from the active margin shows basal vacuolar change and a lymphocytic infiltrate at the dermal–epidermal junction. The earlier lesions left mild discoloration but no scars. This time, four weeks of topical antifungal therapy have failed to clear the advancing edges, and stains from the biopsied margin show no fungal elements. Serum anti-Ro antibodies are present and antihistone antibodies are absent. She has normal blood counts and urine sediment, and no proximal weakness. Which diagnosis best accounts for the two episodes?",
+    options: [
+      { label: "A", text: "Dermatomyositis" },
+      { label: "B", text: "Discoid lupus" },
+      { label: "C", text: "Polymorphous light eruption" },
+      { label: "D", text: "Porphyria cutanea tarda" },
+      { label: "E", text: "Subacute cutaneous lupus" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7785",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "nutrition"],
+    stem: "A dietitian is comparing protein portions for a patient with uric acid stones. A metabolic study will test a narrower question before changing his diet: can the postmeal serum urate response be reduced by replacing hypoxanthine with guanine, while preserving protein and total purine intake? The table shows the measured amounts in each complete serving. Other purines are negligible. The rest of the meal will be identical on every visit.\n\nCandidate protein servings\nServing | Protein (g) | Hypoxanthine (µmol) | Guanine (µmol)\nUsual serving | 22 | 220 | 80\nServing J | 22 | 100 | 200\nServing K | 22 | 80 | 120\nServing L | 22 | 260 | 40\nServing M | 30 | 100 | 200\nServing N | 22 | 220 | 180\n\nWhich serving should replace his usual portion for this comparison?",
+    stemBlocks: [{"type": "paragraph", "text": "A dietitian is comparing protein portions for a patient with uric acid stones. A metabolic study will test a narrower question before changing his diet: can the postmeal serum urate response be reduced by replacing hypoxanthine with guanine, while preserving protein and total purine intake? The table shows the measured amounts in each complete serving. Other purines are negligible. The rest of the meal will be identical on every visit."}, {"type": "table", "caption": "Candidate protein servings", "headers": ["Serving", "Protein (g)", "Hypoxanthine (µmol)", "Guanine (µmol)"], "rows": [["Usual serving", "22", "220", "80"], ["Serving J", "22", "100", "200"], ["Serving K", "22", "80", "120"], ["Serving L", "22", "260", "40"], ["Serving M", "30", "100", "200"], ["Serving N", "22", "220", "180"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which serving should replace his usual portion for this comparison?"}],
+    options: [
+      { label: "A", text: "Serving J" },
+      { label: "B", text: "Serving K" },
+      { label: "C", text: "Serving L" },
+      { label: "D", text: "Serving M" },
+      { label: "E", text: "Serving N" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7786",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A woman undergoes primary colon resection for adenocarcinoma without preoperative therapy. The photograph shows the opened specimen. Sections confirm invasion through the muscular wall. In the regional mesocolic fat, the pathologist finds a separate 4-mm focus of carcinoma with no connection to the primary tumor and no recognizable vessel wall, nerve or lymph node tissue. All 19 regional lymph nodes examined are negative. There is no peritoneal surface implant. Which combination gives the dominant gross growth pattern and the pathological regional N category?",
+    optionHeaders: ["Dominant gross pattern", "Regional category"],
+    options: [
+      { label: "A", text: "Depressed ulcer, pN0", cells: ["Depressed ulcer", "pN0"] },
+      { label: "B", text: "Depressed ulcer, pN1a", cells: ["Depressed ulcer", "pN1a"] },
+      { label: "C", text: "Depressed ulcer, pN1c", cells: ["Depressed ulcer", "pN1c"] },
+      { label: "D", text: "Exophytic mass, pN0", cells: ["Exophytic mass", "pN0"] },
+      { label: "E", text: "Exophytic mass, pN1a", cells: ["Exophytic mass", "pN1a"] },
+      { label: "F", text: "Exophytic mass, pN1c", cells: ["Exophytic mass", "pN1c"] }
+    ],
+    answer: "F",
+    media: { src: "img/q7786-specimen.jpg", alt: "An opened bowel segment has smooth pink folds on both sides of a broad, raised, tan-pink area with an irregular lobulated surface. A centimeter scale lies across the lower portion of this area." }
+  },
+  {
+    id: "q7787",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "One year after Achilles tendon repair, a runner can perform repeated heel rises on the operated leg, but the heel reaches only half the height achieved on the other leg. Calf squeeze produces plantar flexion bilaterally. With the knees flexed and the feet hanging freely, the operated ankle rests closer to neutral. Which measurement would most directly test the proposed structural explanation for the lower heel rise?",
+    options: [
+      { label: "A", text: "Calf cross-sectional area" },
+      { label: "B", text: "Maximal ankle torque" },
+      { label: "C", text: "Sural sensory amplitude" },
+      { label: "D", text: "Tendon cross-sectional area" },
+      { label: "E", text: "Tendon length on ultrasound" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7788",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A man with cirrhosis moves to a supervised residence after several episodes of confusion. When he misses a bowel movement one morning, his lactulose is increased. Staff administer every dose for the next week. His stools become watery, including overnight, and his food and fluid intake decline. He loses 3 kg and becomes inattentive with asterixis. His pulse rises from 84/min lying down to 116/min standing, creatinine rises from 0.9 to 1.6 mg/dL, and sodium rises from 137 to 150 mEq/L. Hemoglobin is unchanged, no blood is seen in his stools, and ascitic fluid contains 64 neutrophils/mm³. Which precipitant best explains the recurrence?",
+    options: [
+      { label: "A", text: "Gastrointestinal hemorrhage" },
+      { label: "B", text: "Inadequate lactulose delivery" },
+      { label: "C", text: "Spontaneous bacterial peritonitis" },
+      { label: "D", text: "Stool-associated fluid depletion" },
+      { label: "E", text: "Worsening dilutional hyponatremia" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7789",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "After resuscitation for shock, a patient has a serum creatinine of 1.80 mg/dL and a verified cumulative positive fluid balance of 7 L. His pre-resuscitation total body water was estimated at 42 L. Assume creatinine has equilibrated throughout the expanded water space. At this instant, what serum creatinine concentration would the same amount of creatinine produce in his original water volume?",
+    options: [
+      { label: "A", text: "0.30 mg/dL" },
+      { label: "B", text: "1.54 mg/dL" },
+      { label: "C", text: "1.80 mg/dL" },
+      { label: "D", text: "2.10 mg/dL" },
+      { label: "E", text: "2.16 mg/dL" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7790",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "A 27-year-old man has a day of gradually increasing posterior scrotal pain, dysuria and pyuria. Examination and ultrasonography support acute epididymitis without torsion. He recently had condomless insertive anal intercourse with a new partner. There is no urethral discharge, recent urinary instrumentation or antibiotic use. Gonorrhea and chlamydia nucleic acid tests and a urine bacterial culture are pending. Which initial regimen best addresses the organisms suggested by his exposure under US CDC guidance?",
+    options: [
+      { label: "A", text: "Ceftriaxone plus doxycycline" },
+      { label: "B", text: "Ceftriaxone plus levofloxacin" },
+      { label: "C", text: "Doxycycline alone" },
+      { label: "D", text: "Levofloxacin alone" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7791",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "A woman in the ICU has hypotension and toxin-confirmed C. difficile colitis. She is receiving vancomycin through a nasogastric tube and metronidazole intravenously. CT now shows marked ileus with inflammation extending from the cecum to the sigmoid colon. There is no perforation or mechanical obstruction. The tube is correctly positioned, and the surgical team is evaluating her. Which modification of her antimicrobial regimen best improves distal drug delivery while preserving treatment of the proximal disease?",
+    options: [
+      { label: "A", text: "Add rectal vancomycin and continue both current drugs" },
+      { label: "B", text: "Move the tube to the jejunum and continue intravenous metronidazole" },
+      { label: "C", text: "Replace intravenous metronidazole with nasogastric metronidazole" },
+      { label: "D", text: "Replace nasogastric vancomycin with intravenous vancomycin" },
+      { label: "E", text: "Replace nasogastric vancomycin with rectal vancomycin" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7792",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences"],
+    stem: "Five months after a small left internal capsule infarct, a right-handed woman can grasp a washcloth and release it into a basket with her right hand when asked. She has 25 degrees of active wrist extension and at least 15 degrees of active finger extension. Sensation and visual fields are intact, and she understands multistep tasks. At home, she uses her left hand almost exclusively for dressing and preparing food. She explains that she switched hands when her right arm could barely move and now reaches with the left without thinking. She wants to use her right hand again while working at a seated kitchen counter. The therapist finds no significant pain or contracture and judges supervised practice safe. Which approach most directly targets the mismatch between demonstrated movement and everyday use?",
+    options: [
+      { label: "A", text: "Bilateral movement training" },
+      { label: "B", text: "Compensatory one-handed training" },
+      { label: "C", text: "Constraint-induced movement therapy" },
+      { label: "D", text: "Mirror therapy" },
+      { label: "E", text: "Passive range-of-motion training" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7793",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A teenager with type 1 diabetes has fewer postmeal hypoglycemic episodes after treatment of biopsy-confirmed celiac disease. The same gluten-free test lunch now produces a higher glucose excursion with his previous insulin dose. The investigators consider two explanations, faster transfer of nutrients out of the stomach and greater absorption once glucose reaches the small intestine. They have samples from both before treatment and after mucosal recovery. They can compare a glucose analogue that shares intestinal glucose transport, undergoes negligible metabolism, and had similar systemic clearance on both visits. Each test used a fixed amount, with blood glucose and insulin held at the same concentrations. Which increase after treatment would most directly support the intestinal explanation independently of gastric emptying?",
+    options: [
+      { label: "A", text: "Early plasma analogue peak after swallowing the dose" },
+      { label: "B", text: "Gastric tracer transfer during the first half hour" },
+      { label: "C", text: "Plasma analogue exposure after intraduodenal delivery" },
+      { label: "D", text: "Plasma glucose peak after an intravenous glucose bolus" },
+      { label: "E", text: "Two-hour glucose exposure after the swallowed test lunch" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7794",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "microbiology"],
+    stem: "A 22-year-old woman with recurrent sinusitis and giardiasis receives monthly immunoglobulin for a previously unexplained antibody deficiency. Her immunologist wants to determine whether she can make antibody to an unconjugated polysaccharide. She receives pneumococcal polysaccharide and typhoid Vi polysaccharide vaccines. At two successive preinfusion troughs, her pneumococcal serotype-specific IgG rises fivefold and her Vi-specific IgG rises from 10 to 32 U/mL. Between those troughs she received the usual dose of a new immunoglobulin lot. It contained six times the prior lot’s concentration of IgG against the measured pneumococcal serotype. Tests of both lots show that the intervening infusion could add at most 1 U/mL of Vi antibody to her serum. The paired assays are reproducible. Which specificity provides evidence for antibody production by this patient that the replacement infusion cannot explain?",
+    options: [
+      { label: "A", text: "Both specificities" },
+      { label: "B", text: "Neither specificity" },
+      { label: "C", text: "Pneumococcal specificity alone" },
+      { label: "D", text: "Vi specificity alone" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7795",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "A man with acromegaly undergoes transsphenoidal resection of a pituitary adenoma. Before surgery his hands were so swollen that he could no longer remove his wedding ring. Growth hormone falls from 19 ng/mL before resection to 0.8 ng/mL the next morning. His net perioperative fluid balance was positive by only 300 mL when he left recovery. Over the next 36 hours he passes 5.1 L of urine and loses 2.3 kg. His ring slips off easily. He drinks to thirst without intense polydipsia. Serum sodium remains 139–141 mmol/L, serum glucose is 115 mg/dL, and urine collected while he is still voiding briskly has an osmolality of 430 mOsm/kg. He has received no desmopressin or diuretic. Which process best explains this early change?",
+    options: [
+      { label: "A", text: "Glucose-driven osmotic diuresis" },
+      { label: "B", text: "Loss of vasopressin secretion" },
+      { label: "C", text: "Perioperative crystalloid clearance" },
+      { label: "D", text: "Reversal of growth-hormone-mediated retention" },
+      { label: "E", text: "Vasopressin resistance" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7796",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "immunology"],
+    stem: "A woman was treated for Lyme meningoradiculitis. Her initial CSF contained 96 leukocytes/µL, 18% of which were B cells. A paired CSF–serum Borrelia antibody index was elevated. Three months later her radicular pain has improved. Lumbar puncture for a new headache shows 12 leukocytes/µL, of which 36% are B cells. CSF CXCL13 has fallen, but the specific antibody index remains positive. Relative to the first specimen, what is the current B-cell concentration and what can the persistent antibody index establish about organism viability?",
+    options: [
+      { label: "A", text: "Doubled, viability unresolved" },
+      { label: "B", text: "One eighth, viability unresolved" },
+      { label: "C", text: "One quarter, organisms viable" },
+      { label: "D", text: "One quarter, viability unresolved" },
+      { label: "E", text: "Unchanged, organisms cleared" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7797",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A woman has a persistent cheek nodule at a site treated with an injectable cosmetic product years ago. The product records are unavailable. The dermatologist also considers rupture of a small keratin-filled cyst. Excision shows a granulomatous reaction. Both released keratin and an implanted substance could provoke this response, so the appearance of the inflammatory cells alone will not settle their question. The photograph shows the sampled region. On a matching section the laboratory can focus Raman microspectroscopy within the lower-center profile, the upper-right profile, or an area that includes both. Tissue registration is verified. The operator wants a spectrum enriched for the discrete plate-like material while minimizing cellular protein from the host response. Which sampling choice best meets that goal?",
+    options: [
+      { label: "A", text: "Both profiles together" },
+      { label: "B", text: "Lower center alone" },
+      { label: "C", text: "Neither profile" },
+      { label: "D", text: "Upper right alone" }
+    ],
+    answer: "D",
+    media: { src: "img/q7797-field.jpg", alt: "High-power tissue section. At lower center, several dark round nuclei occupy the same broad pink cell profile. At upper right, a long pale tapered plate borders a white slit and does not enclose a cluster of nuclei." }
+  },
+  {
+    id: "q7798",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "pathology", "physiology"],
+    stem: "A malnourished inpatient with a sacral pressure injury begins prescribed nutrition after eight days of negligible intake. Her renal function, diuretic doses and acid–base status remain stable. She has no new organ dysfunction. The service classifies the largest fall from the prefeeding value in serum phosphorus, potassium or magnesium within five days as mild at 10–<20%, moderate at 20–30%, and severe above 30%.\n\nValues after restarting nutrition\nMeasurement | Before | Day 2 | Day 4 | Day 7\nPhosphorus (mg/dL) | 3.8 | 2.9 | 2.9 | 2.2\nPotassium (mmol/L) | 4.4 | 4.0 | 3.9 | 3.8\nMagnesium (mg/dL) | 2.1 | 2.0 | 1.55 | 1.6\n\nWhich severity is reached in the five-day window and on which sampled day is that category first demonstrated?",
+    stemBlocks: [{"type": "paragraph", "text": "A malnourished inpatient with a sacral pressure injury begins prescribed nutrition after eight days of negligible intake. Her renal function, diuretic doses and acid–base status remain stable. She has no new organ dysfunction. The service classifies the largest fall from the prefeeding value in serum phosphorus, potassium or magnesium within five days as mild at 10–<20%, moderate at 20–30%, and severe above 30%."}, {"type": "table", "caption": "Values after restarting nutrition", "headers": ["Measurement", "Before", "Day 2", "Day 4", "Day 7"], "rows": [["Phosphorus (mg/dL)", "3.8", "2.9", "2.9", "2.2"], ["Potassium (mmol/L)", "4.4", "4.0", "3.9", "3.8"], ["Magnesium (mg/dL)", "2.1", "2.0", "1.55", "1.6"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which severity is reached in the five-day window and on which sampled day is that category first demonstrated?"}],
+    options: [
+      { label: "A", text: "Mild, day 2" },
+      { label: "B", text: "Moderate, day 2" },
+      { label: "C", text: "Moderate, day 4" },
+      { label: "D", text: "Severe, day 4" },
+      { label: "E", text: "Severe, day 7" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7799",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "pathology"],
+    stem: "A man with longstanding anuric kidney failure receives scheduled hemodialysis. His family starts preparing a fruit drink to improve his appetite. Within hours of the first glass he develops persistent hiccups, restlessness and difficulty answering questions. The ingredients are star fruit and water. He has missed no dialysis, and his predialysis urea, glucose, sodium and weight are close to his usual values. Symptoms began before treatment and improve during an additional dialysis session. The family recalls milder hiccups and confusion after he ate part of the same fruit months earlier. Which mechanism most directly accounts for the episodes?",
+    options: [
+      { label: "A", text: "Dialysis disequilibrium" },
+      { label: "B", text: "Hyperglycemic hypertonicity" },
+      { label: "C", text: "New oxalate nephropathy" },
+      { label: "D", text: "Retained dietary neurotoxin" },
+      { label: "E", text: "Uremic progression" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7800",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "pharmacology"],
+    stem: "A 16-year-old with severe hemophilia A began fitusiran on March 1. He received a second 50-mg dose on May 1 and is scheduled for his usual July 1 injection. Bleeding has been well controlled. On May 24 a validated assay reports antithrombin activity of 12%. A repeat on June 10 is 18%, and his factor VIII activity remains below 1%. He has no symptoms suggesting a new clot or bleeding. His treatment protocol requires a lower dose three months after the preceding injection if any antithrombin value is below the target range of 15–35%. Which month should the lower dose begin, and which hazard is this adjustment designed to reduce?",
+    options: [
+      { label: "A", text: "August, bleeding" },
+      { label: "B", text: "August, thrombosis" },
+      { label: "C", text: "July, bleeding" },
+      { label: "D", text: "July, thrombosis" },
+      { label: "E", text: "September, bleeding" },
+      { label: "F", text: "September, thrombosis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7801",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A patient with a dual-chamber pacemaker has recurrent palpitations during rate-responsive pacing. The diagram shows one repeating cycle. Ventricular output triggers retrograde atrial activation recorded during the device’s postventricular atrial refractory period. The device delivers its next scheduled atrial output despite that activation. The atrium cannot be captured until at least 180 ms have elapsed since its actual activation. A normal capture threshold is documented after full recovery. Which marked interval measures the available atrial recovery time, and by how much would that interval have to increase for the output to reach excitable tissue?",
+    options: [
+      { label: "A", text: "J, 70 ms" },
+      { label: "B", text: "J, 80 ms" },
+      { label: "C", text: "K, 80 ms" },
+      { label: "D", text: "K, 180 ms" },
+      { label: "E", text: "L, 20 ms" },
+      { label: "F", text: "L, 80 ms" }
+    ],
+    answer: "C",
+    media: { src: "img/q7801-timing.svg", alt: "Three timing rows show ventricular output at 0 and 550 milliseconds, atrial activation at 250, and atrial output at 350. J spans 0 to 250, K spans 250 to 350, and L spans 350 to 550 milliseconds." }
+  },
+  {
+    id: "q7802",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology"],
+    stem: "A woman undergoing ovarian stimulation has six large follicles on the ultrasound the day before planned oocyte retrieval. On the morning of retrieval several follicles look smaller, and there is fluid behind the uterus. The team saves three separately collected specimens. The first comes from the posterior cul-de-sac through a path that does not enter either ovary. The second is the content of an intact ovarian follicle. The third comes from the cul-de-sac after all planned ovarian punctures. The laboratory subsequently identifies a mature oocyte in one vial. Which vial would establish that follicular release preceded ovarian instrumentation, and how many of the six follicles could that finding establish had released an oocyte?",
+    options: [
+      { label: "A", text: "First, all six" },
+      { label: "B", text: "First, at least one" },
+      { label: "C", text: "Second, at least one" },
+      { label: "D", text: "Third, all six" },
+      { label: "E", text: "Third, at least one" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7803",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A teaching conference reviews three completed apnea-test records in adults with known chronic carbon dioxide retention and no observed respiratory effort. Each has a documented stable premorbid arterial PCO₂. The US consensus gas criteria in this setting require a final PCO₂ of at least 60 mm Hg, an increase of at least 20 mm Hg over that individual’s premorbid level, and a final arterial pH below 7.30. Patient J rises from 55 to 77 mm Hg with final pH 7.32. Patient K rises from 60 to 79 mm Hg with final pH 7.25. Patient L rises from 55 to 76 mm Hg with final pH 7.28. Which records satisfy this gas component?",
+    options: [
+      { label: "A", text: "J and K" },
+      { label: "B", text: "J and L" },
+      { label: "C", text: "K and L" },
+      { label: "D", text: "K only" },
+      { label: "E", text: "L only" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7804",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A 19-year-old woman has a persistently low concentration of docosahexaenoic acid (DHA, 22:6 n-3) in membrane phospholipids. Records show regular intake of shorter-chain omega-3 fatty acids. A research laboratory studies whether her cells can make DHA from longer intermediates. Separate aliquots of her fibroblasts and control fibroblasts each receive one labeled fatty acid. Uptake of each tracer is comparable between cell lines. The graph shows the fraction of intracellular label recovered in the indicated product after the same interval. In the fatty-acid notation, the first number gives the number of carbons and the second gives the number of double bonds. Which cellular process is selectively impaired in the patient?",
+    options: [
+      { label: "A", text: "Endoplasmic reticulum desaturation" },
+      { label: "B", text: "Endoplasmic reticulum elongation" },
+      { label: "C", text: "Mitochondrial chain shortening" },
+      { label: "D", text: "Peroxisomal chain shortening" },
+      { label: "E", text: "Plasma membrane uptake" }
+    ],
+    answer: "D",
+    media: { src: "img/q7804-conversion.svg", alt: "Paired bar graph of percentage of intracellular fatty-acid tracer recovered in each indicated product. Control and patient values, respectively, are 80 and 82 for 22:5 to 24:5, 65 and 64 for 24:5 to 24:6, and 57 and 6 for 24:6 to 22:6. Each substrate and product is an n-3 fatty acid." }
+  },
+  {
+    id: "q7805",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences", "physiology"],
+    stem: "A 62-year-old man treated for depression no longer loses his place while reading or speaking. His wife remains concerned that conversations remembered that evening have vanished by the weekend. At repeated testing he and a matched comparison participant learn neutral lists to the same performance criterion. They have similar attention scores, and neither sees the lists again between assessments. Separate counterbalanced lists are used for each delay to prevent one test from refreshing the material used in the next. At 30 minutes the patient and the comparison participant each recognize 18 of 20 words in forced-choice testing. Four days after comparable learning, the patient recognizes 11 of 20 and the comparison participant recognizes 18. The same pattern recurs with unfamiliar scenes. Both report usual sleep and stable mood during the testing week. Which feature of memory best explains the residual complaint?",
+    options: [
+      { label: "A", text: "Accelerated long-term forgetting" },
+      { label: "B", text: "Decreased initial acquisition" },
+      { label: "C", text: "Impaired sustained attention" },
+      { label: "D", text: "Mood-congruent retrieval" },
+      { label: "E", text: "Reduced immediate span" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7806",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "pharmacology"],
+    stem: "A man receiving immunosuppressive treatment for confirmed pemphigus returns after disease control was documented a month ago. No intervening photographs or lesion records are available. He cannot recall which individual spots have enlarged or completely healed. The photograph shows the current facial examination. The dermatologist compares the small pale patch above the eyebrow on the viewer’s right with the site immediately beside the nasal ala lower down on that same side. Which site shows an overt break in the epidermal surface, and can this single observation establish an interval pemphigus flare?",
+    options: [
+      { label: "A", text: "Forehead patch, flare established" },
+      { label: "B", text: "Forehead patch, interval course needed" },
+      { label: "C", text: "Medial cheek, flare established" },
+      { label: "D", text: "Medial cheek, interval course needed" }
+    ],
+    answer: "D",
+    media: { src: "img/q7806-facial-field.jpg", alt: "Frontal photograph. On the viewer’s right a small pale patch above the eyebrow has a smooth surface. Lower on that side, beside the nostril, a jagged red line interrupts the pink-brown skin surface with adherent brown material at its edge." }
+  },
+  {
+    id: "q7807",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 39-year-old with heavy menstrual bleeding has platelets of 690,000/μL, hemoglobin of 13.3 g/dL, hematocrit of 42%, an erythrocyte count of 6.2 million/μL and MCV of 68 fL. Ferritin is 5 ng/mL. After treatment of the bleeding and iron deficiency, ferritin is 79 ng/mL and the MCV is 85 fL. Six weeks apart, her hematocrit is now 53% and 54%, and the platelet count remains above 600,000/μL. Oxygen saturation and volume status are normal. Erythropoietin is suppressed. A JAK2 V617F mutation is detected. Marrow is hypercellular with expansion of erythroid, granulocytic and megakaryocytic lineages. Which diagnosis was initially obscured by the iron deficiency?",
+    options: [
+      { label: "A", text: "Essential thrombocythemia" },
+      { label: "B", text: "Polycythemia vera" },
+      { label: "C", text: "Primary myelofibrosis" },
+      { label: "D", text: "Reactive thrombocytosis" },
+      { label: "E", text: "Secondary erythrocytosis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7808",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "microbiology"],
+    stem: "A patient with left lower lobe pneumonia develops pleuritic chest pain and two fluid collections. In the parasternal long-axis echocardiographic view, one narrow fluid space lies between the posterior left ventricular wall and the descending thoracic aorta. A much larger fluid space lies posterior to the aorta. The catheter tip is visualized only within the larger collection, and aspirated pus grows Streptococcus pneumoniae. Blood cultures are negative. After aspiration the larger space collapses, but the narrow space is still present. There is no hemodynamic compromise. Which infected compartment has the aspiration established?",
+    options: [
+      { label: "A", text: "Both pleura and pericardium" },
+      { label: "B", text: "Left pleural space only" },
+      { label: "C", text: "Neither pleura nor pericardium" },
+      { label: "D", text: "Pericardial sac only" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q7809",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "An 8-year-old girl with primary adrenal insufficiency is brought to the emergency department after 2 days of gastroenteritis. She has eaten very little and has vomited each dose of hydrocortisone. Before treatment, her glucose is 42 mg/dL, her insulin is appropriately suppressed, and beta-hydroxybutyrate is elevated. She receives dextrose, saline and hydrocortisone. During the hours before treatment, how did the missing cortisol response affect hepatic glucose production and fatty acid release from adipose tissue, compared with the same illness and fast with an intact cortisol response? Assume comparable concentrations of insulin, glucagon and catecholamines.",
+    optionHeaders: ["Hepatic glucose production", "Adipose fatty acid release"],
+    options: [
+      { label: "A", text: "Greater, Greater", cells: ["Greater", "Greater"] },
+      { label: "B", text: "Greater, Lower", cells: ["Greater", "Lower"] },
+      { label: "C", text: "Unchanged, Lower", cells: ["Unchanged", "Lower"] },
+      { label: "D", text: "Lower, Greater", cells: ["Lower", "Greater"] },
+      { label: "E", text: "Lower, Lower", cells: ["Lower", "Lower"] }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7810",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A hospital follows 1,000 people for readmission requiring operative treatment of a wound complication. Twenty-five unique patients have confirmed events in its own records. An outside network returns 36 additional candidate patient matches, all distinct from the 25. A validation sample from comparable outside hospitals shows that five of every six returned matches correspond to a true event in the original patient. Separately, among independently verified outside events in the original cohort, three of every four are returned as matches. Each patient contributes at most one event and all outside care is covered by these networks. Assuming the validation proportions apply, what is the estimated overall complication risk?",
+    options: [
+      { label: "A", text: "3.0%" },
+      { label: "B", text: "4.0%" },
+      { label: "C", text: "5.5%" },
+      { label: "D", text: "6.1%" },
+      { label: "E", text: "6.5%" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7811",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition"],
+    stem: "A prenatal clinic serves a community where some mills fortify salt with potassium iodate and others use potassium iodide. It is investigating a decline in the median urinary iodine concentration of pregnant residents. A field worker brings in one household salt sample that produced no color with the survey kit. The bag identifies the mill but the lot code is unreadable. The laboratory divides the salt into three portions. It retests one unchanged, adds a known amount of iodate to the second, and adds the same amount of elemental iodine as iodide to the third. The unchanged and iodide-added portions remain colorless. The iodate-added portion produces the expected strong color. Before classifying this household as having received completely unfortified salt, which measurement would most directly resolve the remaining uncertainty?",
+    options: [
+      { label: "A", text: "Iodate in the original salt" },
+      { label: "B", text: "Iodate in the spiked salt" },
+      { label: "C", text: "Iodide in the original salt" },
+      { label: "D", text: "Iodide in the spiked salt" },
+      { label: "E", text: "Urinary iodine in the resident" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7812",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences", "physiology"],
+    stem: "A 22-year-old college student previously slept five hours before morning classes but now keeps a stable eight-hour sleep schedule, confirmed by logs and actigraphy. She continues to report periods of drowsiness on long drives. The sleep clinic tests her capacity to remain awake while seated in a quiet, dim room. Four trials, each limited to 40 minutes, begin two hours apart. EEG first shows sleep at 14 minutes in the first trial and 26 minutes in the third. In the other two trials she remains awake until the technician ends the session. Which mean latency should the laboratory report for this test?",
+    options: [
+      { label: "A", text: "10 minutes" },
+      { label: "B", text: "15 minutes" },
+      { label: "C", text: "20 minutes" },
+      { label: "D", text: "25 minutes" },
+      { label: "E", text: "30 minutes" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q7813",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "behavioral-sciences"],
+    stem: "An 82-year-old long-term care resident with moderate cognitive impairment becomes inattentive and disoriented during a change in pain medication. She cannot reliably describe urgency, so the nurse who assists with toileting compares this week with her usual pattern. There is no new frequency, incontinence, discomfort with voiding, suprapubic tenderness or flank tenderness. Serial temperatures and blood pressures remain at baseline. A catheter-obtained urine specimen contains leukocytes and grows more than 100,000 CFU/mL of E coli. The same organism was cultured two months earlier while she was clinically well. She has no indwelling catheter and no urologic intervention is planned. Her attention improves markedly after hydration and reduction of a sedating medication, before any antibiotic is given. Which approach to the urine result is best supported?",
+    options: [
+      { label: "A", text: "Begin treatment for pyelonephritis" },
+      { label: "B", text: "Begin treatment for symptomatic cystitis" },
+      { label: "C", text: "Continue observation without urinary antibiotics" },
+      { label: "D", text: "Repeat cultures until urine becomes sterile" },
+      { label: "E", text: "Start prophylaxis against recurrent cystitis" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7814",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "A 31-year-old woman returns for her fourth episode of thin, malodorous vaginal discharge in nine months. The discharge coats the vaginal walls, its pH is 5.5, and microscopy again shows numerous clue cells. Gonorrhea, chlamydia and trichomonas tests are negative. Each earlier episode resolved after a full course of metronidazole. Between episodes she was symptom-free. She has had the same male partner throughout; he has no urethral symptoms. Her clinician plans to treat her current episode and discusses strategies for reducing another recurrence. Her partner is willing to attend and has no contraindication to antimicrobial treatment. Which partner strategy has been shown in a randomized trial to reduce the woman’s risk of recurrence when added to her usual treatment?",
+    options: [
+      { label: "A", text: "Concurrent oral and topical treatment" },
+      { label: "B", text: "Delayed combination therapy" },
+      { label: "C", text: "Oral treatment alone" },
+      { label: "D", text: "Topical treatment alone" },
+      { label: "E", text: "Treatment for urethritis only" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7815",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology"],
+    stem: "A woman received a single compatible red-cell unit for symptomatic anemia. The photograph shows a marked erythrocyte in a blood film drawn before transfusion. A stored specimen shows that her own red cells express the Fyᵃ antigen. The unit was Fyᵃ-negative. At follow-up the aggregate red-cell size distribution has two overlapping peaks, and the proportion under each peak changes from week to week. The blood bank confirms that no other units were given and the antigen distinction remains detectable. The laboratory can sort circulating red cells before making separate films. The hematologist wants to determine whether the morphological abnormality indicated by the arrow is less frequent among the patient’s cells. Which finding on the later film would provide the most direct evidence?",
+    options: [
+      { label: "A", text: "Fewer broadly pale-centered cells among Fyᵃ-negative cells" },
+      { label: "B", text: "Fewer broadly pale-centered cells among Fyᵃ-positive cells" },
+      { label: "C", text: "Fewer elongated cells among Fyᵃ-positive cells" },
+      { label: "D", text: "Fewer fragmented cells among Fyᵃ-positive cells" },
+      { label: "E", text: "Fewer inclusion-bearing cells among Fyᵃ-negative cells" }
+    ],
+    answer: "B",
+    media: { src: "img/q7815-field.jpg", alt: "A dark triangular pointer identifies a round violet cell near the center. A large near-white circle occupies much of that cell’s middle, leaving a colored rim. Neighboring round cells are more uniformly colored or have a smaller light center." }
+  },
+  {
+    id: "q7816",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A patient with very little jejunum and no ileum has a temporary jejunostomy. He and his dietitian are planning meals for after the remaining jejunum is joined to his colon. He already receives a separate essential-fatty-acid source. Trials of a replacement fat have shown greater improvement in total energy absorption in patients with a colon in continuity than in those without one. Human rectal absorption studies support uptake of its liberated fatty acids. Which supplement has that pattern of evidence?",
+    options: [
+      { label: "A", text: "Cholesteryl esters" },
+      { label: "B", text: "Long-chain monounsaturated triglycerides" },
+      { label: "C", text: "Long-chain omega-3 triglycerides" },
+      { label: "D", text: "Medium-chain triglycerides" },
+      { label: "E", text: "Plant sterol esters" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7817",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A woman is scheduled for excision of a squamous cell carcinoma from her left temple. Two adjacent lesions were sampled at the same visit. The biopsying dermatologist documented their positions separately at the time. The pathology service received two labeled containers and maintains the slides, but did not photograph the patient. One showed carcinoma and the other showed a benign keratosis. Both scars now look similar. The consent, scheduling record and pathology report all name the left temple; only the specimen labels distinguish the two biopsies. The surgeon’s preprocedure verification identifies the ambiguity before local anesthetic is given. The patient can point to the correct general area but is unsure which tiny scar went with which label. She asks, “Everyone agrees it was on my left temple. Can we get it done today?” What is the best response?",
+    options: [
+      { label: "A", text: "“Could you look with a mirror and choose the scar that most resembles the cancer?”" },
+      { label: "B", text: "“Let’s ask pathology to repeat its reading of the cancer slide before I mark a site.”" },
+      { label: "C", text: "“Let’s get the biopsy photograph or map and match the numbered site with you before we proceed.”" },
+      { label: "D", text: "“Let’s measure both scars and choose the one whose width matches the tissue in the pathology report.”" },
+      { label: "E", text: "“Let’s repeat the time-out using the consent, the scheduling note and the pathology report together.”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7818",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "An 11-year-old needs time-sensitive treatment for a newly diagnosed leukemia. The oncology team and parents agree that the indicated treatment should begin during this admission and that forgoing it would expose her to serious harm. She understands why she is in the hospital and wants explanations addressed to her. After hearing about the next treatment, she looks at the clinician and asks, “Are you asking me to choose whether I have to have it?” Which response most accurately preserves her role?",
+    options: [
+      { label: "A", text: "“First tell me whether you agree to the treatment, and then we’ll talk with your parents about it.”" },
+      { label: "B", text: "“Let’s ask your parents to explain their decision, and I’ll come back once they’ve answered your questions.”" },
+      { label: "C", text: "“The treatment needs to begin. Tell me what worries you, and we can choose together how to make it easier.”" },
+      { label: "D", text: "“You can decide after you have heard the same consent discussion and signed the same paperwork as your parents.”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7819",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences"],
+    stem: "At her six-week postpartum visit, a woman completes an Edinburgh Postnatal Depression Scale. Her score is 7, below the clinic’s cutoff for a positive total depression screen. She marked “hardly ever” rather than “never” on the item about thoughts of harming herself. She says the last few weeks have been harder than expected and asks whether the low score means she can go home without discussing it. Which clinical assessment takes priority before deciding on follow-up?",
+    options: [
+      { label: "A", text: "Bipolar spectrum symptoms" },
+      { label: "B", text: "Depressive episode duration" },
+      { label: "C", text: "Maternal–infant bonding" },
+      { label: "D", text: "Suicide risk and acuity" },
+      { label: "E", text: "Thyroid function" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q7820",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "During a documented influenza outbreak, a previously healthy 54-year-old man is hospitalized for hypoxemia after four days of abrupt fever, myalgias and cough. A rapid nasal influenza antigen assay from urgent care was negative. Radiography shows bilateral patchy airspace opacities. Blood and sputum studies for bacterial coinfection are under way. The inpatient molecular influenza result usually returns the next morning. He has no contraindication to oseltamivir. For the purpose of the options, deferred treatment means waiting for a positive influenza result. Which diagnostic strategy and antiviral timing best address influenza today?",
+    options: [
+      { label: "A", text: "Antigen assay, deferred treatment" },
+      { label: "B", text: "Molecular assay, deferred treatment" },
+      { label: "C", text: "Molecular assay, immediate treatment" },
+      { label: "D", text: "Serology, deferred treatment" },
+      { label: "E", text: "Serology, immediate treatment" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7821",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A man with severe bulbar dysphagia after a brainstem stroke receives nutrition and water through a gastrostomy. Nothing is given by mouth. He recently completed treatment for aspiration pneumonia. The gastrostomy has allowed him to regain weight and meet his prescribed fluid intake. His family asks how pneumonia could recur while the tube is functioning. The speech pathologist and gastroenterologist review findings obtained during the same week.\n\nRespiratory and feeding assessment\nObservation | Finding\nEndoscopic swallow assessment before any test bolus | Pooled secretions pass below the vocal folds without a cough\nGastrostomy position | In the gastric lumen\nFeeding tolerance | No regurgitation or abdominal distention\nOral examination | Retained dental plaque and material along the gums\n\nWhich intervention would most directly lower pneumonia risk from the route demonstrated in this assessment?",
+    stemBlocks: [{"type": "paragraph", "text": "A man with severe bulbar dysphagia after a brainstem stroke receives nutrition and water through a gastrostomy. Nothing is given by mouth. He recently completed treatment for aspiration pneumonia. The gastrostomy has allowed him to regain weight and meet his prescribed fluid intake. His family asks how pneumonia could recur while the tube is functioning. The speech pathologist and gastroenterologist review findings obtained during the same week."}, {"type": "table", "caption": "Respiratory and feeding assessment", "headers": ["Observation", "Finding"], "rows": [["Endoscopic swallow assessment before any test bolus", "Pooled secretions pass below the vocal folds without a cough"], ["Gastrostomy position", "In the gastric lumen"], ["Feeding tolerance", "No regurgitation or abdominal distention"], ["Oral examination", "Retained dental plaque and material along the gums"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which intervention would most directly lower pneumonia risk from the route demonstrated in this assessment?"}],
+    options: [
+      { label: "A", text: "Assisted oral hygiene" },
+      { label: "B", text: "Continuous gastric feeding" },
+      { label: "C", text: "Jejunal feeding access" },
+      { label: "D", text: "Prokinetic therapy" },
+      { label: "E", text: "Thicker oral liquids" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q7822",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "Investigators estimate the association between prior participation in a home rehabilitation program and recovery of walking independence. A record linkage study of all eligible patients provides the probabilities that a patient both responds to the follow-up invitation and has a retrievable program record. Participation in rehabilitation precedes assessment of recovery. A team member worries that the likelihood of recovering and the likelihood of program exposure both predict which records reach the final data set. The analysis keeps only patients meeting both conditions. Within each of the four groups, inclusion is otherwise unrelated to patient characteristics. Assume large numbers, positive counts in every group, and no measurement error.\n\nProbability of inclusion in the analysis\nPrior program | Recovered | Did not recover\nParticipated | 80% | 40%\nDid not participate | 40% | 20%\n\nWhich measure of association calculated from the selected counts equals the same measure in the entire eligible population for any underlying positive cell counts?",
+    stemBlocks: [{"type": "paragraph", "text": "Investigators estimate the association between prior participation in a home rehabilitation program and recovery of walking independence. A record linkage study of all eligible patients provides the probabilities that a patient both responds to the follow-up invitation and has a retrievable program record. Participation in rehabilitation precedes assessment of recovery. A team member worries that the likelihood of recovering and the likelihood of program exposure both predict which records reach the final data set. The analysis keeps only patients meeting both conditions. Within each of the four groups, inclusion is otherwise unrelated to patient characteristics. Assume large numbers, positive counts in every group, and no measurement error."}, {"type": "table", "caption": "Probability of inclusion in the analysis", "headers": ["Prior program", "Recovered", "Did not recover"], "rows": [["Participated", "80%", "40%"], ["Did not participate", "40%", "20%"]], "rowHeaders": true}, {"type": "paragraph", "text": "Which measure of association calculated from the selected counts equals the same measure in the entire eligible population for any underlying positive cell counts?"}],
+    options: [
+      { label: "A", text: "Absolute risk difference" },
+      { label: "B", text: "Exposure prevalence ratio in recovered and unrecovered patients" },
+      { label: "C", text: "Odds ratio" },
+      { label: "D", text: "Population attributable fraction" },
+      { label: "E", text: "Risk ratio" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q7823",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology"],
+    stem: "A 69-year-old man is admitted for monitored dofetilide initiation for symptomatic atrial fibrillation. After his loop diuretic is adjusted, potassium and magnesium are both corrected to normal. His measured renal function and baseline QTc now meet the initiation criteria. The pharmacist reviews proposed outpatient agents for his hypertension. Which diuretic remains specifically contraindicated with dofetilide under its US prescribing information because coadministration increases dofetilide exposure and amplifies QT prolongation?",
+    options: [
+      { label: "A", text: "Bumetanide" },
+      { label: "B", text: "Eplerenone" },
+      { label: "C", text: "Ethacrynic acid" },
+      { label: "D", text: "Furosemide" },
+      { label: "E", text: "Hydrochlorothiazide" },
+      { label: "F", text: "Torsemide" }
+    ],
+    answer: "E"
   }
 ];
