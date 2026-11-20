@@ -1,4 +1,4 @@
-// A 6480-item BANK whose content mix matches the published USMLE Step 1 test
+// A 6520-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -11,23 +11,23 @@
 // planned system and physician task and the cumulative published ranges.
 //
 //   System                                                    n       %  range
-//   Human Development                                        128   1.98%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   702  10.83%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       766  11.82%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              639   9.86%  8-12
-//   Cardiovascular System                                    575   8.87%  7-11
-//   Respiratory & Renal/Urinary Systems                      830  12.81%  11-15
-//   Gastrointestinal System                                  511   7.89%  6-10
-//   Reproductive & Endocrine Systems                         893  13.78%  12-16
-//   Multisystem Processes & Disorders                        639   9.86%  8-12
-//   Biostatistics & Epidemiology/Population Health           319   4.92%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  478   7.38%  6-9
+//   Human Development                                        128   1.96%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   707  10.84%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       770  11.81%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              643   9.86%  8-12
+//   Cardiovascular System                                    579   8.88%  7-11
+//   Respiratory & Renal/Urinary Systems                      835  12.81%  11-15
+//   Gastrointestinal System                                  514   7.88%  6-10
+//   Reproductive & Endocrine Systems                         899  13.79%  12-16
+//   Multisystem Processes & Disorders                        642   9.85%  8-12
+//   Biostatistics & Epidemiology/Population Health           322   4.94%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  481   7.38%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 4219  65.11%  60-70
-//   Patient Care: Diagnosis                                   1464  22.59%  20-25
-//   Communication and Interpersonal Skills                     478   7.38%  6-9
-//   Practice-based Learning & Improvement                      319   4.92%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 4245  65.11%  60-70
+//   Patient Care: Diagnosis                                   1472  22.58%  20-25
+//   Communication and Interpersonal Skills                     481   7.38%  6-9
+//   Practice-based Learning & Improvement                      322   4.94%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -99255,5 +99255,620 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Subperiosteal bone resorption" }
     ],
     answer: "C"
+  },
+  {
+    id: "q6504",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 31-year-old woman has had itching for 3 weeks. Two excoriated patches on her lower back have appeared since the itching began. The photograph shows the lesions that appeared first. Which specimen and finding would most specifically confirm the cause suggested by the distribution of these lesions?",
+    options: [
+      { label: "A", text: "Follicular contents showing elongated mites" },
+      { label: "B", text: "Hair carrying a firmly attached nit" },
+      { label: "C", text: "Purulent material containing gram-positive cocci" },
+      { label: "D", text: "Scale from an advancing edge with septate hyphae" },
+      { label: "E", text: "Superficial scraping containing an arthropod egg" }
+    ],
+    answer: "E",
+    media: { src: "img/q6504-web.jpg", alt: "A close view between two fingers shows several small raised lesions in and beside the web. Other areas have surface scale." }
+  },
+  {
+    id: "q6505",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A healthy volunteer eats two meals on different mornings. They provide equal energy, calcium, and protein, but one contains additional readily absorbed phosphate. Before either meal, the plasma concentration of free calcium and the circulating parathyroid hormone concentration are identical. Only after the phosphate-rich meal does the free fraction fall below its starting value. Parathyroid hormone then rises, and the fractional excretion of phosphate subsequently increases. The next morning the fasting calcium and hormone values are again the same. Albumin, blood pH, and kidney filtration are stable throughout both visits. The investigators propose that reduced stimulation of a chief-cell surface receptor explains the difference between hormone curves. They design a repeat crossover to test whether this mechanism is necessary. Which variable should they hold at its baseline value throughout both meals?",
+    options: [
+      { label: "A", text: "Albumin concentration" },
+      { label: "B", text: "Fasting PTH alone" },
+      { label: "C", text: "Ionized calcium" },
+      { label: "D", text: "Next-morning total calcium" },
+      { label: "E", text: "Urinary phosphate excretion" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6506",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "An adolescent develops urinary retention, pain down both legs, and reduced perineal sensation during a growth spurt. MRI shows that the conus ends at L4. A short, thick fatty strand extends from its tip to the lower sacral canal. The cauda equina roots are individually visible and no mass compresses them. Which structure is most directly responsible for traction on the cord?",
+    options: [
+      { label: "A", text: "Anterior longitudinal ligament" },
+      { label: "B", text: "Denticulate ligament" },
+      { label: "C", text: "Filum terminale" },
+      { label: "D", text: "Ligamentum flavum" },
+      { label: "E", text: "Posterior longitudinal ligament" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6507",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 59-year-old woman undergoes removal of a unilateral aldosterone-producing adrenal adenoma. Before surgery she had resistant hypertension, low renin, and potassium of 2.8 mEq/L. Potassium supplements and spironolactone are discontinued. Three weeks later she reports muscle weakness. Repeated samples show potassium of 5.9 and 6.0 mEq/L without hemolysis. Creatinine is near baseline. She is not taking a renin-angiotensin inhibitor, heparin, or an anti-inflammatory drug. At the time of hyperkalemia her plasma renin activity is above the laboratory's upright reference interval, yet aldosterone is low. Cortisol rises appropriately during an ACTH stimulation test. Which diagnosis best integrates the new findings?",
+    options: [
+      { label: "A", text: "Central cortisol deficiency" },
+      { label: "B", text: "Hyporeninemic hypoaldosteronism" },
+      { label: "C", text: "Mineralocorticoid receptor resistance" },
+      { label: "D", text: "Persistent primary aldosteronism" },
+      { label: "E", text: "Postoperative zona glomerulosa insufficiency" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6508",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "Hysteroscopy for recurrent pregnancy loss shows two upper endometrial channels separated by tissue. Each contains a tubal ostium. The examination was performed entirely inside the uterine cavity. To distinguish a septate uterus from a bicornuate uterus, which feature should a coronal three-dimensional ultrasound image show most clearly?",
+    options: [
+      { label: "A", text: "Cervical mucosal folds" },
+      { label: "B", text: "Endometrial thickness" },
+      { label: "C", text: "External fundal contour" },
+      { label: "D", text: "Ovarian follicle count" },
+      { label: "E", text: "Patency of both tubes" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6509",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A patient with a Billroth II gastrojejunostomy has burning epigastric discomfort despite acid suppression. During a fasting study a tracer injected into a peripheral vein is taken up by the liver and excreted into bile. Serial images show tracer first in the bile ducts, then in the duodenum and proximal jejunal limb, and finally in the gastric remnant. No tracer was swallowed, and no fistula is visible. Which process explains its arrival in the stomach?",
+    options: [
+      { label: "A", text: "Antegrade gastric emptying" },
+      { label: "B", text: "Enterogastric reflux" },
+      { label: "C", text: "Gastric acid secretion" },
+      { label: "D", text: "Gastroesophageal reflux" },
+      { label: "E", text: "Portal venous reflux" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6510",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "microbiology"],
+    stem: "An 8-year-old boy recovering from influenza B awakens with pain in both calves and walks on his toes. His calves are tender. Hip and knee strength, patellar and Achilles reflexes, and sensation are normal. Creatine kinase is 2300 U/L. There is no dark urine or kidney injury. Three days later he walks normally. Which diagnosis best explains this course?",
+    options: [
+      { label: "A", text: "Acute inflammatory demyelinating polyneuropathy" },
+      { label: "B", text: "Benign acute childhood myositis" },
+      { label: "C", text: "Duchenne muscular dystrophy" },
+      { label: "D", text: "Juvenile dermatomyositis" },
+      { label: "E", text: "Septic arthritis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6511",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: ["behavioral-sciences"],
+    stem: "Two screening strategies are evaluated in the same population. Each detects 50 true cases and sends 100 people without disease for an unnecessary biopsy. The investigators expect a 1% risk of major bleeding per biopsy for patients at standard risk and a 10% risk for those at high risk.\n\nFalse-positive referrals for biopsy\nStrategy | Standard bleeding risk | High bleeding risk\nA | 90 | 10\nB | 40 | 60\n\nHow many fewer major bleeds from unnecessary biopsies are expected with strategy A than with strategy B?",
+    stemBlocks: [{"type": "paragraph", "text": "Two screening strategies are evaluated in the same population. Each detects 50 true cases and sends 100 people without disease for an unnecessary biopsy. The investigators expect a 1% risk of major bleeding per biopsy for patients at standard risk and a 10% risk for those at high risk."}, {"type": "table", "caption": "False-positive referrals for biopsy", "headers": ["Strategy", "Standard bleeding risk", "High bleeding risk"], "rows": [["A", "90", "10"], ["B", "40", "60"]], "rowHeaders": true}, {"type": "paragraph", "text": "How many fewer major bleeds from unnecessary biopsies are expected with strategy A than with strategy B?"}],
+    options: [
+      { label: "A", text: "0" },
+      { label: "B", text: "1.9" },
+      { label: "C", text: "4.5" },
+      { label: "D", text: "5.0" },
+      { label: "E", text: "6.4" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6512",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "Three days after an uncomplicated left carotid endarterectomy for severe longstanding stenosis, a 69-year-old woman develops a throbbing left-sided headache and a focal seizure involving the right hand. Blood pressure is 202/104 mm Hg. She had initially awakened normally and had no new neurologic deficit on the first postoperative day. Duplex ultrasound shows a widely patent repair. MRI after the seizure shows vasogenic edema in the left hemisphere without restricted diffusion or intracranial hemorrhage. Perfusion measured before the seizure, when the headache began, was more than twice its preoperative value in the previously underperfused left middle cerebral territory. Perfusion in the right hemisphere has changed little. Which complication best explains the presentation?",
+    options: [
+      { label: "A", text: "Carotid rethrombosis" },
+      { label: "B", text: "Cerebral hyperperfusion syndrome" },
+      { label: "C", text: "Distal embolic infarction" },
+      { label: "D", text: "Subarachnoid hemorrhage" },
+      { label: "E", text: "Watershed infarction" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6513",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A woman hospitalized with septic shock develops oozing around two venous catheters. D-dimer has risen markedly. She has received no plasma or fibrinogen concentrate and is not taking an anticoagulant. Her albumin and hematocrit are nearly unchanged. Serial measurements are shown.\n\nCoagulation studies\nMeasurement | At admission | 18 hours later\nPlatelet count (/μL) | 210,000 | 64,000\nProthrombin time (s) | 13 | 22\nFibrinogen (mg/dL; reference 200–400) | 710 | 280\n\nA trainee believes the current fibrinogen concentration excludes consumption. Which property best reconciles that result with the other findings?",
+    stemBlocks: [{"type": "paragraph", "text": "A woman hospitalized with septic shock develops oozing around two venous catheters. D-dimer has risen markedly. She has received no plasma or fibrinogen concentrate and is not taking an anticoagulant. Her albumin and hematocrit are nearly unchanged. Serial measurements are shown."}, {"type": "table", "caption": "Coagulation studies", "headers": ["Measurement", "At admission", "18 hours later"], "rows": [["Platelet count (/μL)", "210,000", "64,000"], ["Prothrombin time (s)", "13", "22"], ["Fibrinogen (mg/dL; reference 200–400)", "710", "280"]], "rowHeaders": true}, {"type": "paragraph", "text": "A trainee believes the current fibrinogen concentration excludes consumption. Which property best reconciles that result with the other findings?"}],
+    options: [
+      { label: "A", text: "Binding of fibrinogen by albumin" },
+      { label: "B", text: "Inflammation-induced hepatic synthesis" },
+      { label: "C", text: "Platelet release of tissue factor" },
+      { label: "D", text: "Reduced intrinsic factor activity alone" },
+      { label: "E", text: "Urinary excretion of fibrin degradation products" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6514",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "physiology"],
+    stem: "A 29-year-old woman comes to the emergency department because of vomiting and rapid breathing. She delivered a healthy infant 10 weeks ago and breastfeeds exclusively. She recently began working overnight shifts and often eats only eggs and cheese before work. During the past two days, nausea has limited her food intake, but she has continued to express milk at each feeding. Pregnancy testing is negative. Serum glucose is 53 mg/dL, bicarbonate is 10 mEq/L, and the anion gap is 24 mEq/L. Serum beta-hydroxybutyrate is markedly increased. Lactate, creatinine, and the serum osmolal gap are normal. She takes no medications and does not drink alcohol. Her glucose and acid-base status normalize with carbohydrate replacement. Which ongoing process accounts for an additional glucose requirement in this patient compared with a nonlactating adult with the same dietary intake?",
+    options: [
+      { label: "A", text: "Adipose lipolysis" },
+      { label: "B", text: "Hepatic glycogenolysis" },
+      { label: "C", text: "Mammary lactose synthesis" },
+      { label: "D", text: "Muscle glycogenolysis" },
+      { label: "E", text: "Renal gluconeogenesis" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6515",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "microbiology"],
+    stem: "A 36-year-old woman with profuse diarrhea has a normal-anion-gap metabolic acidosis. A urine pH of 8.1 prompts evaluation for a renal acidification defect. The original specimen stood unrefrigerated overnight. A second specimen has a pH of 4.9 immediately after voiding. In a sealed aliquot kept at room temperature, the pH and ammonium concentration increase overnight. Which process most likely caused the alkaline result?",
+    options: [
+      { label: "A", text: "Bicarbonate wasting" },
+      { label: "B", text: "Carbon dioxide escape" },
+      { label: "C", text: "Impaired distal acidification" },
+      { label: "D", text: "Reduced ammoniagenesis" },
+      { label: "E", text: "Urea hydrolysis" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6516",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["histology-cell-biology", "pathology"],
+    stem: "A 58-year-old man reports blurred central vision. His fundus photograph is shown. Which retinal layer accounts for the arrangement of the pale deposits to the left of the optic disc?",
+    options: [
+      { label: "A", text: "Ganglion cell layer" },
+      { label: "B", text: "Inner nuclear layer" },
+      { label: "C", text: "Inner plexiform layer" },
+      { label: "D", text: "Nerve fiber layer" },
+      { label: "E", text: "Outer nuclear layer" },
+      { label: "F", text: "Outer plexiform layer" }
+    ],
+    answer: "F",
+    media: { src: "img/q6516-retina.jpg", alt: "Fundus photograph with branching red vessels converging on a pale disc to the right. Left and slightly below the disc is a darker central area. Small yellow-white flecks around this area form short lines extending outward in several directions." }
+  },
+  {
+    id: "q6517",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "Participants consume an equal number of osmoles of two sugar alcohols on separate mornings. After lactitol, several participants have lower abdominal cramping and a sustained rise in breath hydrogen. After erythritol, breath hydrogen remains near baseline and little cramping occurs. Nearly 90% of the ingested erythritol is recovered unchanged in a timed urine collection. Renal function and intestinal transit are similar on both days. Which property of erythritol best explains this combination?",
+    options: [
+      { label: "A", text: "Accelerated hepatic oxidation" },
+      { label: "B", text: "Extensive precolonic absorption" },
+      { label: "C", text: "Increased bacterial fermentation" },
+      { label: "D", text: "Increased intestinal secretion" },
+      { label: "E", text: "Rapid brush-border hydrolysis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6518",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 68-year-old man catches his foot on a step and forcibly plantarflexes his ankle. The foot now slaps the floor. He can dorsiflex weakly by extending his toes. During attempted dorsiflexion with inversion, the anteromedial leg muscle contracts, but the tendon normally palpable across the front of the ankle toward the medial midfoot does not tighten. Which tendon has most likely ruptured?",
+    options: [
+      { label: "A", text: "Extensor digitorum longus" },
+      { label: "B", text: "Extensor hallucis longus" },
+      { label: "C", text: "Fibularis brevis" },
+      { label: "D", text: "Fibularis longus" },
+      { label: "E", text: "Tibialis anterior" },
+      { label: "F", text: "Tibialis posterior" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q6519",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "Three days after a myocardial infarction, a 74-year-old man develops hypotension and a new loud holosystolic murmur. An echocardiogram shows blood passing through a ventricular septal defect from left to right. The team obtains simultaneous blood samples to evaluate systemic oxygen extraction. Blood returning from the systemic veins is fully mixed in the right atrium. There is no shunting at the atrial level, no supplemental circulatory support, and no change in hemoglobin concentration between sampling sites. Arterial saturation is 96%, right atrial saturation is 48%, right ventricular saturation is 75%, and pulmonary arterial saturation is 76%. Dissolved oxygen contributes negligibly to oxygen content in this patient. A trainee proposes using the pulmonary arterial catheter result as the sample of blood that has just returned from the systemic tissues. What percentage of the oxygen delivered to those tissues was extracted?",
+    stemBlocks: [{"type": "paragraph", "text": "Three days after a myocardial infarction, a 74-year-old man develops hypotension and a new loud holosystolic murmur. An echocardiogram shows blood passing through a ventricular septal defect from left to right. The team obtains simultaneous blood samples to evaluate systemic oxygen extraction. Blood returning from the systemic veins is fully mixed in the right atrium. There is no shunting at the atrial level, no supplemental circulatory support, and no change in hemoglobin concentration between sampling sites."}, {"type": "table", "headers": ["Sampling site", "Oxygen saturation"], "rows": [["Systemic artery", "96%"], ["Right atrium", "48%"], ["Right ventricle", "75%"], ["Pulmonary artery", "76%"]], "rowHeaders": true}, {"type": "paragraph", "text": "Dissolved oxygen contributes negligibly to oxygen content in this patient. A trainee proposes using the pulmonary arterial catheter result as the sample of blood that has just returned from the systemic tissues. What percentage of the oxygen delivered to those tissues was extracted?"}],
+    options: [
+      { label: "A", text: "20%" },
+      { label: "B", text: "25%" },
+      { label: "C", text: "40%" },
+      { label: "D", text: "50%" },
+      { label: "E", text: "75%" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6520",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences", "genetics"],
+    stem: "A woman at 14 weeks' gestation reads her cell-free DNA screening report. The laboratory could not report a result because the proportion of placental DNA was too low. She says, “They didn't find an extra chromosome. Can I tell my family that the screen was normal?” Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“It didn't give an answer. This can occur more often with chromosome conditions. We can discuss genetic counseling, detailed ultrasound, and diagnostic testing.”" },
+      { label: "B", text: "“It is reassuring that no extra chromosome was listed. You can share that news and decide whether to repeat the blood test later.”" },
+      { label: "C", text: "“Low placental DNA usually means an extra chromosome is present. We should plan on that explanation as we arrange an ultrasound for you.”" },
+      { label: "D", text: "“The sample didn't work, so it leaves your risk exactly where it was before testing. We can continue with your routine appointments.”" },
+      { label: "E", text: "“Your next step is to repeat the blood test until it gives an answer. Then we can decide whether counseling or diagnostic testing is appropriate.”" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q6521",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology"],
+    stem: "An 11-year-old girl has recurrent ankle swelling and loose stools. Serum albumin and IgG concentrations are low. Urinalysis is negative for protein, and liver synthetic function is normal. Seven days after a vaccine booster, her blood contains an increased number of plasmablasts secreting IgG against the vaccine antigen. Her serum antibody titer initially rises and then declines much faster than in other children receiving the same booster. In a separate study, she receives a small amount of distinguishable, preformed human IgG against an antigen to which she has never been exposed. This antibody also disappears unusually rapidly from her blood. Its intact heavy and light chains can be recovered together in her intestinal fluid. A small-bowel biopsy shows dilated villous lymphatics. Which process best explains the rapid fall in her serum vaccine antibody?",
+    options: [
+      { label: "A", text: "Defective class switching" },
+      { label: "B", text: "Enteric protein loss" },
+      { label: "C", text: "Impaired affinity maturation" },
+      { label: "D", text: "Reduced memory-cell activation" },
+      { label: "E", text: "Renal protein loss" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6522",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 9-year-old child has several weeks of intermittent palpitations. Ambulatory monitoring captures a change from sinus rhythm to a regular narrow-complex tachycardia. The P waves during tachycardia have a different shape from the sinus P waves. The first eight atrial cycle lengths shorten progressively from 560 to 320 ms. Before sinus rhythm resumes, the atrial rate gradually slows. During one episode, several P waves fail to conduct to the ventricles while the abnormal atrial rhythm continues undisturbed. Which mechanism best explains these findings?",
+    options: [
+      { label: "A", text: "Accessory-pathway reentry" },
+      { label: "B", text: "Enhanced atrial automaticity" },
+      { label: "C", text: "Enhanced sinus automaticity" },
+      { label: "D", text: "Multifocal atrial firing" },
+      { label: "E", text: "Reentry around the tricuspid annulus" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6523",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "nutrition"],
+    stem: "Investigators test whether doubling an oral dose of rivaroxaban doubles systemic exposure. The same adults receive 10-mg and 20-mg tablets on separate days, in random order, once after an overnight fast and once with a standardized meal. Each study day is separated by a sufficient washout. A distinguishable intravenous microdose given at each visit confirms that systemic clearance is unchanged across conditions. The area under the plasma concentration-time curve in arbitrary units is 100 after 10 mg fasting, 102 after 10 mg fed, 130 after 20 mg fasting, and 198 after 20 mg fed. The anticoagulant effect at a given plasma concentration is the same at both doses. At each tablet dose, what is the approximate ratio of oral bioavailability with food to oral bioavailability fasting?",
+    stemBlocks: [{"type": "paragraph", "text": "Investigators test whether doubling an oral dose of rivaroxaban doubles systemic exposure. The same adults receive 10-mg and 20-mg tablets on separate days, in random order, once after an overnight fast and once with a standardized meal. Each study day is separated by a sufficient washout. A distinguishable intravenous microdose given at each visit confirms that systemic clearance is unchanged across conditions."}, {"type": "table", "headers": ["Tablet dose", "AUC fasting (arbitrary units)", "AUC fed (arbitrary units)"], "rows": [["10 mg", "100", "102"], ["20 mg", "130", "198"]], "rowHeaders": true}, {"type": "paragraph", "text": "The anticoagulant effect at a given plasma concentration is the same at both doses. At each tablet dose, what is the approximate ratio of oral bioavailability with food to oral bioavailability fasting?"}],
+    optionHeaders: ["10-mg tablet", "20-mg tablet"],
+    options: [
+      { label: "A", text: "0.67, 0.67", cells: ["0.67", "0.67"] },
+      { label: "B", text: "0.67, 1.0", cells: ["0.67", "1.0"] },
+      { label: "C", text: "1.0, 0.67", cells: ["1.0", "0.67"] },
+      { label: "D", text: "1.0, 1.5", cells: ["1.0", "1.5"] },
+      { label: "E", text: "1.5, 1.0", cells: ["1.5", "1.0"] },
+      { label: "F", text: "1.5, 1.5", cells: ["1.5", "1.5"] }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6524",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "A 72-year-old man in the emergency department with acute urinary retention has a smooth midline mass above the pubic symphysis. Ultrasound shows the distended bladder closely apposed to the deep surface of the lower anterior abdominal wall. With bladder emptying, this area of contact shrinks. Which structure is elevated by filling to create the larger area of direct extraperitoneal contact?",
+    options: [
+      { label: "A", text: "Anterior longitudinal ligament" },
+      { label: "B", text: "Anterior peritoneal reflection" },
+      { label: "C", text: "External urethral sphincter" },
+      { label: "D", text: "Obturator membrane" },
+      { label: "E", text: "Perineal membrane" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6525",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A clinic studies a preventive intervention by comparing its prior use in patients who seek care for the same respiratory symptoms. Cases test positive for condition X. Controls test negative for X and have condition Y. Tests classify both conditions correctly. The intervention has no effect on X but halves the risk of Y. It does not affect symptom severity or the decision to seek care once ill. There are no shared causes of intervention use and either illness. What relationship should investigators expect between intervention use and case status in this selected sample?",
+    options: [
+      { label: "A", text: "A lower exposure frequency among cases" },
+      { label: "B", text: "Equal exposure frequencies because both groups sought care" },
+      { label: "C", text: "Higher exposure odds among cases" },
+      { label: "D", text: "Zero intervention use among cases" },
+      { label: "E", text: "Zero intervention use among controls" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6526",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 37-year-old woman undergoes upper endoscopy at a gastroenterology clinic for persistent epigastric discomfort. A duodenal biopsy is shown. Which leukocyte is represented by the small cells immediately below the luminal border in the upper left, including the cell in the round pale space near the surface?",
+    options: [
+      { label: "A", text: "Eosinophil" },
+      { label: "B", text: "Lymphocyte" },
+      { label: "C", text: "Macrophage" },
+      { label: "D", text: "Neutrophil" },
+      { label: "E", text: "Plasma cell" }
+    ],
+    answer: "D",
+    media: { src: "img/q6526-mucosa.jpg", alt: "High-power mucosa with the surface along the top. In the upper left, small cells sit among the lining cells close to the luminal border. In a round pale space near the surface one such cell has a dark nucleus with several connected lobes and scant pale cytoplasm without coarse orange granules." }
+  },
+  {
+    id: "q6527",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "In a physiology experiment, the same small amount of a hypothalamic releasing peptide is delivered at the same rate on two occasions. When it enters the vessels running from the median eminence to the anterior pituitary, secretion by the target pituitary cells rises markedly. When it enters a peripheral vein, the response is much smaller. The peptide retains activity in blood, and a sufficiently large peripheral dose reproduces the initial response. Which property of the normal vascular route best explains the difference?",
+    options: [
+      { label: "A", text: "Absence of receptors at the second capillary bed" },
+      { label: "B", text: "Direct axonal delivery into anterior pituitary cells" },
+      { label: "C", text: "Irreversible activation within peripheral veins" },
+      { label: "D", text: "Limited dilution before pituitary delivery" },
+      { label: "E", text: "Retrograde passage from the kidney" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6528",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology"],
+    stem: "A 3-year-old child with absent MHC class II expression receives hematopoietic stem cells from a healthy HLA-identical sibling. Donor-derived circulating B cells and monocytes now express class II. Recipient thymic epithelial cells remain class II deficient. Researchers study two processes after transplantation: presentation of an added peptide by the circulating cells to a previously established HLA-matched helper T-cell clone, and generation of new CD4 T cells in the recipient thymus. Which result is most likely?",
+    options: [
+      { label: "A", text: "Impaired peripheral presentation; impaired thymic selection" },
+      { label: "B", text: "Impaired peripheral presentation; restored thymic selection" },
+      { label: "C", text: "Restored peripheral presentation; impaired thymic selection" },
+      { label: "D", text: "Restored peripheral presentation; restored thymic selection" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6529",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A clinic is considering a preventive treatment whose absolute benefits differ by baseline risk. The risks below come from a randomized trial and are assumed to apply within each risk group at this clinic. Among the clinic’s eligible patients, 70% have lower baseline risk and 30% have higher baseline risk. All outcomes are measured over one year, with complete follow-up.\n\nOne-year event risks\nRisk group | Untreated | Treated\nLower risk | 10% | 8%\nHigher risk | 40% | 30%\n\nApproximately how many patients from this clinic’s eligible population would need treatment for one year to prevent one event?",
+    stemBlocks: [{"type": "paragraph", "text": "A clinic is considering a preventive treatment whose absolute benefits differ by baseline risk. The risks below come from a randomized trial and are assumed to apply within each risk group at this clinic. Among the clinic’s eligible patients, 70% have lower baseline risk and 30% have higher baseline risk. All outcomes are measured over one year, with complete follow-up."}, {"type": "table", "caption": "One-year event risks", "headers": ["Risk group", "Untreated", "Treated"], "rows": [["Lower risk", "10%", "8%"], ["Higher risk", "40%", "30%"]], "rowHeaders": true}, {"type": "paragraph", "text": "Approximately how many patients from this clinic’s eligible population would need treatment for one year to prevent one event?"}],
+    options: [
+      { label: "A", text: "10" },
+      { label: "B", text: "17" },
+      { label: "C", text: "23" },
+      { label: "D", text: "38" },
+      { label: "E", text: "50" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6530",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 59-year-old man with chronic aortic regurgitation undergoes a pacing study in a cardiac catheterization laboratory. At 60 beats/min, Doppler measurement shows a backward volume of 50 mL per beat. At 90 beats/min, each diastolic interval is shorter and the measured backward volume is 36 mL per beat. Which change in total regurgitant flow per minute occurs?",
+    options: [
+      { label: "A", text: "Decreases by 14 mL/min" },
+      { label: "B", text: "Decreases by 240 mL/min" },
+      { label: "C", text: "Increases by 1,500 mL/min" },
+      { label: "D", text: "Increases by 240 mL/min" },
+      { label: "E", text: "Remains unchanged" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6531",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 53-year-old woman with systemic sclerosis and Raynaud phenomenon undergoes a six-minute walk test in the pulmonary laboratory. Her spirometry is normal. At rest, oxygen saturation is 97% at both the index finger and forehead. During walking, the finger display falls to 85% as her fingers turn pale and the digital pulse waveform becomes very small. The forehead probe reads 96%. An arterial sample drawn at that moment gives 96% saturation by co-oximetry. A new finger probe placed on the same pale hand gives the same low reading. Which process most directly explains the discrepancy?",
+    options: [
+      { label: "A", text: "Alveolar diffusion limitation" },
+      { label: "B", text: "Carboxyhemoglobinemia" },
+      { label: "C", text: "Digital arterial vasoconstriction" },
+      { label: "D", text: "Intrapulmonary right-to-left shunting" },
+      { label: "E", text: "Ventilation–perfusion inequality" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6532",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "biochemistry"],
+    stem: "A 64-year-old woman in the hematology clinic has a bone marrow aspirate stained by the Prussian blue method. A field is shown. Which combination describes stainable storage iron in this field and the main iron pool in its mature erythrocytes?",
+    options: [
+      { label: "A", text: "Absent storage iron; ferritin" },
+      { label: "B", text: "Absent storage iron; hemoglobin" },
+      { label: "C", text: "Present storage iron; ferritin" },
+      { label: "D", text: "Present storage iron; hemoglobin" }
+    ],
+    answer: "D",
+    media: { src: "img/q6532-marrow.jpg", alt: "Aspirate contains coarse dark blue granules and clumps among purple nucleated marrow cells. Numerous surrounding pink anucleate discs do not contain similar blue particles." }
+  },
+  {
+    id: "q6533",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "At a follow-up office visit, a 38-year-old man whose daughter died four months ago says, “I can remember what she looked like, but yesterday I tried to hear her laugh in my head and couldn’t. It scared me.” He pauses. Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“Four months is still early. How about waiting until the anniversary before worrying about your memory?”" },
+      { label: "B", text: "“I can show you how to make a memory album so the other details will stay clear.”" },
+      { label: "C", text: "“That sounds frightening. What did it mean to you when you couldn’t recall her laugh?”" },
+      { label: "D", text: "“Were there other signs before this that made you think you might have a memory disorder?”" },
+      { label: "E", text: "“You still remember her face. Can you focus on that when you feel this way?”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6534",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "At her second oncology office visit, a 52-year-old woman says, “After you told me it was cancer last time, I saw your lips moving, but none of the words stuck. I looked at the report at home, and I still don’t know what happens next.” She would like to go over the plan again. Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“Could someone come to your next appointment? We can review the plan once someone is here to remember it for you.”" },
+      { label: "B", text: "“Do you have your pathology report with you? I can explain each medical term in the order it appears.”" },
+      { label: "C", text: "“I can give you our booklet about this cancer. Let’s arrange a longer appointment after you’ve had a chance to read it.”" },
+      { label: "D", text: "“What do you remember so far? We can start there and write down the next steps together.”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6535",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "behavioral-sciences"],
+    stem: "A 43-year-old man at a smoking cessation clinic has used a nicotine patch for three weeks without smoking. He wears it overnight and has begun having vivid dreams. On several nights he removes it before bed. His dreams are less disturbing, but on those mornings he has a strong urge to smoke before applying a new patch. When he resumes overnight use, the dreams return and the morning urge subsides. Which explanation best accounts for the morning symptom?",
+    options: [
+      { label: "A", text: "Increased overnight nicotine delivery" },
+      { label: "B", text: "Increased renal nicotine clearance" },
+      { label: "C", text: "New sensitization to patch adhesive" },
+      { label: "D", text: "Waning overnight nicotine exposure" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6536",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "Presenting concern\nA 69-year-old woman is brought to the emergency department after her daughter notices slurred speech and a drooping right lower face. Eighteen months ago a left internal capsular stroke caused these same findings and right hand weakness. With rehabilitation, she regained normal speech and nearly normal hand strength.\n\nExamination and studies\nTemperature is 39.1°C (102.4°F). She has dysuria, pyuria, and a urine culture that later grows Escherichia coli. Speech, face, and hand findings match the deficits recorded in her old rehabilitation assessment. There are no new visual, language, or sensory findings. CT angiography shows no new arterial occlusion or significant stenosis. MRI at presentation and the following day shows only the old infarct. There has been no witnessed seizure.\n\nCourse\nAs the fever resolves with treatment of the urinary infection, her examination returns to its preillness baseline within 18 hours.\n\nWhich diagnosis best explains this episode?",
+    stemBlocks: [{"type": "heading", "text": "Presenting concern"}, {"type": "paragraph", "text": "A 69-year-old woman is brought to the emergency department after her daughter notices slurred speech and a drooping right lower face. Eighteen months ago a left internal capsular stroke caused these same findings and right hand weakness. With rehabilitation, she regained normal speech and nearly normal hand strength."}, {"type": "heading", "text": "Examination and studies"}, {"type": "paragraph", "text": "Temperature is 39.1°C (102.4°F). She has dysuria, pyuria, and a urine culture that later grows Escherichia coli. Speech, face, and hand findings match the deficits recorded in her old rehabilitation assessment. There are no new visual, language, or sensory findings. CT angiography shows no new arterial occlusion or significant stenosis. MRI at presentation and the following day shows only the old infarct. There has been no witnessed seizure."}, {"type": "heading", "text": "Course"}, {"type": "paragraph", "text": "As the fever resolves with treatment of the urinary infection, her examination returns to its preillness baseline within 18 hours."}, {"type": "paragraph", "text": "Which diagnosis best explains this episode?"}],
+    options: [
+      { label: "A", text: "Brain abscess" },
+      { label: "B", text: "Capsular warning syndrome" },
+      { label: "C", text: "New lacunar infarction" },
+      { label: "D", text: "Poststroke recrudescence" },
+      { label: "E", text: "Todd paresis" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6537",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "nutrition"],
+    stem: "A 17-year-old girl with cystic fibrosis meets a dietitian in the sports medicine clinic after an exercise evaluation. During a practice session she lost 60 mmol of sodium in sweat. The drink she consumed supplied 690 mg of sodium. The dietitian is comparing foods that could have supplied the remainder. One package lists added salt as grams of sodium chloride rather than milligrams of sodium. Approximately how much sodium chloride contains the remaining amount? The atomic mass of sodium is 23 and the molecular mass of sodium chloride is 58.5.",
+    options: [
+      { label: "A", text: "0.30 g" },
+      { label: "B", text: "0.69 g" },
+      { label: "C", text: "1.38 g" },
+      { label: "D", text: "1.76 g" },
+      { label: "E", text: "3.51 g" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q6538",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 62-year-old man has an ECG recorded in the cardiology clinic. The six limb leads are shown. Which angle is closest to the mean frontal-plane QRS axis?",
+    options: [
+      { label: "A", text: "−150°" },
+      { label: "B", text: "−90°" },
+      { label: "C", text: "−60°" },
+      { label: "D", text: "−30°" },
+      { label: "E", text: "0°" },
+      { label: "F", text: "30°" },
+      { label: "G", text: "60°" },
+      { label: "H", text: "90°" },
+      { label: "I", text: "150°" }
+    ],
+    answer: "D",
+    media: { src: "img/q6538-limbs.jpg", alt: "Six limb leads. In I and aVL the QRS complexes are tall and predominantly upright. In II the small upright and downward portions are nearly balanced. III and aVF show predominantly downward QRS deflections. aVR is also predominantly downward." }
+  },
+  {
+    id: "q6539",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "nutrition"],
+    stem: "A 49-year-old man is evaluated in a kidney stone clinic for intermittent flank pain. CT shows a small ureteral stone. A fresh urine specimen contains 25–30 erythrocytes per high-power field, but a reagent strip is negative for blood. A second specimen gives the same discordant results. The strip uses an indicator that changes color when oxidized in the presence of heme. Control material tests correctly. He recently started taking large amounts of an over-the-counter vitamin. Which vitamin can explain the discrepancy by acting as a reducing agent in urine?",
+    options: [
+      { label: "A", text: "Ascorbic acid" },
+      { label: "B", text: "Biotin" },
+      { label: "C", text: "Cobalamin" },
+      { label: "D", text: "Riboflavin" },
+      { label: "E", text: "Thiamine" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q6540",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 48-year-old woman at a hematology clinic develops fever three weeks after receiving packed erythrocytes. Blood testing identifies Plasmodium vivax, and a transfusion investigation establishes the infected unit as her sole exposure. She has never visited a malaria-endemic area. Her fever resolves with blood-stage treatment, but several weeks later fever and asexual parasites recur. She has had no further transfusions or mosquito exposure. Which source best explains the new parasitemia?",
+    options: [
+      { label: "A", text: "Dormant hepatic hypnozoites" },
+      { label: "B", text: "Mature circulating gametocytes" },
+      { label: "C", text: "Residual asexual blood forms" },
+      { label: "D", text: "Sporozoites in marrow" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q6541",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "microbiology", "gross-anatomy-embryology"],
+    stem: "A 67-year-old man at a cardiology clinic develops exertional substernal discomfort. He has documented late syphilitic aortitis involving the ascending aorta. CT shows marked thickening of the wall at the aortic root and little plaque along the visible epicardial coronary arteries. Stress imaging demonstrates inducible ischemia in both left and right coronary territories. Which sites are most likely narrowed by the aortic disease?",
+    options: [
+      { label: "A", text: "Coronary arterioles" },
+      { label: "B", text: "Coronary ostia" },
+      { label: "C", text: "Distal epicardial branches" },
+      { label: "D", text: "Intramural septal branches" },
+      { label: "E", text: "Papillary muscle branches" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6542",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 31-year-old woman attends a prenatal clinic at 8 weeks of gestation. After thyroidectomy several years ago, she elected to use liothyronine alone. Her serum T3 is in the pregnancy-specific reference range, but free T4 is markedly reduced. Which fetal process is most directly threatened by the low maternal free T4 at this stage?",
+    options: [
+      { label: "A", text: "Iodide transport into fetal thyroid" },
+      { label: "B", text: "Local T3 generation in brain" },
+      { label: "C", text: "Thyroglobulin synthesis" },
+      { label: "D", text: "Thyroid peroxidase activity" },
+      { label: "E", text: "Thyroid precursor descent" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q6543",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 23-year-old woman is seen in an urgent care clinic several hours after spilling hot coffee on her wrist. The wrist is shown before a dressing is applied. Which term best describes the dominant lesion in the photograph?",
+    options: [
+      { label: "A", text: "Adherent eschar" },
+      { label: "B", text: "Denuded erosion" },
+      { label: "C", text: "Hemorrhagic bulla" },
+      { label: "D", text: "Serous bulla" },
+      { label: "E", text: "Vesicular cluster" }
+    ],
+    answer: "D",
+    media: { src: "img/q6543-wrist.jpg", alt: "One broad, smooth, raised lesion several centimeters across spans the wrist. Its continuous surface encloses translucent amber fluid. The surrounding skin is faintly pink." }
   }
 ];
