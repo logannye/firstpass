@@ -318,9 +318,9 @@ function OptionExplanation({ q, rationale }: { q: BlockQuestion; rationale: { la
       <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
         <h4 className="min-w-0 font-semibold leading-snug">{wording ? `${label}. ${wording}` : `Option ${label}`}</h4>
         {chosen && <span className={`text-sm font-semibold ${correct ? 'text-chrome' : 'text-alert'}`}>
-          {correct ? 'Your answer' : 'Your answer · Incorrect'}
+          {correct ? 'Your answer · Correct' : 'Your answer · Incorrect'}
         </span>}
-        {correct && <span className="text-sm font-semibold text-chrome">Correct answer</span>}
+        {correct && !chosen && <span className="text-sm font-semibold text-chrome">Correct answer</span>}
       </div>
       <p className="mt-1 leading-snug">{why}</p>
       {option?.reviewLabel && (

@@ -892,7 +892,7 @@ test('with no wrong answer to explain first, the option reference shows the key 
   assert.equal(plain.words, 'Explanation Why A');
 });
 
-test('a correct percentage choice keeps its exact wording and both answer marks above its rationale', async () => {
+test('a correct percentage choice keeps its exact wording and one combined status above its rationale', async () => {
   const item = { ...ITEMS[1], options: ['20%', '40%', '50%', '60%', '80%'].map((value, i) => ({
     label: 'ABCDE'[i], text: value + ' from W',
   })), parts: PARTS };
@@ -902,7 +902,8 @@ test('a correct percentage choice keeps its exact wording and both answer marks 
   });
   const shown = explanationOf(await blockPage(world({ review }))({ q: '2' }));
   assert.deepEqual(shown.headings, ['Explanation', 'B. 40% from W', 'A. 20% from W', 'C. 50% from W', 'D. 60% from W', 'E. 80% from W']);
-  assert.match(shown.words, /B\. 40% from W Your answer Correct answer Why the key\./);
+  assert.match(shown.words, /B\. 40% from W Your answer · Correct Why the key\./);
+  assert.doesNotMatch(shown.words, /Correct answer/);
 });
 
 test('editorial labels identify long responses and disclose their original wording only in the corresponding row', async () => {
