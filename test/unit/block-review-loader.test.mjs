@@ -13,6 +13,7 @@ import assert from 'node:assert/strict';
 import { loadTypeScript } from '../load-typescript.mjs';
 import { readAll, inPieces, REPORTS_START } from '../../lib/exam/report-core.ts';
 import { questionHash, publicQuestionHash, approvedExplanation, approvedParts, textOf } from '../../lib/exam/explanations.ts';
+import { reviewOptionLabels } from '../../lib/exam/review-option-labels.ts';
 import * as missedReview from '../../lib/exam/missed-review.ts';
 import * as studyReasoning from '../../lib/exam/study-reasoning.ts';
 import * as core from '../../lib/exam/block-review-core.ts';
@@ -85,6 +86,7 @@ function fixture() {
     './report-core': { readAll, inPieces, REPORTS_START },
     './study-reasoning': studyReasoning,
     './missed-review': missedReview,
+    './review-option-labels': { reviewOptionLabels },
     './explanations': { approvedExplanation, approvedParts, publicQuestionHash },
     './block-review-core': core,
     './review-findings': { reviewDistinction },
@@ -295,4 +297,20 @@ test('missed-review position belongs to the completed block and does not affect 
   assert.equal(loaded.correct, original.correct);
   f.tables.blocks[0].missed_review = { ...state, question: -1 };
   assert.equal((await f.load()).missedReview, null);
+});
+
+
+test('the explanation heading follows the exact displayed checked quote while retaining its original words', async () => {
+  const q = loadBank().find(item => item.id === 'q7434');
+  const f = fixture();
+  f.tables.blocks[0].item_ids[0] = q.id;
+  f.tables.items[0] = { ...q, stem: 'Current bank revision.' };
+  const stored = { question: q, feedback: { answer: q.answer }, text: 'Checked explanation',
+    parts: { point: 'Checked teaching point.', right: 'Why D.', wrong: { A: 'Why A.', B: 'Why B.', C: 'Why C.', E: 'Why E.' } } };
+  Object.assign(f.tables.responses[0], { item_id: q.id, chosen: 'B', study_check: stored });
+  const option = async () => (await f.load()).questions[0].options[1];
+  assert.deepEqual(await option(), { ...q.options[1], reviewLabel: 'Suggest using the thawed pen tonight and sending a replacement to the next stop' });
+  stored.question = { ...q, options: q.options.map(o => o.label === 'B' ? { ...o, text: 'An older response.' } : o) };
+  f.tables.items[0] = q;
+  assert.deepEqual(await option(), { label: 'B', text: 'An older response.' });
 });

@@ -610,6 +610,13 @@ the teaching point. The reader keeps the original question, exhibits, answer opt
 and full option rationales below. The end of a study block prints the point only.
 The exam-day review prints `text` whole.
 
+In the detailed explanation, each option’s letter and wording appear above its
+rationale. For a long quoted response, an editor can add a short heading in
+`lib/exam/review-option-labels.ts`. Check the summary against the exact
+quote and all alternatives, preserving the speaker’s proposal, tone and any
+qualifiers that distinguish it. Pin the reviewed question revision. Students can
+open **Original wording** beside the rationale to read the quote verbatim.
+
 An editor can add a decisive finding in `lib/exam/review-findings-data.ts`. Pin the
 reviewed question revision, identify the exact phrase, figure region, answer-matrix
 cell or comparison in a vignette table, and explain what the student should see there. Pin the original

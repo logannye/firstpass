@@ -37,7 +37,7 @@ export type BlockQuestion = {
   stem: string; parts: StemPart[];
   // Each option as it is shown: a row of a table is written with the names
   // of its columns (see optionsOf).
-  options: { label: string; text: string }[];
+  options: { label: string; text: string; reviewLabel?: string }[];
   matrix: OptionMatrix | null;
   figures: { src: string; alt: string }[];
   explanation: string | null;
@@ -107,6 +107,7 @@ export type BlockReview = {
 
 export type ReviewItem = {
   id: string; answer: string; stem: string;
+  reviewLabels?: Record<string, string>;
   options: { label: string; text: string; cells?: unknown }[]; media: unknown; explanation: string | null;
   // The explanation's parts, when it has them (lib/exam/explanations.ts,
   // which has checked that they are this question's).
@@ -236,7 +237,10 @@ function optionsOf(item: ReviewItem): Pick<BlockQuestion, 'options' | 'matrix'> 
   const rows: OptionMatrix['rows'] = [];
   const options = (Array.isArray(item.options) ? item.options : []).map(({ label, text, cells }) => {
     if (!named || !Array.isArray(cells) || cells.length !== headers.length ||
-      !cells.every((cell) => typeof cell === 'string' || Number.isFinite(cell))) return { label, text };
+      !cells.every((cell) => typeof cell === 'string' || Number.isFinite(cell))) {
+      const reviewLabel = item.reviewLabels?.[label];
+      return reviewLabel ? { label, text, reviewLabel } : { label, text };
+    }
     const values = cells.map(String);
     rows.push({ label, cells: values });
     return { label, text: values.map((cell, index) => `${headers[index]}: ${cellWord(cell)}`).join('; ') };

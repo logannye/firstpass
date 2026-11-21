@@ -307,6 +307,34 @@ function FinishLink({ action, className, children }: { action?: FinishAction; cl
   </form>;
 }
 
+function OptionExplanation({ q, rationale }: { q: BlockQuestion; rationale: { label: string; why: string } }) {
+  const { label, why } = rationale;
+  const option = q.options.find(entry => entry.label === label);
+  const wording = option?.reviewLabel ?? option?.text;
+  const chosen = q.chosen === label;
+  const correct = q.answer === label;
+  return (
+    <div className="py-3.5">
+      <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+        <h4 className="min-w-0 font-semibold leading-snug">{wording ? `${label}. ${wording}` : `Option ${label}`}</h4>
+        {chosen && <span className={`text-sm font-semibold ${correct ? 'text-chrome' : 'text-alert'}`}>
+          {correct ? 'Your answer · Correct' : 'Your answer · Incorrect'}
+        </span>}
+        {correct && !chosen && <span className="text-sm font-semibold text-chrome">Correct answer</span>}
+      </div>
+      <p className="mt-1 leading-snug">{why}</p>
+      {option?.reviewLabel && (
+        <details className="mt-1.5">
+          <summary className="w-fit cursor-pointer rounded-sm text-sm font-semibold text-chrome">
+            Original wording<span className="sr-only"> for option {label}</span>
+          </summary>
+          <p className="mt-1.5 border-l-2 border-rule pl-3 leading-snug">{option.text}</p>
+        </details>
+      )}
+    </div>
+  );
+}
+
 function Question({ q, of, progress, next, nextLabel, finishMissed }: {
   q: BlockQuestion; of: number; progress: string | null; next: string | null; nextLabel: string; finishMissed?: FinishAction;
 }) {
@@ -447,31 +475,15 @@ function Question({ q, of, progress, next, nextLabel, finishMissed }: {
         </ul>
       )}
 
-      {q.teaching
-        // The full option-by-option reference remains below the question.
+      {teaching
         ? (
-          <section aria-label="Explanation" className="mt-8 max-w-[70ch] space-y-3 leading-relaxed text-ink">
+          <section aria-label="Explanation" className="mt-8 max-w-[70ch] text-ink">
             <h3 className="font-semibold">Explanation</h3>
-            {q.teaching.given && (
-              <>
-                <h4 className="pt-2 font-semibold">{`Why ${q.teaching.given.label} is not correct`}</h4>
-                <p>{q.teaching.given.why}</p>
-              </>
-            )}
-            <h4 className="pt-2 font-semibold">{`Why ${q.teaching.right.label} is correct`}</h4>
-            <p>{q.teaching.right.why}</p>
-            {q.teaching.others.length > 0 && (
-              <>
-                <h4 className="pt-2 font-semibold">The other options</h4>
-                <ul className="space-y-2">
-                  {q.teaching.others.map((other) => (
-                    <li key={other.label}>
-                      <span className="font-semibold">{`${other.label}.`}</span>{` ${other.why}`}
-                    </li>
-                  ))}
-                </ul>
-              </>
-            )}
+            <div className="mt-2 divide-y divide-rule border-t border-rule">
+              {teaching.given && <OptionExplanation q={q} rationale={teaching.given} />}
+              <OptionExplanation q={q} rationale={teaching.right} />
+              {teaching.others.map(other => <OptionExplanation key={other.label} q={q} rationale={other} />)}
+            </div>
           </section>
         )
         // A question without an explanation shows nothing in its place.
