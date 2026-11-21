@@ -135,7 +135,7 @@ export const reviewFindings: Record<string, FindingRecord> = {
           { label: 'Right atrium', values: ['77', '70'] },
         ],
       },
-      why: 'Occluding the branch lowers oxygen saturation from 89% to 38% in the coronary sinus and from 77% to 70% in the right atrium. The larger fall in the coronary sinus places the entry there, before blood mixes in the right atrium.',
+      why: 'Closing the branch drops oxygen saturation by 51 percentage points in the coronary sinus and 7 in the right atrium. The larger drop in the sinus shows that arterial blood entered there before mixing in the atrium.',
     },
     counterfactuals: {
       D: 'If the branch emptied directly into the right atrium, the atrial saturation would fall with occlusion while the upstream coronary sinus saturation would stay near its initial value.',
