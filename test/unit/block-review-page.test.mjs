@@ -873,10 +873,10 @@ const explanationOf = (html) => {
 
 test('the detailed option reference starts with the selected distractor, then the key and other options', async () => {
   const shown = explanationOf(await blockPage(world({ review: IN_PARTS }))({ q: '2' }));
-  assert.deepEqual(shown.headings, ['Explanation', 'Why D is not correct', 'Why B is correct', 'The other options']);
+  assert.deepEqual(shown.headings, ['Explanation', 'D. Option D', 'B. Option B', 'A. Option A', 'C. Option C', 'E. Option E']);
   assert.equal(shown.words,
-    'Explanation Why D is not correct Not D. Why B is correct Why the key. '
-    + 'The other options A. Not A &lt;b&gt;x&lt;/b&gt;. C. Not C. E. Not E.');
+    'Explanation D. Option D Your answer · Incorrect Not D. B. Option B Correct answer Why the key. '
+    + 'A. Option A Not A &lt;b&gt;x&lt;/b&gt;. C. Option C Not C. E. Option E Not E.');
   // The parts are shown, and the plain text written from them is not shown as well.
   assert.ok(!shown.html.includes('The plain text of it'));
   assert.doesNotMatch(shown.html, /<b>/);
@@ -884,12 +884,57 @@ test('the detailed option reference starts with the selected distractor, then th
 
 test('with no wrong answer to explain first, the option reference shows the key and every other option', async () => {
   const blank = explanationOf(await blockPage(world({ review: IN_PARTS }))({ q: '3' }));
-  assert.deepEqual(blank.headings, ['Explanation', 'Why C is correct', 'The other options']);
-  assert.equal(blank.words, 'Explanation Why C is correct Why C. The other options A. Not A. B. Not B. D. Not D. E. Not E.');
+  assert.deepEqual(blank.headings, ['Explanation', 'C. Option C', 'A. Option A', 'B. Option B', 'D. Option D', 'E. Option E']);
+  assert.equal(blank.words, 'Explanation C. Option C Correct answer Why C. A. Option A Not A. B. Option B Not B. D. Option D Not D. E. Option E Not E.');
   // An explanation that is not in parts is shown as its paragraphs, as before.
   const plain = explanationOf(await blockPage(world({ review: IN_PARTS }))({ q: '1' }));
   assert.deepEqual(plain.headings, ['Explanation']);
   assert.equal(plain.words, 'Explanation Why A');
+});
+
+test('a correct percentage choice keeps its exact wording and both answer marks above its rationale', async () => {
+  const item = { ...ITEMS[1], options: ['20%', '40%', '50%', '60%', '80%'].map((value, i) => ({
+    label: 'ABCDE'[i], text: value + ' from W',
+  })), parts: PARTS };
+  const review = core.buildBlockReview({
+    block: BLOCK, items: [ITEMS[0], item, ITEMS[2]], activity: ACTIVITY,
+    responses: [{ item_id: item.id, chosen: 'B' }],
+  });
+  const shown = explanationOf(await blockPage(world({ review }))({ q: '2' }));
+  assert.deepEqual(shown.headings, ['Explanation', 'B. 40% from W', 'A. 20% from W', 'C. 50% from W', 'D. 60% from W', 'E. 80% from W']);
+  assert.match(shown.words, /B\. 40% from W Your answer Correct answer Why the key\./);
+});
+
+test('editorial labels identify long responses and disclose their original wording only in the corresponding row', async () => {
+  const original = '“Can we arrange delivery of your usual pen before tonight’s dose?”';
+  const other = '“Can we wait until tomorrow’s appointment, then discuss this together?”';
+  const opts = IN_PARTS.questions[1].options.map(o =>
+    o.label === 'B' ? { ...o, text: original, reviewLabel: 'Confirm delivery before the next dose' }
+      : o.label === 'C' ? { ...o, text: other } : o);
+  const shown = explanationOf(await questionWithReasoning({ options: opts }));
+  assert.ok(shown.headings.includes('B. Confirm delivery before the next dose'));
+  assert.ok(shown.headings.includes('C. ' + other));
+  assert.deepEqual([...shown.html.matchAll(/<details\b[^>]*>(.*?)<\/details>/gs)].map(m =>
+    m[1].replace(/<[^>]*>/g, '').trim()), ['Original wording for option B' + original]);
+  assert.equal(shown.html.split(original).length - 1, 1);
+  assert.doesNotMatch(shown.html, /<details[^>]* open/);
+});
+
+test('deep matrix headings pair each value with its original column and keep legacy wording for incomplete rows', async () => {
+  const rows = [
+    { label: 'A', text: 'Both increase', cells: ['↑', '↑'] },
+    { label: 'B', text: 'First increases', cells: ['↑', '↓'] },
+    { label: 'C', text: 'An older response without two stored cells', cells: ['↓'] },
+  ];
+  const review = core.buildBlockReview({
+    block: BLOCK, responses: RESPONSES, activity: ACTIVITY, items: [ITEMS[0], {
+      ...ITEMS[1], optionHeaders: ['Cardiac output', 'Vascular resistance'], options: rows, parts: PARTS,
+    }, ITEMS[2]],
+  });
+  const shown = explanationOf(await blockPage(world({ review }))({ q: '2' }));
+  assert.deepEqual(shown.headings, ['Explanation', 'B. Cardiac output: increased; Vascular resistance: decreased',
+    'A. Cardiac output: increased; Vascular resistance: increased', 'C. An older response without two stored cells']);
+  assert.ok(!shown.words.includes('Your answer'), 'do not assign the retired D choice to another row');
 });
 
 // --- The list of every finished study block -------------------------------

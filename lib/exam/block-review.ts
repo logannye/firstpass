@@ -21,6 +21,7 @@ import { REPORTS_START, inPieces, readAll } from './report-core';
 import { approvedExplanation, approvedParts, publicQuestionHash } from './explanations';
 import { missedReviewState } from './missed-review';
 import { savedReasoning } from './study-reasoning';
+import { reviewOptionLabels } from './review-option-labels';
 import { reviewDistinction } from './review-findings';
 import { buildBlockReview, type BlockReview, type ReviewItem } from './block-review-core';
 
@@ -88,7 +89,7 @@ export async function loadBlockReview(db: Db, userId: string, blockId: string): 
       item_ids: itemIds, size: Number(block.size),
       started_at: block.started_at, ended_at: block.ended_at ?? block.started_at,
     },
-    items,
+    items: items.map(item => ({ ...item, reviewLabels: reviewOptionLabels(item) })),
     responses: responses.map(row => {
       const item = displayed.get(row.item_id);
       const reasoning = row.study_reasoning && item ? savedReasoning(row.study_reasoning, publicQuestionHash(item)) : undefined;
