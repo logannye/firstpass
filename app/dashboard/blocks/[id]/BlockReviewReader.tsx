@@ -179,6 +179,36 @@ function StemParagraph({ text, finding, partIndex, highlights, plain, breaks }: 
   return finding && editorial ? <FindingEvidence finding={finding}>{paragraph}</FindingEvidence> : paragraph;
 }
 
+function StemTable({ part, partIndex, highlights, finding }: {
+  part: Extract<BlockQuestion['parts'][number], { kind: 'table' }>; partIndex: number;
+  highlights: StudyHighlight[]; finding?: ReviewFinding;
+}) {
+  const target = finding?.target;
+  const comparison = target?.kind === 'table' && target.partIndex === partIndex ? target : null;
+  const root = `stem:${partIndex}`;
+  const table = (
+    <div className="overflow-x-auto">
+      <table className={`text-left tabular-nums${comparison ? ' finding-table' : ''}`}>
+        {part.caption && <caption className="pb-2 text-left font-semibold">{reviewText(part.caption, `${root}:caption`, highlights)}</caption>}
+        <thead><tr>{part.headers.map((header, j) =>
+          <th key={j} scope="col" className="pr-6">{reviewText(header, `${root}:header:${j}`, highlights)}</th>
+        )}</tr></thead>
+        <tbody>{part.rows.map((row, i) => {
+          const selected = comparison?.rows.some(entry => entry.label === row[0]);
+          return <tr key={i}>{row.map((cell, j) => {
+            const text = reviewText(cell, `${root}:cell:${i}:${j}`, highlights);
+            if (j === 0 && part.rowHeaders) {
+              return <th key={j} scope="row" data-comparison-label={selected || undefined} className="pr-6 font-normal">{text}</th>;
+            }
+            return <td key={j} data-finding-mark={selected && comparison?.columns.includes(part.headers[j]) || undefined} className="pr-6">{text}</td>;
+          })}</tr>;
+        })}</tbody>
+      </table>
+    </div>
+  );
+  return comparison && finding ? <FindingEvidence finding={finding}>{table}</FindingEvidence> : table;
+}
+
 function StudentNote({ text }: { text: string }) {
   const paragraph = useRef<HTMLParagraphElement>(null);
   const id = useId();
@@ -353,17 +383,7 @@ function Question({ q, of, progress, next, nextLabel, finishMissed }: {
               {part.items.map((item, row) => <li key={row} className="whitespace-pre-line">{reviewText(item.text, `stem:${index}:list:${row}`, highlights, item.breaks)}</li>)}
             </List>;
           })()
-          : part.kind === 'table' ? (
-            <div key={index} className="overflow-x-auto">
-              <table className="text-left tabular-nums">
-                {part.caption && <caption className="pb-2 text-left font-semibold">{reviewText(part.caption, `stem:${index}:caption`, highlights)}</caption>}
-                <thead><tr>{part.headers.map((header, i) => <th key={i} scope="col" className="pr-6">{reviewText(header, `stem:${index}:header:${i}`, highlights)}</th>)}</tr></thead>
-                <tbody>{part.rows.map((row, i) => <tr key={i}>{row.map((cell, j) => j === 0 && part.rowHeaders
-                  ? <th key={j} scope="row" className="pr-6 font-normal">{reviewText(cell, `stem:${index}:cell:${i}:${j}`, highlights)}</th>
-                  : <td key={j} className="pr-6">{reviewText(cell, `stem:${index}:cell:${i}:${j}`, highlights)}</td>)}</tr>)}</tbody>
-              </table>
-            </div>
-          ) : (
+          : part.kind === 'table' ? <StemTable key={index} part={part} partIndex={index} highlights={highlights} finding={finding} /> : (
             // A chart of the stem, as its numbers.
             <figure key={index}>
               <table>
