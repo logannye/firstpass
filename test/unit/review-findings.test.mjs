@@ -80,3 +80,35 @@ test('every annotated matrix distractor points to a cell where that choice diffe
     }
   }
 });
+
+test('the coronary comparison names the exact two sampling sites and both measured conditions', () => {
+  const item = itemFor('q5855');
+  const q = reviewFor(item, 'D');
+  const target = q.distinction.finding.target;
+  assert.equal(target.kind, 'table');
+  assert.equal(target.caption, 'Oxygen saturation (%)');
+  assert.deepEqual(target.columns, ['Branch open', 'Branch occluded']);
+  assert.deepEqual(target.rows, [
+    { label: 'Coronary sinus', values: ['89', '38'] },
+    { label: 'Right atrium', values: ['77', '70'] },
+  ]);
+  assert.match(q.distinction.counterfactual, /directly into the right atrium/);
+  assert.equal(reviewFor(item, 'B').distinction.counterfactual, null);
+  const table = q.parts[target.partIndex];
+  const withTable = changes => ({ ...q, parts: q.parts.map((part, i) =>
+    i === target.partIndex ? { ...table, ...changes } : part) });
+
+  for (const changes of [
+    { caption: 'Oxygen tension (mm Hg)' },
+    { rowHeaders: false },
+    { headers: ['Sampling site', 'Branch closed', 'Branch open'] },
+    { headers: ['Sampling site', 'Branch occluded', 'Branch open'] },
+    { headers: [...table.headers, 'Branch open'] },
+    { rows: [...table.rows, table.rows[2]] },
+    { rows: table.rows.slice(0, 3) },
+    { rows: table.rows.map(row => row[0] === 'Right atrium' ? [row[0], '70', '77'] : row) },
+  ]) assert.equal(reviewDistinction(item, withTable(changes)), undefined);
+  const revised = { ...item, stemBlocks: item.stemBlocks.map((part, i) =>
+    i === target.partIndex ? { ...part, rows: [...part.rows].reverse() } : part) };
+  assert.equal(reviewFor(revised, 'D').distinction, undefined);
+});

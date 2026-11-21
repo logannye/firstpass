@@ -611,14 +611,16 @@ and full option rationales below. The end of a study block prints the point only
 The exam-day review prints `text` whole.
 
 An editor can add a decisive finding in `lib/exam/review-findings-data.ts`. Pin the
-reviewed question revision, identify the exact quoted phrase, original figure region,
-or answer-matrix cell, and explain what the student should see there. Pin the original
-image bytes for figures. For a matrix, check the chosen row against the key and author
+reviewed question revision, identify the exact phrase, figure region, answer-matrix
+cell or comparison in a vignette table, and explain what the student should see there. Pin the original
+image bytes for figures. For a vignette table, record its caption (including units),
+the original column headings, the sampling or measurement rows, and the values
+at those intersections. For a matrix, check the chosen row against the key and author
 an alternate cell when the primary column agrees. Add a counterfactual for a particular
 distractor when a concrete change to the case would support that option. Run
 `node --test test/unit/review-findings.test.mjs` against the current bank.
 
-The initial figure and matrix readings are recorded here for subsequent editors.
+The following exhibit readings are recorded for subsequent editors.
 The registry pins the exact question and figure revisions used for these readings.
 
 | Item | Evidence in the original exhibit or answer matrix |
@@ -629,6 +631,7 @@ The registry pins the exact question and figure revisions used for these reading
 | q1620 | The falling ventricular trace crosses below aortic pressure at the end of ejection, beside the notch in the aortic trace. |
 | q1901 | Row A pairs lower interstitial oncotic pressure with less outward filtration. A student choosing B agrees about pressure and differs on filtration. |
 | q1940 | Immediately before the next ejection, the assisted pressure is 60 mm Hg and the unassisted pressure is 75 mm Hg. |
+| q5855 | From branch open to branch occluded, oxygen saturation falls from 89% to 38% in the coronary sinus and from 77% to 70% in the right atrium. |
 
 Drafts are kept in `data/draft-explanations.json`, apart from the manifest:
 

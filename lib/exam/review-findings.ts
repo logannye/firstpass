@@ -17,6 +17,23 @@ function hasTarget(question: BlockQuestion, target: ReviewDistinction['finding']
     const first = part.text.indexOf(target.quote);
     return first >= 0 && part.text.indexOf(target.quote, first + 1) === -1;
   }
+  if (target.kind === 'table') {
+    const table = question.parts[target.partIndex];
+    if (!Number.isInteger(target.partIndex) || table?.kind !== 'table' ||
+        !table.rowHeaders || table.caption !== target.caption) return false;
+
+    const labels = target.rows.map(row => row.label);
+    if (!labels.length || new Set(labels).size !== labels.length ||
+        !target.columns.length || new Set(target.columns).size !== target.columns.length) return false;
+    const columns = target.columns.map(header => table.headers.indexOf(header));
+    if (columns.some((column, i) => column < 1 || table.headers.lastIndexOf(target.columns[i]) !== column)) return false;
+
+    return target.rows.every(({ label, values }) => {
+      const matches = table.rows.filter(row => row[0] === label);
+      return matches.length === 1 && values.length === columns.length &&
+        columns.every((column, i) => matches[0][column] === values[i]);
+    });
+  }
   if (target.kind === 'matrix') {
     const matrix = question.matrix;
     const column = target.columnIndex;

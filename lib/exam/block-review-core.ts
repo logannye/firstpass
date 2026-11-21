@@ -52,11 +52,19 @@ export type BlockQuestion = {
   system: string | null; disciplines: string[];
 };
 
+// Rows and columns are addressed by their visible labels, not by an offset.
+export type TableFindingTarget = {
+  kind: 'table'; partIndex: number; caption: string;
+  columns: string[];
+  rows: { label: string; values: string[] }[];
+};
+
 export type ReviewDistinction = {
   finding: {
     why: string;
     target: { kind: 'phrase'; partIndex: number; quote: string }
       | { kind: 'matrix'; rowLabel: string; columnIndex: number }
+      | TableFindingTarget
       | { kind: 'figure'; figureIndex: number; region: { x: number; y: number; width: number; height: number } };
   };
   counterfactual: string | null;

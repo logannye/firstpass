@@ -712,6 +712,32 @@ test('an editorial finding links to the specific original evidence and only its 
   assert.doesNotMatch(figure, /When would my answer be right/);
 });
 
+test('a table finding preserves the original exhibit, labels the selected rows and marks only the selected measurements', async () => {
+  const part = {
+    kind: 'table', caption: 'Saturation (%)', headers: ['Site', 'Open', 'Closed', 'Repeat'],
+    rows: [['Control', '72', '71', '71'], ['First site', '89', '38', '38'], ['Second site', '77', '70', '70']], rowHeaders: true,
+  };
+  const finding = { target: { kind: 'table', partIndex: 1, caption: part.caption, columns: ['Open', 'Closed'],
+    rows: [{ label: 'First site', values: ['89', '38'] }, { label: 'Second site', values: ['77', '70'] }] },
+    why: 'Compare the changes in the two sampling sites.' };
+  const html = await questionWithReasoning({
+    parts: [{ ...part, caption: 'Other exhibit' }, part],
+    distinction: { finding, counterfactual: null },
+    reasoning: { note: '', highlights: [highlight('stem:1:cell:1:2', 0, '38')] },
+  });
+  const evidence = html.match(/<section id="decisive-finding"[^>]*>(.*?)<\/section>/s)[1];
+  assert.equal((html.match(/>Saturation \(%\)<\/caption>/g) || []).length, 1);
+  assert.match(evidence, />Saturation \(%\)<\/caption>/);
+  assert.ok(!evidence.includes('Other exhibit'));
+  assert.match(evidence, /href="#review-reasoning"[^>]*>Back to reasoning</);
+  assert.deepEqual([...evidence.matchAll(/<th scope="col"[^>]*>(.*?)<\/th>/gs)].map(m => m[1]), part.headers);
+  assert.deepEqual([...evidence.matchAll(/<th scope="row" data-comparison-label="true"[^>]*>(.*?)<\/th>/gs)].map(m => m[1]), ['First site', 'Second site']);
+  assert.deepEqual([...evidence.matchAll(/<td data-finding-mark="true"[^>]*>(.*?)<\/td>/gs)].map(m => m[1].replace(/<[^>]+>/g, '')), ['89', '38', '77', '70']);
+  assert.deepEqual(markedWords(evidence), ['38']);
+  assert.match(evidence, /<td data-finding-mark="true"[^>]*><mark[^>]*title="Your highlight"[^>]*>38<\/mark><\/td>/);
+  assert.ok(evidence.includes('Control'), 'the untargeted control row remains in the original table');
+});
+
 test('browser traversal through a native finding link restores its question without adding a history entry', async () => {
   const saved = { window: globalThis.window, document: globalThis.document };
   const visit = suffix => new URL(at(BLOCK_ID, suffix), 'https://example.test');

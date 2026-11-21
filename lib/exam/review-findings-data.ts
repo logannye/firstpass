@@ -124,6 +124,23 @@ export const reviewFindings: Record<string, FindingRecord> = {
       D: 'Loss of umbilical venous return would fit an interruption of placental flow, such as cord clamping after birth.',
     },
   },
+  q5855: {
+    questionHash: 'd7e7038c51922bc1bbac5116ac722f78869c5a1e15fb1ed677c95d113d97f564',
+    finding: {
+      target: {
+        kind: 'table', partIndex: 1, caption: 'Oxygen saturation (%)',
+        columns: ['Branch open', 'Branch occluded'],
+        rows: [
+          { label: 'Coronary sinus', values: ['89', '38'] },
+          { label: 'Right atrium', values: ['77', '70'] },
+        ],
+      },
+      why: 'Occluding the branch lowers oxygen saturation from 89% to 38% in the coronary sinus and from 77% to 70% in the right atrium. The larger fall in the coronary sinus places the entry there, before blood mixes in the right atrium.',
+    },
+    counterfactuals: {
+      D: 'If the branch emptied directly into the right atrium, the atrial saturation would fall with occlusion while the upstream coronary sinus saturation would stay near its initial value.',
+    },
+  },
   q6142: {
     questionHash: '3cc0eaf1cf3880ba1476a2f7b194da235c6cb5c2c8a2000b2fb70557ee9fda78',
     finding: {
