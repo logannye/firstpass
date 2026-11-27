@@ -1,7 +1,7 @@
 import type { Metadata, ResolvingMetadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { billingOffersLive } from '@/lib/billing/runtime';
+import { annualReferralOffered, billingOffersLive } from '@/lib/billing/runtime';
 import { LEGAL } from '@/lib/site/legal';
 import {
   accessSentence, priceSentence,
@@ -132,13 +132,17 @@ export default function Pricing() {
             </ul>
           </section>
         </div>
+        {renewing && annualReferralOffered() && <p className="mt-6 max-w-prose text-sm leading-relaxed text-muted">
+          The first ten eligible referred annual buyers get $10 back, and the classmate who referred them earns $20.{' '}
+          <Link href="/terms#annual-referrals" className="font-semibold text-chrome underline underline-offset-4">Referral details</Link>
+        </p>}
         <section aria-labelledby="plan-details" className="mt-14 max-w-3xl">
           <h2 id="plan-details" className="font-display text-2xl font-medium text-ink">The details</h2>
           <div className="mt-4 divide-y divide-rule border-y border-rule">
             <details className={fold}>
               <summary className={foldTitle}>{renewing ? 'Renewal and cancelling' : onePayment ? 'When your access ends' : 'Stop any time'}</summary>
               {renewing ? <div className={foldBody}>
-                <p>A monthly plan is US${LEGAL.payments.monthlyUsd} when you buy and US${LEGAL.payments.monthlyUsd} each month after that. An annual plan is US${LEGAL.payments.annualUsd} when you buy and US${LEGAL.payments.annualUsd} each year after that. Each renews until you cancel.</p>
+                <p>A new monthly plan is US${LEGAL.payments.monthlyUsd} when you buy and US${LEGAL.payments.monthlyUsd} each month after that. An annual plan is US${LEGAL.payments.annualUsd} when you buy and US${LEGAL.payments.annualUsd} each year after that. Each renews until you cancel. If you subscribed at US${LEGAL.payments.previousAnnualUsd} a year, your plan continues at that price until you cancel.</p>
                 <p>Cancel any time with Cancel renewal on your dashboard. You are not charged again, and you keep full access to the end of the month or year you have paid for. You then return to the free plan unless other paid or complimentary access remains.</p>
                 <p>Reports for days you have already sat stay yours, whether or not you have full access. A day already in progress can be finished.</p>
               </div> : onePayment ? <div className={foldBody}>

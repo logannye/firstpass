@@ -205,6 +205,10 @@ async function recordInvoice(db: any, stripe: Stripe, config: BillingConfig, own
   const outcome = forced === 'disputed' || charge.disputed ? 'disputed'
     : forced === 'refunded' || charge.amount_refunded >= charge.amount ? 'refunded' : 'paid';
   const pass: PassInput = { id: invoice.id, paidAt: iso(paidAt), expiresAt: new Date(line.period.end * 1000 + RENEWAL_GRACE_MS).toISOString(), kind: 'renewing' };
+  if (row.plan === 'annual' && invoice.billing_reason === 'subscription_create') {
+    pass.annualPurchaseAttempt = row.attempt;
+    if (charge.amount_refunded > 0 && charge.amount_refunded < charge.amount) pass.partialRefund = true;
+  }
   const transition = outcome === 'disputed' ? applyPassDispute : outcome === 'refunded' ? applyPassRefund : applyPassPayment;
   await changeMembership(db, owner.user_id, state => transition(state, pass));
   return outcome;

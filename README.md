@@ -971,6 +971,11 @@ on request within 14 days, and the refund covers the first payment only.
 has what was done and read that day and what has not been run: no purchase of a
 renewing plan has been made, in a sandbox or live.
 
+The annual-price update offers new annual buyers US$99 and keeps US$9 monthly
+pricing. Existing US$89 annual subscriptions renew at the agreed price. See
+[the cutover steps](docs/BILLING.md#us99-annual-price-cutover) for the separate
+Stripe price, environment setting and database migration.
+
 Setting `BILLING_LIVE_PURCHASES=0` pauses new purchases and keeps everything
 else running. A health check at `/api/billing/health` is asked every ten
 minutes by an outside monitor, which emails the support address when the

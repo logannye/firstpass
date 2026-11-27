@@ -132,7 +132,7 @@ test('a database without the renewing migration fails the schema check', async (
 });
 
 test('the preflight is handed the switch and the prices by the server\'s own configuration', () => {
-  const on = billingConfig(env.BILLING_ORIGIN, { ...env, BILLING_RENEWING: '1', STRIPE_RENEWING_MONTHLY_PRICE_ID: PRICES.monthly, STRIPE_RENEWING_ANNUAL_PRICE_ID: PRICES.annual });
+  const on = billingConfig(env.BILLING_ORIGIN, { ...env, BILLING_RENEWING: '1', STRIPE_RENEWING_MONTHLY_PRICE_ID: PRICES.monthly, STRIPE_RENEWING_ANNUAL_99_PRICE_ID: PRICES.annual });
   assert.deepEqual([on.renewingSwitch, on.renewingPrices], [true, PRICES]);
   const half = billingConfig(env.BILLING_ORIGIN, { ...env, BILLING_RENEWING: '1', STRIPE_RENEWING_MONTHLY_PRICE_ID: PRICES.monthly });
   assert.deepEqual([half.renewingSwitch, half.renewingPrices, half.renewingOffered], [true, null, false]);

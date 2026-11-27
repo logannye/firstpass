@@ -437,7 +437,7 @@ Use a checkout of the branch with the sandbox `.env.local` in it, as for the
    | Plan | Amount | Interval |
    | --- | --- | --- |
    | Monthly | 900 | every 1 month |
-   | Annual | 8900 | every 1 year |
+   | Annual | 9900 | every 1 year |
 
 3. Add three lines to that `.env.local`, then run the preflight.
    `renewing_setting`, `renewing_monthly_price`, `renewing_annual_price` and
@@ -445,7 +445,7 @@ Use a checkout of the branch with the sandbox `.env.local` in it, as for the
 
    ```sh
    STRIPE_RENEWING_MONTHLY_PRICE_ID=<the monthly price_…>
-   STRIPE_RENEWING_ANNUAL_PRICE_ID=<the annual price_…>
+   STRIPE_RENEWING_ANNUAL_99_PRICE_ID=<the annual price_…>
    BILLING_RENEWING=1
    ```
 
@@ -474,7 +474,7 @@ Use a checkout of the branch with the sandbox `.env.local` in it, as for the
 | Step | Required observation |
 | --- | --- |
 | Plans page and `/full-access` | The two prices, that the plan renews until cancelled, how to cancel, and the refund of the first payment only. Nothing about a further year after not passing, and no count of questions. |
-| Checkout | Stripe's page shows the plan chosen at US$9.00 a month or US$89.00 a year with tax included. Write down what it prints under the price and what it says about renewal: the product's name and description are printed there. |
+| Checkout | Stripe's page shows the plan chosen at US$9.00 a month or US$99.00 a year with tax included. Write down what it prints under the price and what it says about renewal: the product's name and description are printed there. |
 | Return | The dashboard shows "Payment pending" until the event arrives. The `billing=processing` return grants nothing by itself. |
 | After the event | The forwarder shows `200` for `checkout.session.completed` and for `invoice.paid`. The dashboard shows full access, the date the plan renews and its price, and a "Cancel renewal" button. |
 | Database | One row in `billing_renewing_subscriptions` with `status = 'active'`, the plan, the amount, the subscription and `current_period_end`. One pass in `memberships.state -> 'passes'` with `kind` `renewing`, ending 24 hours after the period Stripe's invoice line states. No new row in `billing_cap_jobs` or `billing_alerts`. |

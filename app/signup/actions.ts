@@ -5,6 +5,7 @@ import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
 import { createClient } from '@/lib/supabase/server';
 import { MIN_PASSWORD, requestOrigin, safeNext } from '@/lib/site/auth';
+import { SIGNUP_REFERRAL_COOKIE, signupReferralPath } from '@/lib/site/referral-path';
 import { forgetLinkCookies } from '@/lib/site/link-cookies';
 
 export type SignupState =
@@ -59,5 +60,13 @@ export async function signUp(_prev: SignupState, formData: FormData): Promise<Si
 
   // With it on, the reply is the same whether or not the address was already
   // registered, so this screen cannot be used to find out who has an account.
+  // The email callback address is allowlisted exactly. Keep the invitation
+  // in this browser while the confirmation link is opened at that address.
+  const jar = await cookies();
+  const invite = signupReferralPath(formData.get('next'));
+  if (invite) {
+    jar.set(SIGNUP_REFERRAL_COOKIE, invite, { httpOnly: true, sameSite: 'lax', path: '/', maxAge: 86400,
+      secure: (await requestOrigin()).startsWith('https://') });
+  } else if (jar.has(SIGNUP_REFERRAL_COOKIE)) jar.delete(SIGNUP_REFERRAL_COOKIE);
   return { status: 'sent', email };
 }

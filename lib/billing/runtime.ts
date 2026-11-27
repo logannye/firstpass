@@ -49,7 +49,7 @@ export function onePaymentOffered(env: Record<string, string | undefined> = proc
     (env.BILLING_INTEGRATION ?? 'managed_payments') === 'managed_payments';
 }
 
-// The renewing plans: US$9 a month or US$89 a year, charged again each period
+// The renewing plans: US$9 a month or US$99 a year, charged again each period
 // until the buyer cancels (lib/billing/renewing.ts). Off by default. On needs
 // the switch and BOTH recurring prices, two different ones, so a half-made
 // setting falls back to whatever was offered before and never to a plan that
@@ -60,7 +60,7 @@ export function onePaymentOffered(env: Record<string, string | undefined> = proc
 // earned and the servicing of a purchase already made (its renewals, its
 // cancellation, refunds and disputes) do not read it.
 export function renewingPriceIds(env: Record<string, string | undefined> = process.env): { monthly: string; annual: string } | null {
-  const monthly = env.STRIPE_RENEWING_MONTHLY_PRICE_ID ?? '', annual = env.STRIPE_RENEWING_ANNUAL_PRICE_ID ?? '';
+  const monthly = env.STRIPE_RENEWING_MONTHLY_PRICE_ID ?? '', annual = env.STRIPE_RENEWING_ANNUAL_99_PRICE_ID ?? '';
   const valid = (value: string) => /^price_[A-Za-z0-9_]+$/.test(value);
   return valid(monthly) && valid(annual) && monthly !== annual ? { monthly, annual } : null;
 }
@@ -80,4 +80,10 @@ export function fullAccessOffer(env: Record<string, string | undefined> = proces
 // Servicing existing purchases must survive a pause in new offers.
 export function serviceConfigured(env: Record<string, string | undefined> = process.env): boolean {
   return env.BILLING_PROVIDER_MODE === 'test' || env.BILLING_PROVIDER_MODE === 'live';
+}
+
+// A separate switch opens the ten-buyer pilot only while new annual
+// subscriptions are actually on sale. Fulfillment survives closing enrollment.
+export function annualReferralOffered(env: Record<string, string | undefined> = process.env, now = Date.now()): boolean {
+  return env.BILLING_ANNUAL_REFERRALS === '1' && billingOffersLive(env, now) && renewingOffered(env);
 }

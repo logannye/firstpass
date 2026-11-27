@@ -83,7 +83,7 @@ test('student dashboard reads start together only after the authoritative sign-i
     '@/lib/exam/db': { serviceClient: () => ({}) },
     '@/lib/exam/progress': { loadProgress: () => pending('progress') }, '@/lib/exam/report': { listExamDays: () => pending('days') },
     '@/lib/supabase/dashboard-user': { dashboardUser: () => account },
-    '../Progress': {}, '../Plan': {}, '@/lib/billing/runtime': { billingLive: () => true, billingOffersLive: () => true, serviceConfigured: () => true },
+    '../Progress': {}, '../Plan': {}, '@/lib/billing/runtime': { annualReferralOffered: () => false, billingLive: () => true, billingOffersLive: () => true, serviceConfigured: () => true },
     '@/lib/billing/membership': { planFor: () => pending('plan') },
   });
   const finished = Page({ searchParams: Promise.resolve({}) });

@@ -11,7 +11,7 @@ import { LIST_LIMIT, listExamDays, type DayListRow } from '@/lib/exam/report';
 import { dashboardUser } from '@/lib/supabase/dashboard-user';
 import { BySubject, HowYouAreDoing, RecentBlocks, Today } from '../Progress';
 import { FullAccessPrompt, Plan } from '../Plan';
-import { billingLive, billingOffersLive, serviceConfigured } from '@/lib/billing/runtime';
+import { annualReferralOffered, billingLive, billingOffersLive, serviceConfigured } from '@/lib/billing/runtime';
 import { planFor } from '@/lib/billing/membership';
 
 export const metadata: Metadata = { title: 'Dashboard', robots: { index: false, follow: false } };
@@ -134,6 +134,9 @@ export default async function Dashboard({
             <Notice tone="info">Your password has been changed.</Notice>
           </div>
         )}
+        {notice === 'referral-saved' && <div className="mb-8 max-w-prose">
+          <Notice tone="info">Your referral is saved. If your first purchase is annual and a place is available when you pay, you qualify for $10 back.</Notice>
+        </div>}
         {attention && planSection}
         <Today
           running={running && running.kind === 'running' ? running : null}
@@ -149,6 +152,11 @@ export default async function Dashboard({
         <BySubject progress={progress} canPractice={examDays !== null && !running && !open} />
         <RecentBlocks progress={progress} />
         {!attention && planSection}
+        {annualReferralOffered() && <section aria-labelledby="refer-classmate" className="mt-12 border-t border-rule pt-8">
+          <h2 id="refer-classmate" className="font-display text-2xl font-medium text-ink">Refer a classmate</h2>
+          <p className="mt-2 max-w-prose text-muted">Give a classmate $10 back on annual access and earn $20 if their purchase qualifies.</p>
+          <Link className={rowLink + ' mt-3 inline-block'} href="/refer">Get my referral link</Link>
+        </section>}
 
         <section aria-labelledby="exam-days" className="mt-16 border-t border-rule pt-10">
           <h2 id="exam-days" className="font-display text-[1.75rem] font-medium leading-tight tracking-[-0.01em] text-ink">

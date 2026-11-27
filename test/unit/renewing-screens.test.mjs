@@ -35,8 +35,8 @@ const visible = html => html.replace(/<[^>]+>/g, ' ').replace(/&#x27;/g, "'").re
 const inOrder = (text, phrases) => { let at = -1; for (const phrase of phrases) { const next = text.indexOf(phrase, at + 1); assert.ok(next > at, `"${phrase}" is missing or out of place`); at = next; } };
 
 // The server's switches, set for the length of one check and put back after.
-const SWITCH = ['BILLING_RENEWING', 'STRIPE_RENEWING_MONTHLY_PRICE_ID', 'STRIPE_RENEWING_ANNUAL_PRICE_ID', 'BILLING_ONE_PAYMENT', 'STRIPE_ONE_PAYMENT_PRICE_ID', 'BILLING_INTEGRATION'];
-const ON = { BILLING_RENEWING: '1', STRIPE_RENEWING_MONTHLY_PRICE_ID: 'price_renewmonthly', STRIPE_RENEWING_ANNUAL_PRICE_ID: 'price_renewannual' };
+const SWITCH = ['BILLING_RENEWING', 'STRIPE_RENEWING_MONTHLY_PRICE_ID', 'STRIPE_RENEWING_ANNUAL_99_PRICE_ID', 'BILLING_ONE_PAYMENT', 'STRIPE_ONE_PAYMENT_PRICE_ID', 'BILLING_INTEGRATION'];
+const ON = { BILLING_RENEWING: '1', STRIPE_RENEWING_MONTHLY_PRICE_ID: 'price_renewmonthly', STRIPE_RENEWING_ANNUAL_99_PRICE_ID: 'price_renewannual' };
 async function withSettings(settings, run) {
   const prior = Object.fromEntries(SWITCH.map(key => [key, process.env[key]]));
   for (const key of SWITCH) delete process.env[key];
@@ -81,16 +81,16 @@ async function withNetwork(reply, run) {
 const AFTER = 'Cancel any time on your dashboard. You are not charged again, and you keep full access to the end of the time you have paid for. ' +
   'Your first payment is refunded in full if you ask within 14 days of it. The refund covers the first payment only, not renewals. ' +
   'Prices are in US dollars. If you choose another currency at checkout, Stripe converts the price at its own rate, which includes a conversion fee, so the total in that currency is not fixed.';
-const CHOICES = 'Choose your plan Monthly US$9 a month, tax included Annual US$89 a year, tax included ';
+const CHOICES = 'Choose your plan Monthly US$9 a month, tax included Annual US$99 a year, tax included ';
 const WORDING = {
   monthly: `${CHOICES}Charged when you buy, then every month until you cancel. Agree and continue to payment ` +
     `By continuing you agree to pay US$9 now and US$9 every month after that until you cancel, and to the terms of use (opens in a new tab). ${AFTER}`,
   annual: `${CHOICES}Charged when you buy, then every year until you cancel. Agree and continue to payment ` +
-    `By continuing you agree to pay US$89 now and US$89 every year after that until you cancel, and to the terms of use (opens in a new tab). ${AFTER}`,
+    `By continuing you agree to pay US$99 now and US$99 every year after that until you cancel, and to the terms of use (opens in a new tab). ${AFTER}`,
 };
 
 test('the renewing wording a buyer agrees to is held to its recorded version, for each plan', () => {
-  assert.equal(terms.RENEWING_TERMS_VERSION, 'firstpass-renewing-step1-v1');
+  assert.equal(terms.RENEWING_TERMS_VERSION, 'firstpass-renewing-step1-v2');
   const screen = actions('RenewingPurchase');
   assert.equal(screen.text(), WORDING.monthly, 'the monthly plan is the one selected when the screen opens');
   screen.radios()[1].props.onChange();
@@ -104,7 +104,7 @@ test('where the student pays, the screen says what is charged, how often, how to
   for (const [plan, index] of [['monthly', 0], ['annual', 1]]) {
     const screen = actions('RenewingPurchase');
     screen.radios()[index].props.onChange();
-    const text = screen.text(), period = plan === 'monthly' ? 'month' : 'year', usd = plan === 'monthly' ? 9 : 89;
+    const text = screen.text(), period = plan === 'monthly' ? 'month' : 'year', usd = plan === 'monthly' ? 9 : 99;
     inOrder(text, [`US$${usd} a ${period}, tax included`, `then every ${period} until you cancel`, 'Agree and continue to payment',
       `agree to pay US$${usd} now and US$${usd} every ${period} after that until you cancel`, 'terms of use',
       'Cancel any time on your dashboard', 'first payment is refunded in full if you ask within 14 days', 'first payment only, not renewals']);
@@ -124,7 +124,7 @@ test('pressing the button agrees to the current wording for the plan chosen and 
       await screen.buttons()[0].props.onClick();
       await screen.buttons()[0].props.onClick();
       assert.deepEqual(calls.map(c => [c.url, c.init.method, JSON.parse(c.init.body)]),
-        [['/api/billing/renewing', 'POST', { termsAccepted: true, termsVersion: 'firstpass-renewing-step1-v1', plan }]], 'the screen sends no price: the server charges its own');
+        [['/api/billing/renewing', 'POST', { termsAccepted: true, termsVersion: 'firstpass-renewing-step1-v2', plan }]], 'the screen sends no price: the server charges its own');
       assert.deepEqual(destinations, ['https://checkout.stripe.com/c/pay/cs_test_1']);
       assert.equal(screen.buttons()[0].props.disabled, true, 'held until the browser has left');
     });
@@ -233,7 +233,7 @@ test('the purchase page shows the purchase the account\'s plan carries, in the w
 function pricingModule() {
   return loadTypeScript(new URL('../../app/pricing/page.tsx', import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link, 'next/navigation': { notFound() { throw new Error('unexpected 404'); } },
-    '@/lib/billing/runtime': { billingOffersLive: () => true }, '@/lib/site/legal': { LEGAL }, '@/lib/site/pricing-copy': pricingCopy,
+    '@/lib/billing/runtime': { annualReferralOffered: () => false, billingOffersLive: () => true }, '@/lib/site/legal': { LEGAL }, '@/lib/site/pricing-copy': pricingCopy,
     '@/lib/site/page-metadata': pageMetadataModule,
     '@/components/site/SiteChrome': { SiteFooter: empty, SiteHeader: empty, buttonPrimary: '', buttonQuiet: '' },
     '@/components/site/Wordmark': { Mark: () => null }, '@/lib/site/signed-in-copy': signedInCopy, './PlanHeld': planStandIn(),
@@ -244,7 +244,7 @@ function legalPage(path, { offers = true, servicing = true } = {}) {
   const LegalPage = ({ sections }) => jsx.jsx('main', { children: sections.map(s => jsx.jsx('section', { id: s.id, children: s.body }, s.id)) });
   const module = loadTypeScript(new URL(`../../app/${path}/page.tsx`, import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link,
-    '@/lib/billing/runtime': { billingOffersLive: () => offers, serviceConfigured: () => servicing },
+    '@/lib/billing/runtime': { annualReferralOffered: () => false, billingOffersLive: () => offers, serviceConfigured: () => servicing },
     '@/lib/site/legal': { LEGAL }, '@/lib/site/pricing-copy': pricingCopy,
     '@/components/site/Legal': { LegalPage, ContactEmail: () => LEGAL.contactEmail, Operator: () => LEGAL.operator },
   });
@@ -257,12 +257,12 @@ test('with the switch on the plans page states both prices, that they renew, how
     const html = pricingPage(); const page = visible(html);
     inOrder(page, [
       '100 questions a week', 'Create a free account',
-      'US$9 a month, or US$89 a year. Tax included.',
+      'US$9 a month, or US$99 a year. Tax included.',
       'Your plan renews each month or each year until you cancel. Cancel any time on your dashboard.',
       'Get full access', 'Your first payment is refunded in full if you ask within 14 days of it. The refund covers the first payment only, not renewals.',
       'Study blocks with no weekly allowance.', 'The full exam day and a report when it is over.',
       'Renewal and cancelling',
-      'A monthly plan is US$9 when you buy and US$9 each month after that. An annual plan is US$89 when you buy and US$89 each year after that. Each renews until you cancel.',
+      'A new monthly plan is US$9 when you buy and US$9 each month after that. An annual plan is US$99 when you buy and US$99 each year after that. Each renews until you cancel.',
       'Cancel any time with Cancel renewal on your dashboard. You are not charged again, and you keep full access to the end of the month or year you have paid for.',
       'Reports for days you have already sat stay yours',
       'A full refund of your first payment within 14 days',
@@ -276,7 +276,7 @@ test('with the switch on the plans page states both prices, that they renew, how
     assert.equal(html.match(/<details/g).length, 5, 'every other heading keeps its place');
     assert.equal(html.match(/href="\/full-access"/g).length, 1); assert.match(html, /href="\/terms#paid-plans"/);
     const metadata = pricingCopy.plansDescription(pricingCopy.shownOffer());
-    assert.equal(metadata, 'Plans for USMLE Step 1 practice on firstpass: start free, or rehearse the whole exam day. US$9 a month, or US$89 a year. Tax included.');
+    assert.equal(metadata, 'Plans for USMLE Step 1 practice on firstpass: start free, or rehearse the whole exam day. US$9 a month, or US$99 a year. Tax included.');
     assert.ok(metadata.length <= 160, 'a search result cuts the line near 160 characters');
   });
 });
@@ -287,8 +287,8 @@ test('with the switch on the Terms state the price, the renewal, how to cancel a
     inOrder(paid, [
       'These terms apply when you buy full access.',
       'Monthly and annual plans',
-      'Full access is US$9 a month or US$89 a year, including tax. You choose the plan when you buy.',
-      'Your plan renews automatically. The first payment is taken when you buy. A monthly plan is then charged US$9 each month, and an annual plan US$89 each year, to your payment method, until you cancel.',
+      'For a new plan, full access is US$9 a month or US$99 a year, including tax. You choose the plan when you buy.',
+      'Your plan renews automatically. The first payment is taken when you buy. Your payment method is charged the price you agreed to each month or year until you cancel. If you subscribed at US$89 a year, your annual renewal stays at US$89 until you cancel.',
       'Stripe may offer payment in another currency.',
       'Cancel any time with the Cancel renewal button on your dashboard. Cancelling stops every future charge. You keep full access to the end of the month or year you have already paid for.',
       'If you cannot sign in, write to support@firstpassmd.com and we will cancel it for you.',
@@ -317,11 +317,11 @@ test('with the switch on the Terms state the price, the renewal, how to cancel a
 });
 
 test('the renewing figures on every screen come from lib/site/legal.ts', () => {
-  assert.deepEqual([LEGAL.payments.monthlyUsd, LEGAL.payments.annualUsd, LEGAL.payments.refundDays], [9, 89, 14]);
+  assert.deepEqual([LEGAL.payments.monthlyUsd, LEGAL.payments.annualUsd, LEGAL.payments.refundDays], [9, 99, 14]);
   assert.deepEqual([terms.RENEWING_PLANS.monthly.usd, terms.RENEWING_PLANS.annual.usd], [LEGAL.payments.monthlyUsd, LEGAL.payments.annualUsd]);
   for (const file of ['app/pricing/page.tsx', 'app/terms/page.tsx', 'app/dashboard/PlanActions.tsx', 'app/dashboard/Plan.tsx', 'app/about/page.tsx',
     'app/full-access/page.tsx', 'lib/site/pricing-copy.ts', 'lib/site/structured-data.ts', 'lib/site/llms.ts', 'lib/billing/renewing.ts', 'app/api/billing/renewing/route.ts']) {
-    assert.doesNotMatch(read(file).replace(/\/\/.*$/gm, '').replace(/\{\/\*[\s\S]*?\*\/\}/g, ''), /US\$\s?(9|89)\b|\b(900|8900)\b/, `${file} types a renewing price of its own`);
+    assert.doesNotMatch(read(file).replace(/\/\/.*$/gm, '').replace(/\{\/\*[\s\S]*?\*\/\}/g, ''), /US\$\s?(9|89|99)\b|\b(900|8900|9900)\b/, `${file} types a renewing price of its own`);
   }
 });
 
@@ -364,8 +364,10 @@ test('the dashboard says when a plan renews and at what price, and offers the wa
   inOrder(monthly, ['Full access', `Your monthly plan renews on ${RENEWS} at US$9, and each month after that until you cancel. Cancel renewal before then and you are not charged again.`,
     'Manage payment', 'Cancel renewal']);
   assert.doesNotMatch(monthly, /Full access until|Get full access|Stop future payments|payments? left|You paid once|do not pass|promise/);
-  const annual = visible(panel(held({ plan: 'annual', amountUsd: 89 })));
-  assert.ok(annual.includes(`Your annual plan renews on ${RENEWS} at US$89, and each year after that until you cancel.`));
+  for (const amountUsd of [89, 99]) {
+    const annual = visible(panel(held({ plan: 'annual', amountUsd })));
+    assert.ok(annual.includes(`Your annual plan renews on ${RENEWS} at US$${amountUsd}, and each year after that until you cancel.`));
+  }
 });
 
 test('a cancelled plan says it will not be charged again and until when access runs, with nothing left to cancel', () => {
@@ -395,18 +397,18 @@ test('a renewing page that is pending, or was opened earlier, uses the check tha
 test('a free account is shown the offer in the words chosen for it, at the price it would pay', () => {
   const { FullAccessPrompt } = planModule();
   const prompt = offer => visible(renderToStaticMarkup(jsx.jsx(FullAccessPrompt, { offer })));
-  assert.equal(prompt('renewing'), 'You are on the free plan. Full access gives you study blocks with no weekly allowance, and the full exam day and its report. US$9 a month, or US$89 a year. Tax included. Get full access See the plans');
+  assert.equal(prompt('renewing'), 'You are on the free plan. Full access gives you study blocks with no weekly allowance, and the full exam day and its report. US$9 a month, or US$99 a year. Tax included. Get full access See the plans');
   assert.ok(prompt('one_payment').includes('One payment of US$59, including tax, for 730 days of full access.'));
   assert.ok(prompt(undefined).includes('US$15 a month, including tax. The fourth payment is the last.'));
 });
 
 test('search engines and assistants are given the renewing prices while they are on sale', () => {
   const llms = llmsText('https://firstpassmd.com', 'renewing');
-  assert.ok(llms.includes('- [Plans](https://firstpassmd.com/pricing): US$9 a month, or US$89 a year. Tax included.'));
+  assert.ok(llms.includes('- [Plans](https://firstpassmd.com/pricing): US$9 a month, or US$99 a year. Tax included.'));
   assert.doesNotMatch(llmsText('https://firstpassmd.com', 'none'), /US\$/);
   const app = siteGraph('https://firstpassmd.com', 'renewing')['@graph'].find(node => node.offers);
   assert.deepEqual(app.offers.map(offer => [offer.name, offer.price ?? offer.priceSpecification.price, offer.priceSpecification?.unitCode]),
-    [['Free', '0', undefined], ['Full access, monthly', '9', 'MON'], ['Full access, annual', '89', 'ANN']]);
+    [['Free', '0', undefined], ['Full access, monthly', '9', 'MON'], ['Full access, annual', '99', 'ANN']]);
   for (const offer of app.offers.slice(1)) {
     assert.equal(offer.priceSpecification.priceCurrency, 'USD');
     assert.match(offer.description, /Renews until cancelled\.$/);
@@ -414,9 +416,9 @@ test('search engines and assistants are given the renewing prices while they are
 });
 
 test('with the switch off, or half set, none of the renewing wording is shown anywhere', async () => {
-  const wording = /US\$9\b|US\$89|renew|Monthly and annual|Earlier purchase|Cancel renewal|first payment only/i;
-  const halfSet = [{}, { BILLING_RENEWING: '1' }, { ...ON, BILLING_RENEWING: 'true' }, { ...ON, STRIPE_RENEWING_ANNUAL_PRICE_ID: '' },
-    { ...ON, STRIPE_RENEWING_ANNUAL_PRICE_ID: ON.STRIPE_RENEWING_MONTHLY_PRICE_ID }, { ...ON, BILLING_INTEGRATION: 'standard' }];
+  const wording = /US\$9\b|US\$99|renew|Monthly and annual|Earlier purchase|Cancel renewal|first payment only/i;
+  const halfSet = [{}, { BILLING_RENEWING: '1' }, { ...ON, BILLING_RENEWING: 'true' }, { ...ON, STRIPE_RENEWING_ANNUAL_99_PRICE_ID: '' },
+    { ...ON, STRIPE_RENEWING_ANNUAL_99_PRICE_ID: ON.STRIPE_RENEWING_MONTHLY_PRICE_ID }, { ...ON, BILLING_INTEGRATION: 'standard' }];
   for (const settings of halfSet) {
     await withSettings(settings, () => {
       assert.equal(pricingCopy.shownOffer(), 'capped', JSON.stringify(settings));
@@ -477,4 +479,21 @@ test('only the public pages read the switch, and the agreement is sent from one 
   // A client file must not pull the site's server chrome in with it.
   assert.doesNotMatch(read('app/dashboard/PlanActions.tsx'), /SiteChrome/);
   assert.match(read('package.json'), /"test:unit": "BILLING_ONE_PAYMENT= BILLING_RENEWING= node /);
+});
+
+test('referred purchase starts on annual and sends the invitation and US payout acknowledgment, never a discount', async () => {
+  const referralCode = '3a730d5c-6690-41cd-9185-6641a3ed2f9a';
+  const screen = actions('RenewingPurchase', { referralCode });
+  assert.equal(screen.radios().length, 1);
+  assert.equal(screen.radios()[0].props.value, 'annual');
+  assert.match(screen.text(), /US\$99 a year/);
+  assert.match(screen.text(), /PayPal or Venmo/);
+  await withNetwork(() => Response.json({ error: 'This referral is unavailable.' }, { status: 409 }), async (calls, destinations) => {
+    await screen.buttons()[0].props.onClick();
+    assert.deepEqual(JSON.parse(calls[0].init.body), {
+      termsAccepted: true, termsVersion: terms.RENEWING_TERMS_VERSION, plan: 'annual', referralCode, usReferralEligible: true,
+    });
+    assert.deepEqual(destinations, []);
+    assert.match(screen.text(), /This referral is unavailable/);
+  });
 });

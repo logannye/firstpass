@@ -69,6 +69,9 @@ function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
           and highlights with the corresponding block.
         </p>
 
+        <h3>Annual referrals</h3>
+        <p>If you participate, we record the invitation, the referring and referred accounts, the eligible purchase and payout status. We use your account email to contact you privately and arrange your reward through US PayPal or Venmo. The payout provider receives the delivery information it needs to process your reward. Your classmate does not receive your payment details or account email from FirstPass.</p>
+
         <h3>Technical records</h3>
         <p>
           Like every website, the services that host firstpass keep a log of requests: your IP address,
@@ -97,6 +100,7 @@ function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
       <>
         <p>firstpass sets only the cookies it needs to work:</p>
         <ul>
+          <li>if you sign up from an invitation and need to confirm your email, a cookie keeps the referral link in that browser for up to one day;</li>
           <li>sign-in cookies, which keep you signed in as you move between pages;</li>
           <li>
             one cookie that lasts up to an hour after you ask for a password reset. It holds the email

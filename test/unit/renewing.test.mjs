@@ -1,4 +1,4 @@
-// Renewing plans: US$9 a month or US$89 a year, charged again each period
+// Renewing plans: US$9 a month or US$99 a year, charged again each period
 // until the buyer cancels.
 //
 // What these hold, in the order a plan lives: Checkout opens only when the
@@ -28,7 +28,7 @@ import { env } from './billing-fixtures.mjs';
 import { renewingFixture, config, T, USER, PRICES, AMOUNTS, SPAN, iso, RENEWING_MARKER } from './renewing-fixtures.mjs';
 
 const DAY = 86400000, MINUTE = 60000;
-const ON = { BILLING_RENEWING: '1', STRIPE_RENEWING_MONTHLY_PRICE_ID: PRICES.monthly, STRIPE_RENEWING_ANNUAL_PRICE_ID: PRICES.annual };
+const ON = { BILLING_RENEWING: '1', STRIPE_RENEWING_MONTHLY_PRICE_ID: PRICES.monthly, STRIPE_RENEWING_ANNUAL_99_PRICE_ID: PRICES.annual };
 const access = f => entitlement(f.member.state, f.now, true);
 const consent = plan => ({ version: RENEWING_TERMS_VERSION, plan });
 const start = (f, plan = 'monthly', overrides = {}) => startRenewing(f.db, f.stripe, { ...config, ...overrides }, USER, f.now, consent(plan));
@@ -55,10 +55,10 @@ function assertUntouched(f) {
   for (const table of CAPPED_TABLES) assert.equal(f.tablesRead().includes(table), false, `${table} was read`);
 }
 
-test('the prices are the ones the site states: US$9 a month and US$89 a year', () => {
-  assert.deepEqual(RENEWING_PLANS, { monthly: { usd: 9, interval: 'month' }, annual: { usd: 89, interval: 'year' } });
+test('the prices are the ones the site states: US$9 a month and US$99 a year', () => {
+  assert.deepEqual(RENEWING_PLANS, { monthly: { usd: 9, interval: 'month' }, annual: { usd: 99, interval: 'year' } });
   assert.equal(LEGAL.payments.monthlyUsd, 9);
-  assert.equal(LEGAL.payments.annualUsd, 89);
+  assert.equal(LEGAL.payments.annualUsd, 99);
   assert.equal(renewingPlan('monthly') && renewingPlan('annual'), true);
   for (const other of ['weekly', '', null, undefined, 'Monthly', 9]) assert.equal(renewingPlan(other), false, String(other));
 });
@@ -68,10 +68,11 @@ test('the switch is off unless it is set with both prices, and a half-made setti
   assert.equal(fullAccessOffer({}), 'capped');
   assert.equal(fullAccessOffer(ON), 'renewing');
   for (const settings of [{ BILLING_RENEWING: '1' }, { ...ON, BILLING_RENEWING: 'true' }, { ...ON, BILLING_RENEWING: '0' },
-    { ...ON, STRIPE_RENEWING_MONTHLY_PRICE_ID: '' }, { ...ON, STRIPE_RENEWING_ANNUAL_PRICE_ID: undefined },
-    { ...ON, STRIPE_RENEWING_ANNUAL_PRICE_ID: 'prod_notaprice' },
+    { ...ON, STRIPE_RENEWING_MONTHLY_PRICE_ID: '' }, { ...ON, STRIPE_RENEWING_ANNUAL_99_PRICE_ID: undefined },
+    { ...ON, STRIPE_RENEWING_ANNUAL_99_PRICE_ID: 'prod_notaprice' },
+    { ...ON, STRIPE_RENEWING_ANNUAL_99_PRICE_ID: undefined, STRIPE_RENEWING_ANNUAL_PRICE_ID: 'price_legacy89' },
     // One price for both plans would charge the monthly price for a year, or the reverse.
-    { ...ON, STRIPE_RENEWING_ANNUAL_PRICE_ID: PRICES.monthly }, { ...ON, BILLING_INTEGRATION: 'standard' }]) {
+    { ...ON, STRIPE_RENEWING_ANNUAL_99_PRICE_ID: PRICES.monthly }, { ...ON, BILLING_INTEGRATION: 'standard' }]) {
     assert.equal(renewingOffered(settings), false, JSON.stringify(settings));
     assert.equal(fullAccessOffer(settings), 'capped', JSON.stringify(settings));
   }
@@ -119,7 +120,7 @@ test('Checkout is refused unless the switch offers the plans and the buyer agree
     await assert.rejects(start(f, 'monthly', overrides), /renewing plans are not enabled/, JSON.stringify(overrides));
   }
   for (const given of [undefined, { version: RENEWING_TERMS_VERSION }, { version: RENEWING_TERMS_VERSION, plan: 'weekly' },
-    { version: PAYMENT_MANDATE_VERSION, plan: 'monthly' }, { version: ONE_PAYMENT_TERMS_VERSION, plan: 'annual' }, { version: '', plan: 'monthly' }]) {
+    { version: 'firstpass-renewing-step1-v1', plan: 'annual' }, { version: PAYMENT_MANDATE_VERSION, plan: 'monthly' }, { version: ONE_PAYMENT_TERMS_VERSION, plan: 'annual' }, { version: '', plan: 'monthly' }]) {
     await assert.rejects(startRenewing(f.db, f.stripe, config, USER, f.now, given), /payment terms consent is required/, JSON.stringify(given));
   }
   assert.equal(f.count('checkout.create'), 0);
@@ -146,7 +147,8 @@ test('a paid Checkout grants the period it paid for, once, and records the plan'
   for (const plan of ['monthly', 'annual']) {
     const { f, session, sub, invoice, row } = await subscribed(renewingFixture(), plan);
     const periodEnd = (T / 1000 + SPAN[plan]) * 1000;
-    assert.deepEqual(f.member.state.passes, [{ id: invoice.id, paidAt: iso(T), expiresAt: iso(periodEnd + RENEWAL_GRACE_MS), status: 'paid', kind: 'renewing' }]);
+    assert.deepEqual(f.member.state.passes, [{ id: invoice.id, paidAt: iso(T), expiresAt: iso(periodEnd + RENEWAL_GRACE_MS), status: 'paid', kind: 'renewing',
+      ...(plan === 'annual' ? { annualPurchaseAttempt: row.attempt } : {}) }]);
     assert.deepEqual([access(f).full, access(f).until], [true, iso(periodEnd + RENEWAL_GRACE_MS)]);
     assert.deepEqual([row.status, row.subscription_id, row.provider_status, row.current_period_end, row.ends_at],
       ['active', sub.id, 'active', iso(periodEnd), null]);
@@ -271,6 +273,33 @@ test('cancelling is refused cleanly when there is nothing to cancel or Stripe wi
   await assert.rejects(cancelRenewing(stuck.f.db, stuck.f.stripe, config, USER), /could not be stopped/, 'never reported as cancelled when it is not');
 });
 
+test('a legacy $89 Checkout, renewal and refund use the saved price even after it is off sale', async () => {
+  const { f, session, row } = await opened(renewingFixture(), 'annual');
+  // Reconstruct the page and consent as held by Stripe and the database at cutover.
+  const priceId = 'price_annual_legacy';
+  f.prices[priceId] = { ...f.prices[PRICES.annual], id: priceId, unit_amount: 8900, active: false };
+  const priorTerms = 'firstpass-renewing-step1-v1';
+  Object.assign(row, { price_id: priceId, amount_cents: 8900, terms_version: priorTerms });
+  Object.assign(session, { price: priceId, amount_total: 8900 });
+  session.line_items.data[0].price.id = priceId;
+  for (const metadata of [session.metadata, session.subscription_data.metadata]) {
+    Object.assign(metadata, { renewing_terms: priorTerms, amount_cents: '8900' });
+  }
+  const first = f.pay(session.id);
+  await deliver(f, f.sessionEvent('checkout.session.completed', session.id));
+  assert.equal(first.invoice.amount_paid, 8900);
+  assert.equal((await planFor(f.db, USER, f.now, true, ON)).renewing.amountUsd, 89);
+  const second = f.renew(first.sub.id);
+  assert.equal(second.invoice.amount_paid, 8900);
+  await deliver(f, f.event('invoice.paid', second.invoice));
+  assert.deepEqual(f.member.state.passes.map(p => p.status), ['paid', 'paid']);
+  f.charges.get(first.charge.id).amount_refunded = 8900;
+  await deliver(f, f.event('charge.refunded', f.charges.get(first.charge.id)));
+  assert.deepEqual(f.member.state.passes.map(p => p.status), ['refunded', 'paid']);
+  assert.equal(f.subs.get(first.sub.id).status, 'canceled');
+  assert.deepEqual(f.alerts, []);
+});
+
 test('a first payment refunded in full ends its access and the plan, and a late paid event cannot bring either back', async () => {
   for (const [type, change, status] of [['charge.refunded', c => { c.amount_refunded = c.amount; }, 'refunded'], ['charge.dispute.created', c => { c.disputed = true; }, 'disputed']]) {
     const { f, sub, invoice, charge } = await subscribed();
@@ -299,6 +328,17 @@ test('a first payment already refunded or disputed when it is first confirmed ne
     assert.equal(f.rows[0].status, 'ended');
     assertUntouched(f);
   }
+});
+
+test('an initial annual partial refund disqualifies the referral while preserving paid access through replay', async () => {
+  const { f, invoice, charge, row } = await subscribed(renewingFixture(), 'annual');
+  const current = f.charges.get(charge.id);
+  current.amount_refunded = 1;
+  await deliver(f, f.event('charge.refunded', current));
+  current.amount_refunded = 0;
+  await deliver(f, f.event('invoice.paid', invoice));
+  const pass = f.member.state.passes[0];
+  assert.deepEqual([pass.annualPurchaseAttempt, pass.partialRefund, pass.status], [row.attempt, true, 'paid']);
 });
 
 test('a refund of one renewal reverses that period only; a partial refund reverses nothing', async () => {
@@ -442,7 +482,7 @@ test('the plan summary carries the offer, the plan and what the dashboard may do
   const plan = await planFor(f.db, USER, f.now, true, ON);
   const periodEnd = iso(invoice.lines.data[0].period.end * 1000);
   assert.deepEqual([plan.full, plan.source, plan.canCheckout, plan.canCancelRenewal, plan.canStop, plan.paymentState], [true, 'renewing', false, true, false, null]);
-  assert.deepEqual(plan.renewing, { plan: 'annual', amountUsd: 89, renewsAt: periodEnd, endsAt: null, unpaid: false });
+  assert.deepEqual(plan.renewing, { plan: 'annual', amountUsd: 99, renewsAt: periodEnd, endsAt: null, unpaid: false });
   // A plan already bought is shown and can be cancelled with the offer switched off.
   const off = await planFor(f.db, USER, f.now, true, {});
   assert.deepEqual([off.offer, off.renewing?.plan, off.canCancelRenewal, off.source], ['capped', 'annual', true, 'renewing']);

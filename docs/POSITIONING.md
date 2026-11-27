@@ -419,9 +419,9 @@ been offered since November 16, 2026. What a new buyer is offered follows the
 server's switches ([BILLING.md](BILLING.md#live-state-november-15-2026)): one
 payment of US$59 until November 17, 2026, and the renewing plans since.
 
-The renewing plans (on sale since November 17, 2026, Pacific time) are US$9 a month
-or US$89 a year, tax included, charged again each period until the buyer
-cancels. The owner's wording for what they buy is "Study blocks with no weekly
+The new renewing plans are US$9 a month or US$99 a year, tax included.
+Annual plans bought at US$89 keep that renewal price. Each plan renews at
+the agreed price until the buyer cancels. The owner's wording for what they buy is "Study blocks with no weekly
 allowance, and the full exam day." No page says "unlimited", and no page states
 or implies how many questions there are. The plans page and the purchase screen
 say that the plan renews, how to cancel, and that the 14-day full refund covers

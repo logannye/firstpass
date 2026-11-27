@@ -12,6 +12,7 @@ import { readFileSync } from 'node:fs';
 import * as jsx from 'react/jsx-runtime';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
+import * as referralPath from '../../lib/site/referral-path.ts';
 import { startDecision } from '../../lib/billing/start-decision.ts';
 import * as pricingCopy from '../../lib/site/pricing-copy.ts';
 import { CRAWL_DISALLOWED, indexedPaths } from '../../lib/site/url.ts';
@@ -101,7 +102,7 @@ function signupAction() {
     'next/cache': { revalidatePath() {} }, 'next/headers': { cookies: async () => ({}) }, 'next/navigation': navigation,
     '@/lib/supabase/server': { createClient: async () => ({ auth: { signUp: async request => { asked.push(request); return { data: { session: {} }, error: null }; } } }) },
     '@/lib/site/auth': { MIN_PASSWORD: 12, requestOrigin: async () => 'https://example.test', safeNext },
-    '@/lib/site/link-cookies': { forgetLinkCookies() {} },
+    '@/lib/site/link-cookies': { forgetLinkCookies() {} }, '@/lib/site/referral-path': referralPath,
   });
   return { asked, submit: fields => destination(() => {
     const form = new FormData();

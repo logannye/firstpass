@@ -1,0 +1,21 @@
+# Annual referral payouts
+
+The US pilot rewards the first ten referred new paying customers whose first purchase is the US$99 annual subscription. The buyer receives US$10 and the referrer receives US$20. A free account can invite a friend. Each buyer can use one invitation before starting checkout. An invitation does not reserve a place. Stripe collects the full annual price. Payouts are separate cash transfers.
+
+Both participants must be able to receive US-dollar payouts through US PayPal or Venmo. Confirm both participants' eligibility, distinct identities and payout destinations before authorizing a transfer. A billing email or card country alone does not establish eligibility. Use the participant's confirmed choice of US PayPal or Venmo destination. Cover the provider's payout fee so that each student receives the advertised amount.
+
+## Friday fulfillment
+
+Use the operator command in a private terminal configured for the authorized database. The service role is required. A referral UUID identifies a purchase and a payout UUID identifies one student's transfer. A provider reference is the individual transaction identifier. Keep provider credentials, payment addresses and student contact details out of shared logs.
+
+1. Run `node tools/annual-referrals.mjs list`. Eligible paid referrals are ordered by payment time. The list gives each side, amount and date. The payment is due the first Pacific Friday once 336 hours have elapsed. For a Friday purchase, wait through the time the window ends. If a Friday run happens before that time, check the queue again later that day.
+2. Use `node tools/annual-referrals.mjs review REFERRAL` to retrieve the two private contacts for an eligible purchase. Verify the corresponding first annual charge in Stripe, any pending refund request, refund or dispute, and the participants' eligibility. The cash rewards depend on the full US$99 remaining paid. Use `decline REFERRAL payout_ineligible|self_referral|abuse` to permanently exclude an ineligible claim. Before any payout has been authorized this releases its place to the next qualifying buyer.
+3. For a due row with no payout UUID, run `node tools/annual-referrals.mjs begin REFERRAL buyer` or `begin REFERRAL referrer`. This reserves an individual payout and returns its UUID. Use `show PAYOUT` to inspect that specific transfer's contact and eligibility privately. A missing contact, a new refund or dispute, an unresolved earlier send, or an eligibility hold means the transfer waits. Both parties can be paid in the same batch.
+4. Send the indicated amount using the business payout provider. Use the payout UUID as the provider's unique transfer reference where supported. After successful delivery, run `record PAYOUT PROVIDER_TRANSACTION_ID`. This command can safely be repeated with the same transaction ID.
+5. If a provider response is lost or a payout is still processing, reconcile its existing reference before taking further action. Reuse the existing payout record. A confirmed provider failure can be retried only after verifying that the first attempt delivered no money. Record only the verified successful individual transfer. Never treat a database timeout as evidence that an external transfer failed.
+
+## Eligibility and audit
+
+The billing ledger retains paid, refunded and disputed invoice identities, including older purchase types. The referral joins the verified initial annual invoice to the buyer's exact annual subscription attempt. Earlier payments, monthly purchases, renewals, signups and free grants cannot qualify. A partial refund preserves the student's access but disqualifies the reward. Cancellation of renewal by itself preserves a paid first year and its reward.
+
+A reversal before payout removes the purchase from the eligible queue. The earliest eligible payments compete for remaining slots, with invoice ID breaking timestamp ties. Once either external transfer is authorized, its slot stays reserved to bound total exposure, including when a refund or account deletion occurs later. Already-paid amounts remain in the ledger. An outstanding side is held if the purchase reverses. Turning off new enrollments does not erase existing obligations. Deleting an account removes its application contact link. Previously authorized transfer IDs and amounts are retained for reconciliation.

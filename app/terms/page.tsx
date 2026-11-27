@@ -240,6 +240,16 @@ function sections(offersLive: boolean, servicing: boolean, onePayment = false, r
     ),
   },
   {
+    id: 'annual-referrals',
+    title: 'Annual referral rewards',
+    body: <>
+      <p>During the US annual referral pilot, any FirstPass account holder who can receive a US PayPal or Venmo payout, including a free or founding member, can <Link href="/refer">get a personal referral link</Link>. Tell the person you invite that you can earn a reward.</p>
+      <p>The first ten eligible referred buyers across FirstPass are determined by the time of their successful payment. Each must be a different customer whose first paid FirstPass purchase is the US${LEGAL.payments.annualUsd} annual plan and who uses the invitation before paying. One buyer can use one referral. Opening a link or saving it does not reserve a place. Self-referrals, duplicate accounts, monthly plans, renewals, refunded payments and disputed payments do not qualify.</p>
+      <p>The buyer pays US${LEGAL.payments.annualUsd} at checkout. We pay US$10 back to the buyer and US$20 to the referrer separately. The annual plan renews at its agreed price until cancelled. The regular first-payment refund and cancellation terms apply.</p>
+      <p>We send payout instructions privately to each participant’s FirstPass account email. Payments are handled manually through US PayPal or Venmo on the first Friday after the {LEGAL.payments.refundDays}-day refund period, using Pacific time. To collect, you need to be able to receive US dollars through one of those services. Contact <ContactEmail /> with payout questions.</p>
+    </>,
+  },
+  {
     id: 'changes-to-the-service',
     title: 'Changes to the service',
     body: (
@@ -339,18 +349,18 @@ function sections(offersLive: boolean, servicing: boolean, onePayment = false, r
 // The further year after a failed sitting belongs to the two earlier
 // purchases only, and is stated under them.
 function RenewingTerms() {
-  const { monthlyUsd, annualUsd, refundDays, processor } = LEGAL.payments;
+  const { monthlyUsd, annualUsd, previousAnnualUsd, refundDays, processor } = LEGAL.payments;
   return (
     <>
       <h3>Monthly and annual plans</h3>
       <p>
-        Full access is US${monthlyUsd} a month or US${annualUsd} a year, including tax. You choose the
+        For a new plan, full access is US${monthlyUsd} a month or US${annualUsd} a year, including tax. You choose the
         plan when you buy.
       </p>
       <p>
-        Your plan renews automatically. The first payment is taken when you buy. A monthly plan is
-        then charged US${monthlyUsd} each month, and an annual plan US${annualUsd} each year, to your
-        payment method, until you cancel.
+        Your plan renews automatically. The first payment is taken when you buy. Your payment method
+        is charged the price you agreed to each month or year until you cancel. If you subscribed
+        at US${previousAnnualUsd} a year, your annual renewal stays at US${previousAnnualUsd} until you cancel.
       </p>
       <p>
         {onePaymentCurrencyDisclosure()}

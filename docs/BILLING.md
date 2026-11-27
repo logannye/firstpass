@@ -6,7 +6,7 @@ Read this section first. Everything below it was written while the paid plan
 was being prepared. Its opening still describes a branch under review and still
 says to keep the switches off. That is dated evidence, not the current state.
 
-**What a new buyer is offered since November 18, 2026, 00:10 UTC** (November 17
+**Offer recorded on November 18, 2026, 00:10 UTC** (November 17
 in Pacific time). The [renewing plans](#renewing-plans): US$9 a month or US$89
 a year, tax included, charged again each period until the buyer cancels, with a
 full refund of the first payment within 14 days. They replace the one-payment
@@ -852,12 +852,29 @@ done and read. No purchase of a renewing plan has been made, in a sandbox or
 live: [what is not verified](#what-is-not-verified-renewing-plans) lists what
 has and has not been run.
 
+### US$99 annual price cutover
+
+Apply `20261127010000_annual_renewal_price.sql` before publishing the new offer.
+Create a separate US$99 (9,900 cents) recurring annual Stripe price, tax
+inclusive, interval one year, for the existing Managed Payments product.
+Keep the US$9 monthly price and the existing US$89 annual price. Configure
+`STRIPE_RENEWING_ANNUAL_99_PRICE_ID` for the new site revision. Older site
+revisions use `STRIPE_RENEWING_ANNUAL_PRICE_ID`, so their checkout still
+matches the price shown to their buyers. Run the billing preflight with the new
+revision and configuration and verify both price checks before the cutover.
+
+Existing Stripe subscriptions keep their own price IDs. Each payment, refund
+and dispute is checked against the terms version, price ID and amount saved
+for that purchase. An earlier hosted Checkout page can still settle at US$89.
+Starting a fresh purchase under the new wording creates a US$99 annual Checkout.
+The recurring-payment recovery worker needs no change for this price update.
+
 ### What they are
 
-Full access by the month or by the year: US$9 a month, or US$89 a year, tax
-included, charged when the buyer buys and again at the end of each period until
-they cancel. The owner asked for these prices, and for renewal on by default,
-on November 17, 2026, and made four decisions the same day:
+New plans in this release cost US$9 per month or US$99 per year, tax included.
+Each plan renews at the price agreed at checkout until the buyer cancels.
+Existing US$89 annual subscribers renew at US$89. On November 17, 2026, the
+owner approved the original renewing plans with the following terms:
 
 1. The two plans replace the US$59 one payment for a new buyer. They are not
    offered beside it.
@@ -880,15 +897,15 @@ The purchase screen at `/full-access` is one choice and one button: Monthly or
 Annual (Monthly is selected when the page opens), the sentence saying when the
 plan is charged, the button, the agreement sentence, and one paragraph with
 cancelling, the refund and the currency line. The wording, word for word, is in
-[the dated record](CURRENCY_DISCLOSURE.md#renewing-plans-v1). Its consent
-version is `firstpass-renewing-step1-v1` (`RENEWING_TERMS_VERSION`).
+[the consent record](CURRENCY_DISCLOSURE.md#renewing-plans-v2). New purchases
+record `firstpass-renewing-step1-v2` (`RENEWING_TERMS_VERSION`).
 
 ### The switch
 
 The renewing plans are offered only when all of these hold:
 
 - `BILLING_RENEWING=1` (exactly `1`);
-- `STRIPE_RENEWING_MONTHLY_PRICE_ID` and `STRIPE_RENEWING_ANNUAL_PRICE_ID` are
+- `STRIPE_RENEWING_MONTHLY_PRICE_ID` and `STRIPE_RENEWING_ANNUAL_99_PRICE_ID` are
   both price ids (`price_…`) and are two different prices;
 - the integration is Managed Payments (`BILLING_INTEGRATION` unset or
   `managed_payments`).

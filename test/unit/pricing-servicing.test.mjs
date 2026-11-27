@@ -50,7 +50,7 @@ function dashboardFixture({ offersLive = false, accessLive = offersLive, servici
     '@/lib/exam/report': { LIST_LIMIT: 10, listExamDays: async () => ({ days: [], more: false }) },
     '@/lib/supabase/dashboard-user': { dashboardUser: async () => ({ id: 'owner', email: 'student@example.test' }) },
     '../Progress': { BySubject: empty, HowYouAreDoing: empty, RecentBlocks: empty, Today: () => jsx.jsx('h1', { children: 'TODAY' }) }, '../Plan': planModule,
-    '@/lib/billing/runtime': { billingLive: () => accessLive, billingOffersLive: () => offersLive, serviceConfigured: () => servicing },
+    '@/lib/billing/runtime': { annualReferralOffered: () => false, billingLive: () => accessLive, billingOffersLive: () => offersLive, serviceConfigured: () => servicing },
     '@/lib/billing/membership': { planFor: async (_db, user, _now, access) => { counts.plan++; assert.equal(user, 'owner'); assert.equal(access, accessLive); if (fail) throw new Error('read unavailable'); return plan; } },
   });
   return { counts, render: async (params = {}) => renderToStaticMarkup(await module.default({ searchParams: Promise.resolve(params) })) };

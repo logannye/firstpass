@@ -31,7 +31,6 @@ function list(rows) {
   promise[Symbol.asyncIterator] = async function* () { yield* clone(rows); };
   return promise;
 }
-const planOf = priceId => priceId === PRICES.annual ? 'annual' : 'monthly';
 
 export function renewingFixture() {
   /** @type {any} */
@@ -257,7 +256,7 @@ export function renewingFixture() {
   // One invoice of a subscription, for one period. Paid with its payment and
   // charge, or left open when the card was declined.
   function bill(sub, reason, start, { paid = true, tax = 0 } = {}) {
-    const n = ++f.counter, priceId = sub.items.data[0].price.id, plan = planOf(priceId), amount = f.prices[priceId].unit_amount;
+    const n = ++f.counter, priceId = sub.items.data[0].price.id, plan = sub.metadata.renewing_plan, amount = f.prices[priceId].unit_amount;
     const end = start + SPAN[plan], taxes = tax ? [{ amount: tax, tax_behavior: 'inclusive', type: 'tax_rate_details' }] : [];
     const invoice = { id: `in_${n}`, object: 'invoice', livemode: false, status: paid ? 'paid' : 'open', currency: 'usd', customer: sub.customer,
       billing_reason: reason, amount_paid: paid ? amount : 0, amount_due: amount, amount_remaining: paid ? 0 : amount, total: amount, subtotal: amount,

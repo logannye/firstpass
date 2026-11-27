@@ -73,4 +73,4 @@ export const ONE_PAYMENT_TERMS_VERSION = 'firstpass-one-payment-step1-v1';
 // columns and never reaches the recovery worker, so a new version of this
 // wording needs no worker redeploy. test/database/renewing.test.mjs proves
 // the separation; docs/BILLING.md, "Renewing plans", has the deploy order.
-export const RENEWING_TERMS_VERSION = 'firstpass-renewing-step1-v1';
+export const RENEWING_TERMS_VERSION = 'firstpass-renewing-step1-v2';

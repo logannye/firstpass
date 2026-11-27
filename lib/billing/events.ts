@@ -195,8 +195,12 @@ export async function handleBillingEvent(db: any, stripe: Stripe, config: Billin
     case 'charge.refunded': {
       const charge = await stripe.charges.retrieve(event.data.object.id);
       if (charge.livemode !== (config.mode === 'live') || !charge.paid) throw new Error('invalid refunded charge');
-      if (charge.amount_refunded < charge.amount) return; // A partial refund is not a full access reversal.
       const invoiceId = await invoiceForCharge(stripe, charge);
+      if (charge.amount_refunded < charge.amount) {
+        // A partial refund can disqualify an annual referral while paid access continues.
+        if (invoiceId) await reconcileRenewingInvoice(db, stripe, config, invoiceId, event.id);
+        return;
+      }
       if (invoiceId) userId = await reconcileInvoice(db, stripe, config, invoiceId, 'refunded');
       // Not a capped payment: a renewing plan's refund ends the period that
       // payment bought, and the plan with it.

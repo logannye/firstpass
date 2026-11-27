@@ -21,7 +21,7 @@ export type AccessGrant = { id: string; source: GrantSource; startsAt: string; e
 // as a pass of its own, marked `kind: 'renewing'`: `id` is that invoice, and
 // the span is the period it paid for. A pass without a kind is a one-payment
 // purchase, as every pass written before the renewing plans is.
-export type AccessPass = { id: string; paidAt: string; expiresAt: string; status: InvoiceStatus; kind?: 'renewing' };
+export type AccessPass = { id: string; paidAt: string; expiresAt: string; status: InvoiceStatus; kind?: 'renewing'; annualPurchaseAttempt?: string; partialRefund?: true };
 export type PassInput = Omit<AccessPass, 'status'>;
 // `passes` is absent until an account's first one-payment purchase, so every
 // state written before it existed is still valid and reads the same.
@@ -93,6 +93,8 @@ export function validateBillingState(state: BillingState): void {
       if (date(pass.expiresAt) <= date(pass.paidAt)) throw new Error('invalid pass period');
       if (!['paid', 'refunded', 'disputed'].includes(pass.status)) throw new Error('invalid pass status');
       if (pass.kind !== undefined && pass.kind !== 'renewing') throw new Error('invalid pass kind');
+      if (pass.annualPurchaseAttempt !== undefined && (pass.kind !== 'renewing' || !/^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(pass.annualPurchaseAttempt))) throw new Error('invalid annual purchase');
+      if (pass.partialRefund !== undefined && (!pass.annualPurchaseAttempt || pass.partialRefund !== true)) throw new Error('invalid refund record');
     }
   }
 }
@@ -221,8 +223,12 @@ function applyPass(state: BillingState, input: PassInput, status: InvoiceStatus)
   const passes = state.passes ?? [];
   const existing = passes.find((pass) => pass.id === input.id);
   if (existing && !samePass(existing, input)) throw new Error('pass identity changed');
-  if (existing && STATUS_RANK[existing.status] >= STATUS_RANK[status]) return state;
-  const pass: AccessPass = { ...input, status };
+  if (existing?.annualPurchaseAttempt && input.annualPurchaseAttempt && existing.annualPurchaseAttempt !== input.annualPurchaseAttempt) throw new Error('annual purchase identity changed');
+  // A partial refund affects referral eligibility but preserves paid access.
+  // Once observed, it survives stale reads and subsequent status transitions.
+  const addedEvidence = (input.partialRefund && !existing?.partialRefund) || (input.annualPurchaseAttempt && !existing?.annualPurchaseAttempt);
+  if (existing && STATUS_RANK[existing.status] >= STATUS_RANK[status] && !addedEvidence) return state;
+  const pass: AccessPass = { ...existing, ...input, status: existing && STATUS_RANK[existing.status] > STATUS_RANK[status] ? existing.status : status };
   const next = { ...state, passes: existing ? passes.map((old) => old.id === input.id ? pass : old) : [...passes, pass] };
   // Holds the new pass to the same rules as a stored one: a usable identity
   // and an end after its payment.

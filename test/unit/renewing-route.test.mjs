@@ -8,8 +8,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { loadTypeScript } from '../load-typescript.mjs';
-import { billingLive, renewingOffered, serviceConfigured } from '../../lib/billing/runtime.ts';
+import { annualReferralOffered, billingLive, renewingOffered, serviceConfigured } from '../../lib/billing/runtime.ts';
 import { billingConfig, assertBillingBinding, sameOrigin } from '../../lib/billing/stripe.ts';
+import { referralCode } from '../../lib/site/referral-path.ts';
 import { startRenewing, checkRenewing, cancelRenewing } from '../../lib/billing/renewing.ts';
 import { RENEWING_TERMS_VERSION, ONE_PAYMENT_TERMS_VERSION, PAYMENT_MANDATE_VERSION, renewingPlan } from '../../lib/billing/terms.ts';
 import { entitlement } from '../../lib/billing/entitlement-core.ts';
@@ -17,15 +18,16 @@ import { env } from './billing-fixtures.mjs';
 import { renewingFixture, USER, PRICES } from './renewing-fixtures.mjs';
 
 const route = name => new URL(`../../app/api/billing/renewing/${name}route.ts`, import.meta.url);
-const ON = { ...env, BILLING_RENEWING: '1', STRIPE_RENEWING_MONTHLY_PRICE_ID: PRICES.monthly, STRIPE_RENEWING_ANNUAL_PRICE_ID: PRICES.annual };
+const ON = { ...env, BILLING_RENEWING: '1', STRIPE_RENEWING_MONTHLY_PRICE_ID: PRICES.monthly, STRIPE_RENEWING_ANNUAL_99_PRICE_ID: PRICES.annual };
 const agreed = plan => JSON.stringify({ termsAccepted: true, termsVersion: RENEWING_TERMS_VERSION, plan });
 const REFUSED = { error: 'Checkout could not be opened. Check your payment status before trying again.' };
-function routeFixture({ settings = ON, user = { id: USER }, f = renewingFixture(), name = '' } = {}) {
+function routeFixture({ settings = ON, user = { id: USER }, f = renewingFixture(), name = '', claim = async () => { throw Error('unexpected claim'); } } = {}) {
   const counts = { auth: 0, service: 0, config: 0, provider: 0 };
   const { POST, runtime } = loadTypeScript(route(name), {
     '@/lib/supabase/server': { createClient: async () => { counts.auth++; return { auth: { getUser: async () => ({ data: { user } }) } }; } },
     '@/lib/exam/db': { serviceClient: () => { counts.service++; return f.db; } },
-    '@/lib/billing/runtime': { billingLive: () => billingLive(settings), renewingOffered: () => renewingOffered(settings), serviceConfigured: () => serviceConfigured(settings) },
+    '@/lib/site/referral-path': { referralCode }, '@/lib/billing/referrals': { claimInvite: claim },
+    '@/lib/billing/runtime': { annualReferralOffered: () => annualReferralOffered(settings), billingLive: () => billingLive(settings), renewingOffered: () => renewingOffered(settings), serviceConfigured: () => serviceConfigured(settings) },
     '@/lib/billing/stripe': { sameOrigin, assertBillingBinding, billingConfig: url => { counts.config++; return billingConfig(url, settings); },
       billingStripe: () => { counts.provider++; return f.stripe; } },
     // The clock is the fixture's.
@@ -42,7 +44,7 @@ const untouched = { auth: 0, service: 0, config: 0, provider: 0 };
 
 test('with the switch off the purchase route is not there, before anything is read', async () => {
   for (const settings of [env, { ...env, BILLING_RENEWING: '1' }, { ...ON, BILLING_RENEWING: '0' }, { ...ON, BILLING_RENEWING: 'true' },
-    { ...ON, STRIPE_RENEWING_ANNUAL_PRICE_ID: undefined }, { ...ON, STRIPE_RENEWING_ANNUAL_PRICE_ID: PRICES.monthly },
+    { ...ON, STRIPE_RENEWING_ANNUAL_99_PRICE_ID: undefined }, { ...ON, STRIPE_RENEWING_ANNUAL_99_PRICE_ID: PRICES.monthly },
     { ...ON, BILLING_INTEGRATION: 'standard' }, { ...ON, BILLING_LIVE: '0' }, { ...ON, BILLING_LAUNCH_AT: undefined }, {}]) {
     const r = routeFixture({ settings });
     const response = await r.run();
@@ -148,4 +150,23 @@ test('"Cancel renewal" works with every sales switch off, and never claims a can
   assert.equal(refused.status, 503);
   assert.deepEqual(await refused.json(), { error: 'We could not confirm that your renewal is cancelled. Please retry or contact support.' });
   assert.equal((await routeFixture({ name: 'cancel/', settings: {} }).run()).status, 404);
+});
+
+test('a referred checkout verifies the signed-in annual buyer before opening Stripe', async () => {
+  const code = '23e546d8-0507-4e04-8432-b6dba8bb95bf';
+  const body = (plan, referralCode) => JSON.stringify({ ...JSON.parse(agreed(plan)), referralCode, usReferralEligible: true, buyerId: 'someone-else' });
+  const settings = { ...ON, BILLING_ANNUAL_REFERRALS: '1' };
+  const calls = [];
+  const accept = routeFixture({ settings, claim: async (_db, user, invite) => { calls.push([user, invite]); return true; } });
+  assert.equal((await accept.run({ body: body('annual', code) })).status, 200);
+  assert.deepEqual(calls, [[USER, code]]);
+  for (const [configuration, plan, invite, allowed] of [
+    [ON, 'annual', code, false], [settings, 'monthly', code, false], [settings, 'annual', 'invalid', false], [settings, 'annual', code, true],
+  ]) {
+    let claims = 0;
+    const denied = routeFixture({ settings: configuration, claim: async () => { claims++; return false; } });
+    assert.equal((await denied.run({ body: body(plan, invite) })).status, 409);
+    assert.equal(claims, Number(allowed));
+    assert.equal(denied.f.sessions.size, 0);
+  }
 });
