@@ -16,8 +16,8 @@ export const POSITIONING = {
 
   // The promise under the headline: what is the same as test day.
   promise:
-    'firstpass is an exact rehearsal of test day: the same screen, the same tools, the same clock, ' +
-    'the same eight-hour schedule. Practice here until none of it is new.',
+    'Practice the organ system you’re studying in class. Then take an exact rehearsal of Step 1 test day ' +
+    'with the same screen, the same tools, the same clock and the same eight-hour schedule.',
 
   // Wherever only one line fits: structured data, the web manifest.
   tagline: 'An exact rehearsal of USMLE Step 1 test day.',

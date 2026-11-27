@@ -49,7 +49,7 @@ export default async function FullAccess() {
     <AuthShell
       title="Full access"
       lead={plan.offer === 'renewing'
-        ? 'Study blocks with no weekly allowance, and the full exam day.'
+        ? 'Practice beyond the free weekly allowance. Rehearse the eight-hour Step 1 exam and review your performance by block and subject.'
         : 'The full exam day and its report, and study blocks without the weekly allowance.'}
       footer={<>Not today? <Link href="/dashboard" className="font-semibold text-chrome underline-offset-4 hover:underline">Back to your dashboard</Link></>}
     >

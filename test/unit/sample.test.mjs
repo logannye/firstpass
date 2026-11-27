@@ -267,5 +267,9 @@ test('the clock is spelled out to the second', () => {
 });
 
 test('a finished sample block points to account creation', () => {
+  for (const screen of [sample.startMarkup(5, 450), sample.nextMarkup()]) {
+    assert.match(screen, /free account/);
+    assert.doesNotMatch(screen, /account opens.*full exam day/);
+  }
   assert.match(sample.nextMarkup(), /<a class="sampleSignup" href="\/signup">Create account<\/a>/);
 });

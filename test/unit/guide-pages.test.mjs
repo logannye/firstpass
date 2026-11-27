@@ -69,7 +69,9 @@ test('a guide sends its reader to the plans only while a plan is on sale', () =>
     assert.match(on, /Full exam days require <a href="\/pricing">full access<\/a>\./, `${guide.path}, a plan on sale`);
     for (const name of ['purchases paused', 'billing off']) {
       const off = page(key, STATES[name]);
-      assert.doesNotMatch(off, /href="\/pricing"|Full exam days require|US\$/, `${guide.path}, ${name}`);
+      assert.doesNotMatch(off, /href="\/pricing"|US\$/, `${guide.path}, ${name}`);
+      if (name === 'purchases paused') assert.match(off, /Full exam days require full access/, guide.path);
+      else assert.doesNotMatch(off, /Full exam days require/, guide.path);
     }
   }
 });

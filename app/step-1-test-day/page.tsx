@@ -220,8 +220,8 @@ const sections: GuideSection[] = [
         </p>
         <h3>The pace</h3>
         <p>
-          A study block on firstpass runs at exam pace on the same screen: 20 questions in 30 minutes. Take
-          enough of them and the pace becomes habit.
+          For one block at test-day pace, choose 20 questions and set answer feedback to the end of the block.
+          You have 30 minutes on the same screen.
         </p>
         <h3>The whole day</h3>
         <p>
@@ -232,7 +232,7 @@ const sections: GuideSection[] = [
           eat, and how you like to spend your breaks.
           {/* Said to a visitor only: a reader who is signed in has one. */}
           <ForViewer signedIn={null} signedOut={<>{' '}<Link href="/signup">An account is free</Link>.</>} />
-          {billingOffersLive() && <> Full exam days require <Link href="/pricing">full access</Link>.</>}
+          {billingLive() && <> Full exam days require {billingOffersLive() ? <Link href="/pricing">full access</Link> : 'full access'}.</>}
         </p>
         <h3>The exam&rsquo;s own practice materials</h3>
         <p>

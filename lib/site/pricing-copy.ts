@@ -165,7 +165,7 @@ export function offerPriceSentence(offer: FullAccessOffer | undefined): string {
 
 export function searchDescription(live: boolean): string {
   return live
-    ? 'Rehearse USMLE Step 1 exactly as on test day: the same screen, tools, clock and eight-hour schedule. Practice until it feels familiar. Free to start.'
+    ? 'Practice by organ system in medical school. Rehearse USMLE Step 1 exactly as on test day with the same screen, clock and eight-hour schedule. Free to start.'
     : 'Rehearse USMLE Step 1 exactly as you will take it: the same screen, tools, clock and eight-hour schedule. Practice until test day is just another block. Free.';
 }
 
@@ -173,7 +173,7 @@ export function searchDescription(live: boolean): string {
 // and the price of the offer a new buyer is shown. A result cuts it near 160
 // characters; test/unit/about-page.test.mjs holds it to that.
 export function plansDescription(offer: FullAccessOffer): string {
-  return `Plans for USMLE Step 1 practice on firstpass: start free, or rehearse the whole exam day. ${offerPriceSentence(offer)}`;
+  return `Practice USMLE Step 1 by subject for free. Full access includes an eight-hour exam rehearsal. ${offerPriceSentence(offer)}`;
 }
 
 // The words every guide closes on, above the sample block and account

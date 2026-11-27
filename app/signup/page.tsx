@@ -1,10 +1,11 @@
-import { billingLive, billingOffersLive } from '@/lib/billing/runtime';
+import { annualReferralOffered, billingLive, billingOffersLive } from '@/lib/billing/runtime';
 import { signupLead } from '@/lib/site/pricing-copy';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { AuthShell } from '@/components/site/AuthShell';
 import { safeNext } from '@/lib/site/auth';
+import { signupReferralPath } from '@/lib/site/referral-path';
 import { createClient } from '@/lib/supabase/server';
 import { SignupForm } from './SignupForm';
 
@@ -23,10 +24,17 @@ export default async function Signup({ searchParams }: { searchParams: Promise<{
   const { data } = await supabase.auth.getUser();
   if (data.user) redirect(next);
 
+  let lead = signupLead(billingLive());
+  if (next === '/full-access' && billingOffersLive()) {
+    lead = 'Create your account to continue to secure payment.';
+  } else if (signupReferralPath(next) && annualReferralOffered()) {
+    lead = 'Create a free account to open your classmate’s invitation. You can try a study block before deciding on an annual plan.';
+  }
+
   return (
     <AuthShell
       title="Create your account"
-      lead={next === '/full-access' && billingOffersLive() ? 'First your account. Payment for full access is the next step.' : signupLead(billingLive())}
+      lead={lead}
       footer={<>Already have an account? <Link href={onward ? `/login?next=${encodeURIComponent(next)}` : '/login'} className="font-semibold text-chrome underline-offset-4 hover:underline">Sign in</Link></>}
     >
       <SignupForm autoFocus next={onward ? next : undefined} />

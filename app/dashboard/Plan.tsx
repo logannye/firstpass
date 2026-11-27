@@ -47,7 +47,7 @@ export function FullAccessPrompt({ offer }: { offer?: PlanSummary['offer'] }) {
       <p className="max-w-[60ch] leading-relaxed text-muted">
         <strong className="font-semibold text-ink">You are on the free plan.</strong>{' '}
         {offer === 'renewing'
-          ? 'Full access gives you study blocks with no weekly allowance, and the full exam day and its report.'
+          ? 'Full access lifts the weekly allowance and lets you rehearse the eight-hour Step 1 exam. Your report shows how you did by block and subject.'
           : 'Full access opens the full exam day and its report, and study blocks without the weekly allowance.'}{' '}
         {offerPriceSentence(offer)}
       </p>

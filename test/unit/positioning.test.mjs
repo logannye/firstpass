@@ -250,8 +250,8 @@ test('explanations are called in-depth, said where the site says what is in it, 
     assert.match(text, /in-depth explanations?/i, `${where} does not say firstpass has in-depth explanations`);
     // What one holds, in the order a student reads it.
     assert.match(text, /what (a|the) question is testing, why the right answer is right, and why each of the others is not/, where);
-    // And that they are still being added, said once and as a fact.
-    assert.match(text, /in reviewed batches/, `${where} does not say explanations are still being added`);
+    assert.match(text, /after each question or after the block/i, where + ' does not describe the study feedback choice');
+    assert.match(text, /In Exam Mode, answers and explanations open after the (full|whole) day ends/, where + ' does not give the exam feedback boundary');
     assert.doesNotMatch(text, /(every|each|all) (of the |of its )?questions?[^.]{0,60}explanation|explanations? (for|to|on|with) (every|each|all)\b|fully explained|complete explanations/i,
       `${where} says or suggests that every question has an explanation`);
   }

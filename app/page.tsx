@@ -182,15 +182,17 @@ export default function Home() {
                   <Link href={GUIDES.changes2026.path} className={inlineLink}>{GUIDES.changes2026.link}</Link>
                   <Link href={GUIDES.fullRehearsal.path} className={inlineLink}>{GUIDES.fullRehearsal.link}</Link>
                 </p>
-                {billingOffersLive() && <p className="mt-3 text-sm leading-relaxed text-muted">Full exam days require <Link href="/pricing" className="font-semibold text-chrome underline underline-offset-4">full access</Link>.</p>}
+                {billingLive() && <p className="mt-3 text-sm leading-relaxed text-muted">Full exam days require {billingOffersLive()
+                  ? <Link href="/pricing" className="font-semibold text-chrome underline underline-offset-4">full access</Link> : 'full access'}.</p>}
                 <div className="mt-8"><DayRuler /></div>
               </div>
 
               <div>
                 <h3 className="text-xl font-semibold text-ink">Study block</h3>
                 <p className="mt-2 max-w-[46ch] leading-relaxed text-muted">
-                  One timed block at exam pace, on the same screen. End it to see your score and the answer
-                  key.
+                  Practice the organ system or subject you’re covering in class, or choose a mixed block.
+                  See feedback after each question or save it until the end. Every finished block has a score and answer key.
+                  {billingLive() && <> The free plan includes 100 study questions a week.</>}
                 </p>
                 <table className="mt-8 w-full border-collapse text-left">
                   <thead className="sr-only"><tr><th>Block length</th><th>Time allowed</th></tr></thead>

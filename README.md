@@ -26,9 +26,11 @@ There are two ways to use it.
   dashboard has its report: how many questions were right, block by block and
   subject by subject, and how the clock was used.
 
-After a block has ended there are in-depth explanations to read: what the
-question is testing, why the right answer is right, and why each of the
-others is not. They are being added to the questions in reviewed batches.
+In Study Mode, choose an organ system or subject to practice alongside a course,
+or build a mixed block. Choose feedback after each question or after the block.
+In-depth explanations show what the question is testing, why the right answer
+is right, and why each of the others is not. In Exam Mode, answers and
+explanations open after the whole day ends.
 
 A student who signs in lands on a dashboard: what to do today, how they are
 doing, and which systems and disciplines are weakest. A study block is

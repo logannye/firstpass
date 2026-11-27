@@ -47,7 +47,7 @@ export function AuthShell({ title, lead, children, footer }: {
           </div>
           <div>
             <dt className="text-lg font-semibold text-white">Original questions</dt>
-            <dd className="mt-1 leading-relaxed">Clinical vignettes weighted to the published Step 1 content outline.</dd>
+            <dd className="mt-1 leading-relaxed">Practice with a mix of original Step 1 questions or focus on the organ system or subject you’re studying.</dd>
           </div>
         </dl>
       </aside>

@@ -135,7 +135,7 @@ export default async function Dashboard({
           </div>
         )}
         {notice === 'referral-saved' && <div className="mb-8 max-w-prose">
-          <Notice tone="info">Your referral is saved. If your first purchase is annual and a place is available when you pay, you qualify for $10 back.</Notice>
+          <Notice tone="info">Your referral is saved. If your first purchase is an eligible annual plan and a place is available when you pay, you can receive US$10 back after the refund period.</Notice>
         </div>}
         {attention && planSection}
         <Today

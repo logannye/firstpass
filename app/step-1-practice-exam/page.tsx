@@ -175,12 +175,13 @@ const sections: GuideSection[] = [
         </p>
         <p>
           No question repeats within the day, and your place is saved if you close the tab.
-          {billingOffersLive() && <> Full exam days require <Link href="/pricing">full access</Link>.</>}
+          {billingLive() && <> Full exam days require {billingOffersLive() ? <Link href="/pricing">full access</Link> : 'full access'}.</>}
         </p>
         <h3>A shorter rehearsal</h3>
         <p>
-          A study block is one block of the day: 20 questions in 30 minutes, on the same screen, with a
-          free account. To see the screen first, the five-question{' '}
+          For a shorter rehearsal, choose a 20-question mixed study block on the same screen. The clock
+          gives you 30 minutes. Between lectures you can choose an organ system or subject instead.
+          {billingLive() && <> The free plan includes 100 study questions a week.</>} To see the screen first, the five-question{' '}
           {/* A plain link: /sample is the exam shell, served by a route
               handler, and not a page the router can move to. */}
           <a href="/sample">sample block</a> needs no account.

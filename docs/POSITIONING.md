@@ -52,7 +52,7 @@ firstpass makes no health claim.
 
 The promise, under the headline:
 
-> firstpass is an exact rehearsal of test day: the same screen, the same tools, the same clock, the same eight-hour schedule. Practice here until none of it is new.
+> Practice the organ system you’re studying in class. Then take an exact rehearsal of Step 1 test day with the same screen, the same tools, the same clock and the same eight-hour schedule.
 
 Headlines that say the same thing and were not chosen, for tests and for
 places the first one does not fit:
@@ -99,16 +99,14 @@ that day: firstpass says that it includes in-depth explanations.
   holds, in the order a student reads it: what the question is testing, why
   the right answer is right, and why each of the others is not. After a wrong
   answer, the review leads with why that answer is not correct.
-- **Where they are read.** After a study block or an exam day has ended,
-  never during one. A block is taken as the exam is taken.
-- **Where it is said.** `/about`, in "What is in it", and the README. It is
-  one of the things firstpass has. It is not the headline, and the lines in
-  `lib/site/positioning.ts` do not change for it.
-- **Where the claim stops.** Explanations are written and reviewed a batch
-  at a time, so today some questions have one and most do not. Say that they
-  are being added in reviewed batches. Never say or suggest that every
-  question has one, and give no count of them ("No numbers it cannot keep").
-  Both sentences are rewritten on the day every question has one.
+- **Where they are read.** Study Mode gives learners a choice. They can check
+  their answer after each question or wait until they finish the block.
+  Exam Mode keeps answers and explanations until the whole exam day ends.
+- **Where it is said.** Include explanations on the About page and in the
+  README. Course-based study is a way to begin rehearsing from first year.
+- **Where the claim stops.** Describe the teaching point and the answer
+  rationales. Only approved explanations are served. The student-facing
+  copy does not need a bank size or a coverage percentage.
 - **A question without one.** Nothing is shown in its place. No page points
   out that an explanation is missing.
 - **Not a question bank, still.** Explanations make a rehearsal worth
@@ -150,17 +148,11 @@ a hurry.
   reconstructed. It is not a secure browser and not a test center: no
   check-in, no proctor, no locker. The exam screen has one layout, the
   exam's, so a phone shows it small. The bank is smaller than a commercial
-  question bank, and its in-depth explanations do not yet reach every
-  question.
-- **"Free" is true today.** Every line that says it has to be read again the
-  day paid accounts start.
+  question bank. The strength to describe is the practice it offers on the exam screen.
+- **Free practice and full access.** The sample needs no account. When billing is active, a free account includes 100 study questions a week. Full access includes the full exam day and study blocks without the weekly allowance.
 
-One more limit, which is about the product and not the wording. The promise
-is repetition, and the bank currently holds a little more than one exam day
-of questions. The screen, the tools and the timing can be rehearsed without
-end; fresh questions cannot yet. The bank has to grow for the promise to
-stay comfortable, and until it does no line should suggest endless new
-questions.
+Students can repeat the rehearsal. A single exam day avoids repeated questions
+within that day. Questions may recur across different blocks and exam days.
 
 ## Words
 

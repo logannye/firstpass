@@ -99,8 +99,9 @@ const sections: LegalSection[] = [
     body: (
       <>
         <p>
-          Anyone who is going to sit Step 1 and wants nothing about the day to be new: where each tool is,
-          how fast the clock runs, how break time is spent, and what eight hours at the screen are like.
+          Medical students can start in first year with questions on the organ system or subject their course
+          is covering. Closer to Step 1, a mixed block rehearses the pace, and a full exam day lets you
+          try your breaks and see how eight hours at the screen feels.
         </p>
         <p>
           It is practice in addition to the exam&rsquo;s own materials. The USMLE publishes{' '}
@@ -126,9 +127,9 @@ const sections: LegalSection[] = [
             answer and the time you spent.
           </li>
           <li>
-            In-depth explanations, read after a block has ended: what the question is testing, why the
-            right answer is right, and why each of the others is not. They are being added to the
-            questions in reviewed batches.
+            In-depth explanations show what the question is testing, why the right answer is right, and
+            why each of the others is not. In Study Mode, choose feedback after each question or after
+            the block. In Exam Mode, answers and explanations open after the full day ends.
           </li>
           <li>
             The exam day: the full schedule under one clock. When the day is over, your dashboard has its

@@ -123,7 +123,7 @@ function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
             show you a report of an exam day when it is over: your answers counted by block and by subject,
             and how you used the clock.
           </li>
-          <li>To show you your completed answers and available explanations after a study block or exam day has ended.</li>
+          <li>To give you feedback on answers you check during Study Mode, and show your completed answers and available explanations after a study block or exam day.</li>
           <li>To return your own note and highlights to the same question when you review a study block, and to reopen a missed-question review where you left it.</li>
           <li>
             To show you how you took a finished study block: how long each question was open and the

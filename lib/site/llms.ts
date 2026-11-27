@@ -43,7 +43,7 @@ export function llmsText(siteUrl: string, offer: ShownOffer): string {
     line(ABOUT.heading, ABOUT.path, ABOUT.description),
     line('Sample block', '/sample', 'Five questions on the exam screen, open without an account.'),
     line('Create an account', '/signup', 'An account is free and needs no card.'),
-    ...(price ? [line('Plans', '/pricing', price)] : []),
+    ...(price ? [line('Plans', '/pricing', price + ' The free plan includes 100 study questions a week. Full access includes the full exam day.')] : []),
     '',
   ].join('\n');
 }

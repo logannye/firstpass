@@ -71,7 +71,7 @@ export default function Pricing() {
           <span className="block">Practice through medical school.</span>{' '}
           <span className="block">Rehearse the whole day.</span>
         </h1>
-        <p className="mt-5 max-w-[58ch] text-lg leading-relaxed text-muted">Start free, with no card. Choose full access when you want to rehearse the full exam day.</p>
+        <p className="mt-5 max-w-[58ch] text-lg leading-relaxed text-muted">Start with timed Step 1 questions on the subjects you’re studying. Full access lets you practice beyond the weekly allowance and rehearse the eight-hour exam day. No card needed to start.</p>
         <div className="mt-10 grid gap-6 md:grid-cols-2">
           <section aria-labelledby="free-plan" className="rounded-md border border-rule p-7 sm:p-9">
             <h2 id="free-plan" className="font-display text-3xl font-medium text-ink">Free</h2>
@@ -90,9 +90,9 @@ export default function Pricing() {
               unknown={null}
             />
             <ul className="mt-5 space-y-3 border-t border-rule pt-6 leading-relaxed text-muted">
-              <li>Timed study blocks with your score and answer key.</li>
-              <li>Your dashboard and progress by subject.</li>
-              <li>A sample block without an account.</li>
+              <li>Timed study blocks with mixed questions or a focus on an organ system or subject.</li>
+              <li>Answer feedback after each question or at the end of the block.</li>
+              <li>Your scores, missed questions and progress by subject on your dashboard.</li>
             </ul>
           </section>
           <section aria-labelledby="full-plan" className="order-first rounded-md border-2 border-chrome p-7 sm:p-9 md:order-none">
@@ -133,7 +133,8 @@ export default function Pricing() {
           </section>
         </div>
         {renewing && annualReferralOffered() && <p className="mt-6 max-w-prose text-sm leading-relaxed text-muted">
-          The first ten eligible referred annual buyers get $10 back, and the classmate who referred them earns $20.{' '}
+          Refer a classmate who buys an eligible annual plan. They get US$10 back and you earn US$20. The first ten eligible purchases qualify.{' '}
+          <Link href="/refer" className="font-semibold text-chrome underline underline-offset-4">Get your referral link</Link>{' · '}
           <Link href="/terms#annual-referrals" className="font-semibold text-chrome underline underline-offset-4">Referral details</Link>
         </p>}
         <section aria-labelledby="plan-details" className="mt-14 max-w-3xl">

@@ -340,7 +340,7 @@ async function dashboardPage(plan) {
     '@/lib/exam/report': { LIST_LIMIT: 10, listExamDays: async () => ({ days: [], more: false }) },
     '@/lib/supabase/dashboard-user': { dashboardUser: async () => ({ id: 'owner', email: 'student@example.test' }) },
     '../Progress': { BySubject: empty, HowYouAreDoing: empty, RecentBlocks: empty, Today: () => jsx.jsx('h1', { children: 'TODAY' }) }, '../Plan': planModule(),
-    '@/lib/billing/runtime': { billingLive: () => true, billingOffersLive: () => true, serviceConfigured: () => true },
+    '@/lib/billing/runtime': { annualReferralOffered: () => false, billingLive: () => true, billingOffersLive: () => true, serviceConfigured: () => true },
     '@/lib/billing/membership': { planFor: async () => plan },
   });
   return visible(renderToStaticMarkup(await module.default({ searchParams: Promise.resolve({}) })));

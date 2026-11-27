@@ -64,7 +64,7 @@ test('no page prints how many questions or images the bank holds', () => {
   for (const file of PAGES) {
     const raw = readFileSync(join(root, file), 'utf8').replace(/^\s*\/\/.*$/gm, '');
     // Only the plan allowance is a public three-digit question count.
-    const src = file === 'app/pricing/page.tsx' ? raw.replace(/100 questions a week/g, '') : raw;
+    const src = raw.replace(/\b100 questions a week\b/g, '');
     assert.doesNotMatch(src, printed, file);
     // The bare number, but not as part of a class name or a length such as
     // text-slate-500 or max-w-[500px], which a future bank size could equal.

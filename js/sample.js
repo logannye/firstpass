@@ -43,8 +43,8 @@
           '<div class="launchGo"><button id="beginBlock" type="button">Begin Block</button></div>' +
         '</section>' +
         '<hr>' +
-        '<p class="launchStudyLead sampleMore">An account opens timed study blocks of 10 to 40 ' +
-          'questions and the full exam day. <a href="' + SIGNUP + '">Create account</a> or ' +
+        '<p class="launchStudyLead sampleMore">With a free account, choose an organ system or subject for a timed ' +
+          'study block of 10 to 40 questions. <a href="' + SIGNUP + '">Create account</a> or ' +
           '<a href="' + HOME + '">return to the home page</a>.</p>' +
         '<hr>' +
         '<p class="launchFoot">Practice interface. Not affiliated with, endorsed by, or ' +
@@ -64,8 +64,8 @@
   // What the finished-block panel gains in the sample: where to go next.
   function nextMarkup() {
     return '<div class="sampleNext">' +
-      '<p>That was the sample block. An account opens timed study blocks of 10 to 40 ' +
-        'questions and the full exam day.</p>' +
+      '<p>Ready for a longer block? With a free account, practice 10 to 40 ' +
+        'questions on a subject you are covering in class.</p>' +
       '<p><a class="sampleSignup" href="' + SIGNUP + '">Create account</a></p>' +
       '</div>';
   }

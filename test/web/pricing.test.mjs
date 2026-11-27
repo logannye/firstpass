@@ -44,7 +44,7 @@ test(`the purchase ${live ? 'takes a visitor without an account to sign up and b
   assert.equal(onward.pathname + onward.search, '/signup?next=/full-access');
   const signup = await page('/signup?next=/full-access');
   assert.equal(signup.status, 200);
-  assert.match(visible(signup.html), /First your account\. Payment for full access is the next step\./);
+  assert.match(visible(signup.html), /Create your account to continue to secure payment\./);
   assert.match(signup.html, /<input[^>]*type="hidden"[^>]*name="next"[^>]*value="\/full-access"/);
   // A destination on another site is never carried into the form.
   const hostile = await page('/signup?next=https://example.com/full-access');

@@ -123,12 +123,12 @@ test('the destination carried through sign-up cannot send a new account off the 
   for (const next of HOSTILE.filter(value => typeof value === 'string')) assert.equal(await f.submit({ next }), '/dashboard', next);
 });
 
-function signupPage({ user = null, offers = true } = {}) {
+function signupPage({ user = null, offers = true, referrals = true } = {}) {
   const module = loadTypeScript(new URL('../../app/signup/page.tsx', import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link, 'next/navigation': navigation,
-    '@/lib/billing/runtime': { billingLive: () => offers, billingOffersLive: () => offers },
+    '@/lib/billing/runtime': { annualReferralOffered: () => referrals && offers, billingLive: () => offers, billingOffersLive: () => offers },
     '@/lib/site/pricing-copy': pricingCopy, '@/components/site/AuthShell': { AuthShell },
-    '@/lib/supabase/server': signedIn(user), '@/lib/site/auth': { safeNext },
+    '@/lib/supabase/server': signedIn(user), '@/lib/site/auth': { safeNext }, '@/lib/site/referral-path': referralPath,
     './SignupForm': { SignupForm: ({ next, autoFocus }) => jsx.jsx('form', { 'data-next': next ?? 'none', 'data-autofocus': String(autoFocus) }) },
   });
   return params => module.default({ searchParams: Promise.resolve(params) });
@@ -136,10 +136,19 @@ function signupPage({ user = null, offers = true } = {}) {
 
 test('the sign-up page tells a buyer what comes next and keeps their destination in the form and the sign-in link', async () => {
   const page = renderToStaticMarkup(await signupPage()({ next: '/full-access' }));
-  assert.match(page, /First your account\. Payment for full access is the next step\./);
+  assert.match(page, /Create your account to continue to secure payment\./);
   assert.match(page, /data-next="\/full-access"/);
   assert.match(page, /href="\/login\?next=%2Ffull-access"/);
   assert.doesNotMatch(page, /No card needed/);
+});
+
+test('an invited student can create a free account before deciding whether to buy', async () => {
+  const path = '/r/aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee';
+  const page = renderToStaticMarkup(await signupPage()({ next: path }));
+  assert.match(page, /try a study block before deciding on an annual plan/);
+  assert.ok(page.includes(`data-next="${path}"`));
+  const closed = renderToStaticMarkup(await signupPage({ referrals: false })({ next: path }));
+  assert.doesNotMatch(closed, /classmate’s invitation/);
 });
 
 test('without a destination the sign-up page is exactly the free one', async () => {

@@ -35,8 +35,8 @@ function sections(offersLive: boolean, servicing: boolean, onePayment = false, r
     body: (
       <>
         <p>
-          firstpass is a practice tool for the USMLE Step 1 exam. It presents practice questions on a
-          screen built to work like the exam software.
+          firstpass is a practice tool for the USMLE Step 1 exam. You can take timed study blocks by
+          subject or rehearse the eight-hour exam day on a screen modeled on the exam software.
         </p>
         <p>
           firstpass is independent. It is not affiliated with, endorsed by, or produced by the FSMB or
