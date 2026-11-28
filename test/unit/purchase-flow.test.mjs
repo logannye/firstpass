@@ -154,7 +154,7 @@ test('an invited student can create a free account before deciding whether to bu
 test('without a destination the sign-up page is exactly the free one', async () => {
   for (const params of [{}, ...HOSTILE.map(next => ({ next })), { next: '/dashboard' }]) {
     const page = renderToStaticMarkup(await signupPage()(params));
-    assert.match(page, /Get 100 free questions each week from a bank of 8,000 original Step 1 questions\. No card needed\./, JSON.stringify(params));
+    assert.match(page, /Get 100 free questions each week from a bank of 8,000 original Step 1 questions\. Use the pixel-matched exam screen from your first block\. No card needed\./, JSON.stringify(params));
     assert.match(page, /data-next="none"/); assert.match(page, /href="\/login"/);
     assert.doesNotMatch(page, /Payment for full access/);
   }

@@ -147,11 +147,12 @@ test('the page names who runs firstpass, where to write, and that it is independ
 });
 
 // What Logan is, beyond the operator the legal pages name, is his to say.
-// Nothing here may say it for him, and nothing may size the bank.
-test('the page says nothing about the operator’s profession, and gives no size for the bank', () => {
+// The published count and allowance belong in the visible opening.
+test('the opening shows the verified bank size and current signup offer', () => {
   for (const [name, state] of Object.entries(STATES)) {
     assert.doesNotMatch(text(state), /physician|\bdoctors?\b|board[- ]certified|\bM\.D\.|\bclinician/i, name);
-    assert.doesNotMatch(text(state).replace(pricingCopy.signupLead(true), ''), /\b\d{3,}\s+(\w+\s+)?(questions|items|images)\b/i, name);
+    assert.ok(opening(state).includes(POSITIONING.headline), name);
+    assert.ok(opening(state).includes(pricingCopy.signupLead(state.live)), name);
   }
 });
 

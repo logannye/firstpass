@@ -4,7 +4,7 @@ import { fullAccessOffer, type FullAccessOffer } from '../billing/runtime.ts';
 import type { RenewingPlan } from '../billing/terms.ts';
 
 export const weeklyQuestionAllowance = `${FREE_STUDY_QUESTIONS} questions a week`;
-export const freeAccountLead = `Get ${FREE_STUDY_QUESTIONS} free questions each week from a bank of ${PRACTICE_QUESTIONS} original Step 1 questions. No card needed.`;
+export const freeAccountLead = `Get ${FREE_STUDY_QUESTIONS} free questions each week from a bank of ${PRACTICE_QUESTIONS} original Step 1 questions. Use the pixel-matched exam screen from your first block. No card needed.`;
 export const fullAccessLead = `Practice from the same bank of ${PRACTICE_QUESTIONS} original Step 1 questions with no weekly limit. Rehearse the eight-hour exam and review your results by block and subject.`;
 
 export function signupLead(live: boolean): string {

@@ -28,9 +28,7 @@ export const generateMetadata = (_props: unknown, parent: ResolvingMetadata): Pr
 // is written out in words, and test/unit/about-page.test.mjs holds those words
 // to the day the exam shell runs.
 //
-// The page states what firstpass is. It does not list what firstpass is not,
-// it gives no size for the bank, and it says nothing of the operator beyond
-// what the legal pages say.
+// The opening uses the same verified bank size and weekly offer as signup.
 const HOST = new URL(SITE_URL).host;
 
 // What it costs follows the two billing switches, as the plans page and the
@@ -198,7 +196,8 @@ export default function About() {
               firstpass is a practice tool for medical students preparing for USMLE Step 1. Its address is{' '}
               {HOST}.
             </p>
-            <p className="mt-4">{POSITIONING.promise}</p>
+            <p className="mt-4">{POSITIONING.headline} {POSITIONING.promise}</p>
+            <p className="mt-4">{signupLead(billingLive())}</p>
           </>
         }
         sections={sections}
