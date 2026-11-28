@@ -2,7 +2,7 @@ import { ABOUT } from './about.ts';
 import { GUIDES, longDate } from './guides.ts';
 import { INDEPENDENCE } from './independence.ts';
 import { POSITIONING } from './positioning.ts';
-import { offerPriceSentence } from './pricing-copy.ts';
+import { weeklyQuestionAllowance, offerPriceSentence } from './pricing-copy.ts';
 import { ALTERNATE_NAMES, type ShownOffer } from './structured-data.ts';
 
 // /llms.txt: a short plain-text index of the pages worth reading, in the form
@@ -41,7 +41,7 @@ export function llmsText(siteUrl: string, offer: ShownOffer): string {
     '',
     line(ABOUT.heading, ABOUT.path, ABOUT.description),
     line('Create an account', '/signup', 'An account is free and needs no card.'),
-    ...(price ? [line('Plans', '/pricing', price + ' The free plan includes 100 study questions a week. Full access includes the full exam day.')] : []),
+    ...(price ? [line('Plans', '/pricing', `${price} The free plan includes ${weeklyQuestionAllowance}. Full access removes the weekly study limit and adds the eight-hour exam rehearsal.`)] : []),
     '',
   ].join('\n');
 }

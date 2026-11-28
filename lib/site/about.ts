@@ -1,3 +1,5 @@
+import { FREE_STUDY_QUESTIONS, PRACTICE_QUESTIONS } from './product-facts.ts';
+
 // /about: its address and the words a search result shows for it. The page
 // (app/about/page.tsx), its structured data and the sitemap read them here.
 // test/unit/about-page.test.mjs holds the text to its slots.
@@ -8,10 +10,10 @@
 // title near 60 characters and a description near 160.
 export const ABOUT = {
   path: '/about',
-  title: 'About firstpass | USMLE Step 1 test-day rehearsal',
+  title: 'About firstpass | USMLE Step 1 practice questions',
   absoluteTitle: true,
   description:
-    'An independent practice tool for medical students. Learn how to study by organ system during a course and rehearse the full USMLE Step 1 test day.',
+    `Study with ${PRACTICE_QUESTIONS} original USMLE Step 1 questions in a pixel-matched exam interface. A free account includes ${FREE_STUDY_QUESTIONS} questions every week.`,
   // The page's own heading, and its name in its structured data.
   heading: 'About firstpass',
   // The step below the site in a breadcrumb, and the footer's link.
