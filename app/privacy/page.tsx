@@ -63,7 +63,7 @@ function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
         <h3>What stays in your browser</h3>
         <p>
           Your browser keeps a working copy of your active block and your display settings. The
-          specific answers you strike out stay on your device. In Exam Mode and the public sample,
+          specific answers you strike out stay on your device. In Exam Mode,
           the contents of notes and highlights also stay on your device. Clearing your browser&rsquo;s
           site data removes its local copies. Your account still holds your saved Study Mode notes
           and highlights with the corresponding block.

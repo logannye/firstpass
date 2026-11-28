@@ -221,26 +221,21 @@ test('a single blank has singular copy and a complete Study block can submit or 
   assert.equal(env.attrs['aria-labelledby'], undefined);
 });
 
-test('only authenticated Study changes the submission prompt and explains how questions can be reviewed afterward', (t) => {
+test('only authenticated Study changes the submission prompt and explains how questions can be reviewed afterward', () => {
   liveStudy();
   const help = modals.helpMarkup();
   assert.match(help, /Submitting locks your answers\. You can review your questions and explanations afterward\./);
   assert.match(help, /When time runs out, your study block submits automatically/);
   assert.doesNotMatch(help, /cannot return|cannot be revisited/);
-  const previousSample = globalThis.S1.sample;
-  t.after(() => { globalThis.S1.sample = previousSample; });
   const env = makeModalEnv();
   modals.mount();
-  for (const [mode, sample] of [['study', true], ['exam', false]]) {
-    state.get().mode = mode;
-    globalThis.S1.sample = sample;
-    modals.show('incomplete');
-    assert.match(env.className, /head-incomplete/);
-    assert.equal(env.focused, 'end');
-    assert.match(env.innerHTML, /Yes, End Block/);
-    assert.match(modals.helpMarkup(), /You cannot return to it/);
-    assert.match(modals.helpMarkup(), /cannot be revisited/);
-  }
+  state.get().mode = 'exam';
+  modals.show('incomplete');
+  assert.match(env.className, /head-incomplete/);
+  assert.equal(env.focused, 'end');
+  assert.match(env.innerHTML, /Yes, End Block/);
+  assert.match(modals.helpMarkup(), /You cannot return to it/);
+  assert.match(modals.helpMarkup(), /cannot be revisited/);
 });
 
 test('show("unauthorizedbreak") renders the full-screen red alarm screen, distinct from the calm dialogs', () => {

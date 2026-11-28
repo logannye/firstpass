@@ -1,6 +1,6 @@
 # firstpass
 
-**An exact rehearsal of USMLE Step 1 test day.** Live at
+**8,000 original practice questions for USMLE Step 1 on a pixel-matched exam screen.** Live at
 [firstpassmd.com](https://firstpassmd.com).
 
 ![The firstpass exam screen, beside the headline of the site](app/opengraph-image.png)
@@ -37,13 +37,11 @@ doing, and which systems and disciplines are weakest. A study block is
 planned for the student it is given to, with the questions they have not
 been given first.
 
-A five-question sample block at
-[firstpassmd.com/sample](https://firstpassmd.com/sample) opens the whole
-screen without an account. An account takes an email address and a password,
-and it is free to start: a free account has a weekly allowance of study
-questions. Full access adds the exam day and study blocks without the
-allowance, for one payment of US$59, refunded in full on request within 14
-days.
+Start with 100 questions a week for free. An account takes an email address
+and a password, with no card required. Full access adds the whole exam day
+and study blocks without the weekly allowance. The renewing plans are US$9
+a month or US$99 a year, tax included. The first payment is refundable on
+request within 14 days. Existing US$89 annual plans keep their agreed price.
 
 "Exact" is a list, and each item on it can be checked in the product:
 
@@ -63,22 +61,13 @@ days.
 firstpass is for first-year US medical students preparing for USMLE Step 1,
 and for the same students in every year until they take it.
 
-Step 1 asks two things of a student at once. One is the medicine. The other
-is the exam itself: an unfamiliar screen, a clock in the corner, and eight
-hours of both. Coursework and a question bank take care of the first.
-firstpass takes care of the second. Its main purpose is to make the exam
-itself familiar, long before the day it counts.
-
-Familiarity comes from repetition, and repetition takes time. A first-year
-student has more of it before the exam than anyone.
+Students practice the medicine they are learning and the interface they will
+use on test day.
 
 - **During the year, a block between lectures.** Ten questions take fifteen
-  minutes, on the screen that will be there on test day. A block draws on the
-  whole of the exam's content and not on one course, so early on many of its
-  questions are about medicine the student has not been taught yet. That is
-  expected, and the score is not what these blocks are for. They are for the
-  rest: where the lab values are, how to mark a question and come back to it,
-  what 90 seconds a question feels like.
+  minutes. Choose the organ system or subject from the current course, or
+  build a mixed block. A student can check their reasoning after each
+  question or wait for the end of the block.
 - **Closer to the exam, the whole day.** Fourteen blocks, the breaks, eight
   hours on the clock, once or more than once. After that, test day is not the
   first time.
@@ -87,10 +76,9 @@ By then the screen, the tools, the pace and the length of the day are things
 the student has already done, and on test day their attention goes to the
 questions.
 
-firstpass replaces nothing a student already trusts. A question bank teaches
-the medicine and explains its answers. The exam's own sample questions and
-self-assessments are the closest look at its questions. firstpass makes the
-exam itself familiar.
+The USMLE publishes practice materials in its own software, and the NBME
+offers self-assessments. FirstPass supplies original clinical questions and
+repeated practice on the measured exam interface.
 
 ## What it is not
 
@@ -101,7 +89,6 @@ by, or produced by the FSMB or the NBME.
   clock and the schedule. Every question is original.
 - **Not a promise.** An exam day's report gives the percent correct on that
   day's questions. Nothing here predicts a result on the exam.
-- **Not a question bank.** The bank is smaller than a commercial one.
 - **Not a test center.** There is no check-in and no proctor, and a web page
   cannot lock a computer the way a testing workstation is locked.
 - **Not for a phone.** The exam screen has one layout, the exam's, so it is
@@ -196,7 +183,7 @@ initial keyboard focus is on the requested mode’s start button when it is
 visible. Otherwise the chooser opens at its heading.
 The launcher uses colours from `reference/step1-orientation-01.png`.
 A link above the title returns students to
-their dashboard. The public sample has its own start screen. The USMLE wordmark,
+their dashboard. The USMLE wordmark,
 formal examination heading and FSMB/NBME copyright line in the reference are
 omitted under the project's [NOTICE](NOTICE).
 
@@ -467,7 +454,7 @@ in `test/unit/right-answers.test.mjs`, and the failure gives the entry to add.
 Add it in the same commit, then seed.
 
 `data/right-answers.json` is the key of every question, so it is never served.
-`test/web/exam-assets.test.mjs` holds the exam's and the sample's routes to
+`test/web/exam-assets.test.mjs` holds the protected exam routes to
 that, `test/web/exam-serves.test.mjs` asks the built site for the file while
 signed in, and `test/web/production-gate.test.mjs` asks the live site for it.
 
@@ -610,9 +597,7 @@ dashboard once the day is over (totals only) · Study Mode (10/20/30/40 items
 and end-of-block score with the answer key, which leads to the block's
 review) · a finished study block opened again one question at a time, with
 its explanation where one is approved · the daily dashboard · a free plan
-with a weekly allowance of study questions, and full access by one payment
-· a public five-question sample
-block at `/sample` · item/rail navigation · letter-key answers · Mark
+with 100 study questions a week, and full access by monthly or annual subscription · item/rail navigation · letter-key answers · Mark
 Question · button or right-click strikeout, cleared when the option is chosen
 · persistent highlights · per-item notes · structured prose, tables, and charts
 · draggable image/audio/video gallery with Invert/Contrast/Zoom · Lab Values
@@ -645,30 +630,13 @@ The `database` workflow runs it without any production credentials. The
 migration `20261114010000_exam_final_answer_cutoff.sql` must be applied before
 the new exam cutoff is active; a code deployment alone does not change SQL.
 
-## The public sample block
-
-`/sample` serves the exam shell to a visitor with no account: `sample.html`,
-which is `index.html` with `js/api.js` replaced by `data/sample-items.js` and
-`js/sample-api.js`, and `js/sample.js` added for its start screen and for the
-way to an account on the finished block. Nothing in it calls the server; the
-browser grades the block, and its state lives under its own `localStorage`
-keys, so it cannot collide with a real block.
-
-The five questions were written for the sample and are not in the bank.
-`data/sample-items.js` is public, answers included, which is why nothing from
-`data/questions.js` may be copied into it: `test/unit/sample.test.mjs` fails
-if a sample question shares an id, a stem or an opening with a bank item. The
-route (`app/sample/[[...path]]/route.ts`) can reach the shell's scripts and
-styles, the lab values and the sample questions, and nothing else: not the
-bank, not `img/`, not `media/`.
-
 ## What the site says it is
 
-firstpass is positioned as one thing: an exact rehearsal of Step 1 test day.
+firstpass leads with 8,000 original questions, 100 free each week, and a pixel-matched recreation of the Step 1 exam screen.
 `docs/POSITIONING.md` is the reference for that: who it is for, the lines,
 the reasons to believe them, the words to use, how to say it in search,
 social, email and advertising, and where the claim stops (no tie to the
-exam's owners, no real exam questions, no promised result, no counts).
+exam's owners, original questions, no promised result, and verified counts).
 
 The lines themselves are in `lib/site/positioning.ts`. The landing page, the
 page title and description, the structured data, the web manifest and the
@@ -682,8 +650,7 @@ tool), `/step-1-test-day` (how the day runs, hour by hour),
 `/step-1-2026-changes` (what changed on May 14, 2026) and
 `/step-1-practice-exam` (how to rehearse the whole day). Their addresses,
 titles and descriptions are in `lib/site/guides.ts`. They share one frame,
-`components/site/Guide.tsx`, which ends every guide at the sample block and
-at account creation, and the example day on the second page is data,
+`components/site/Guide.tsx`, which ends every guide at account creation, and the example day on the second page is data,
 `lib/site/day-plan.ts`. Each statement they make about the exam was checked
 against `docs/STEP1-BLUEPRINT.md` or a page the USMLE publishes, and the pull
 request that added them lists the source of each one; a new statement gets
@@ -701,14 +668,14 @@ and who runs it. Its price follows the billing switches, its operator and
 address come from `lib/site/legal.ts`, and the day it describes is held to
 the exam shell's by `test/unit/about-page.test.mjs`.
 
-The landing page and `/step-1-exam-screen` both show a working sample of the
+The landing page and `/step-1-exam-screen` both show a working preview of the
 exam screen, `components/site/ExamPreview.tsx`, and invite the visitor to
-choose an answer and strike one out. The sample keeps the exam's rule that the
+choose an answer and strike one out. The preview keeps the exam's rule that the
 chosen answer is never struck out: choosing a struck-out answer removes its
 strikeout, and the strikeout button does nothing on the answer that is chosen.
 The rule is in `lib/site/preview-answer.ts`, which also says where it was read
 and tried. `test/unit/preview-answer.test.mjs` holds the rule, and
-`test/web/exam-preview.test.mjs` drives the sample on both pages in a browser.
+`test/web/exam-preview.test.mjs` drives the preview on both pages in a browser.
 
 What `/step-1-exam-screen` says a tool does is read as a promise about
 firstpass, which the reader opens next. `test/unit/exam-screen-page.test.mjs`
@@ -728,9 +695,9 @@ through it in a browser and deletes it again.
 
 `app/opengraph-image.png` and `app/twitter-image.png` are one picture,
 1200 by 630, composed inside the running landing page so that it uses the
-page's own type and its own sample screen. Its words are the positioning's:
+page’s own type and exam preview. Its words are the positioning's:
 the headline, read off the page, and the line under it. Nothing rebuilds it.
-After a change to either line, the wordmark or the sample screen on the
+After a change to either line, the wordmark or the exam preview on the
 landing page:
 
 ```bash
@@ -769,10 +736,7 @@ for research that was never done:
   unseen items run out it reuses its least recently used ones, never within a
   block or in consecutive blocks. On recycled seats the competency mix is not
   repaired, so those blocks can drift from the published competency ranges.
-- **The shell has one layout, the exam's.** On a phone the exam screen and the
-  sample block are the desktop screen scaled down: readable sideways, very
-  small upright. The landing page says so to phone visitors next to the
-  sample link.
+- **The shell has one layout, the exam's.** On a phone, the full exam interface is the desktop screen scaled down. Turn the device sideways to read it.
 - **Branding and licensed test content are intentionally absent.** The shell
   and interactions are replicated; USMLE/NBME marks and proprietary questions
   are not.
@@ -799,7 +763,7 @@ and `/credits`. `/pricing` joins them while a plan is on sale. Everything
 behind sign-in answers
 with `X-Robots-Tag: noindex`, and the pages nobody should land on from a
 search (the password reset, the goodbye page, the 404) say `noindex`
-themselves. `/sample` may be crawled.
+themselves.
 
 What the site is, in the vocabulary a search engine and an assistant read
 (schema.org), is built in `lib/site/structured-data.ts` and printed by
@@ -851,10 +815,10 @@ Every response carries a content security policy and the usual companions
 (no framing, no MIME sniffing, a referrer policy, a permissions policy), set
 in `next.config.ts` from `lib/site/security-headers.ts`. There are two
 policies. The site's pages allow inline scripts, because the framework writes
-its own. The exam shell (`/exam`, `/sample`) does not: its scripts must come
+its own. The exam shell (`/exam`) does not: its scripts must come
 from this origin, and the one inline line each shell page has is allowed by
 its hash, which is read from the page when the site is built. Adding a second
-inline script to `index.html` or `sample.html` needs no other change; adding
+inline script to `index.html` needs no other change; adding
 an inline event handler (`onclick=`) will be refused by the browser, and
 `test/web/headers.test.mjs` fails on one.
 
@@ -1160,8 +1124,7 @@ The end screen of a Study Mode block leads here. The server's answer to
 the exam screen (`js/modals.js`) draws "Review this block" beside "Return to
 Start Screen", under the score and above the key, and makes each question
 number of the answer key a link to that question. The exam screen checks the
-address's shape and builds none of its own, so the sample, which has no block
-on the server, has no link. A block begun before `REPORTS_START` has no
+address's shape and links to the recorded block. A block begun before `REPORTS_START` has no
 review page, and the server gives it no address.
 
 An option that is a row of a
@@ -1205,8 +1168,7 @@ table's columns and the privacy page to each other.
 Recording must never cost an answer. So it has a path of its own, end to end:
 
 - `js/activity.js` makes the record and hands it to `S1.api.syncActivity`,
-  which never throws and returns nothing. The public sample does not load
-  the recorder at all.
+  which never throws and returns nothing.
 - `js/api.js` sends recordings one request at a time to
   `PATCH /api/block/<id>/activity`, gives up on one after 20 seconds, and
   keeps what it could not deliver. `flush()`, `endBlock()` and
@@ -1750,8 +1712,7 @@ on the domain itself, which is on the go-live list.
 
 Two workflows run on GitHub. `.github/workflows/tests.yml` runs on Linux for
 every pull request and every push to `main`: the type check, the unit tier,
-the shell geometry, the launcher flow, the recording flow and the sample
-block.
+the shell geometry, the launcher flow and the recording flow.
 `.github/workflows/exam-screen.yml` runs on macOS, and only when the exam
 screen, its data, the captures or the tests change: `test:item`,
 `test:driver`, `test:labs` and `test:panels`. Those four measure text to half
@@ -1763,7 +1724,7 @@ checkout of the repository on the same machine runs it on a port of its own
 with `WEB_TEST_PORT=3180 npm run test:web`.
 
 ```bash
-npm test           # unit + shell/item/driver/panel geometry + launcher flow + recording flow + sample flow
+npm test           # unit + shell/item/driver/panel geometry + launcher flow + recording flow
 npm run test:pixel # visual diff against the captured reference
 npm run test:all   # every stage, in one command
 ```
@@ -1790,11 +1751,6 @@ block: what a question's record holds when it is left, what ending the block
 sends, that hiding the page hands over what is unsent and stops the count,
 and that answers save and the block ends when every recording request fails
 and when one never answers.
-
-`npm run test:sample` does the same for the public sample block, opened from
-disk: five questions on a 7:30 clock, the score and the answer key, a reload
-that resumes, the five-minute warning at 5:00 and no inactivity timeout, and
-not one request leaving the page.
 
 `npm run test:driver` holds the item body to the driver itself. It rebuilds
 the driver's item frame from the stylesheet and DOM captured in

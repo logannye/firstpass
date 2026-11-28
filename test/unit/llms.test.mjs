@@ -63,7 +63,7 @@ test('each guide has one line: its title, its address, its description and the d
 test('the About page and the sample block each have a line', () => {
   const text = llmsText(SITE, 'none');
   assert.ok(text.includes(`- [${ABOUT.heading}](${SITE}${ABOUT.path}): ${ABOUT.description}`));
-  assert.ok(text.includes(`- [Sample block](${SITE}/sample): Five questions on the exam screen, open without an account.`));
+  assert.doesNotMatch(text, /\/sample/);
   assert.ok(text.includes(`- [Create an account](${SITE}/signup): An account is free and needs no card.`));
 });
 
@@ -82,7 +82,7 @@ test('a price is stated only for an offer that is on sale, and the plans are lin
 test('every address is on the one host, is a page a crawler may read, and is listed once', () => {
   for (const offer of OFFERS) {
     const found = links(llmsText('https://firstpassmd.example', offer));
-    assert.ok(found.length >= Object.keys(GUIDES).length + 3, offer);
+    assert.ok(found.length >= Object.keys(GUIDES).length + 2, offer);
     for (const { url } of found) {
       const parsed = new URL(url);
       assert.equal(parsed.origin, 'https://firstpassmd.example', url);

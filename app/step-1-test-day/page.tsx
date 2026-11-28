@@ -213,10 +213,6 @@ const sections: GuideSection[] = [
         <h3>The screen</h3>
         <p>
           Where every tool is: <Link href={GUIDES.examScreen.path}>the exam screen, tool by tool</Link>.
-          Then use it in the five-question{' '}
-          {/* A plain link: /sample is the exam shell, served by a route
-              handler, and not a page the router can move to. */}
-          <a href="/sample">sample block</a>, which needs no account.
         </p>
         <h3>The pace</h3>
         <p>

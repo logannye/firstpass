@@ -19,6 +19,12 @@ const BANK = loadWindowFile('data/questions.js', 'STEP1_QUESTIONS');
 const SPEC = loadWindowFile('data/step1-spec.js', 'STEP1_SPEC');
 const FACTS = JSON.parse(readFileSync(join(root, 'lib/site/bank-facts.json'), 'utf8'));
 
+test('the advertised milestone is backed by the released question bank and aggregate counts', async () => {
+  const { PRACTICE_QUESTION_COUNT, PRACTICE_QUESTIONS } = await import('../../lib/site/product-facts.ts');
+  assert.ok(PRACTICE_QUESTION_COUNT <= BANK.length);
+  assert.equal(PRACTICE_QUESTIONS, PRACTICE_QUESTION_COUNT.toLocaleString('en-US'));
+});
+
 test('the chart is drawn from the bank size the bank has', () => {
   assert.equal(FACTS.total, BANK.length);
 });
@@ -108,12 +114,13 @@ test('the social card is a 1200 by 630 PNG, the same for Open Graph and X', () =
   assert.ok(og.equals(twitter), 'app/twitter-image.png is not the same picture');
 });
 
-test('the social card has alt text, and it states no count', () => {
+test('the social card alt text names the bank, weekly access and exam interface', () => {
   for (const file of ['app/opengraph-image.alt.txt', 'app/twitter-image.alt.txt']) {
     const alt = readFileSync(join(root, file), 'utf8').trim();
     assert.ok(alt.length > 40, `${file} is empty or a stub`);
     assert.match(alt, /firstpass/);
-    assert.doesNotMatch(alt, /\d{3,}/, `${file} prints a count`);
+    assert.match(alt, /8,000 original Step 1 practice questions/);
+    assert.match(alt, /100 free every week on a pixel-matched Step 1 exam screen/);
   }
 });
 

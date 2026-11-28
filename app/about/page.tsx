@@ -1,7 +1,6 @@
 import type { Metadata, ResolvingMetadata } from 'next';
 import Link from 'next/link';
 import { billingLive, billingOffersLive } from '@/lib/billing/runtime';
-import { WEEKLY_QUESTION_LIMIT } from '@/lib/billing/terms';
 import { ContactEmail, LegalPage, Operator, type LegalSection } from '@/components/site/Legal';
 import { JsonLd } from '@/components/site/JsonLd';
 import { ABOUT } from '@/lib/site/about';
@@ -43,7 +42,7 @@ function Cost() {
   }
   const allowance = (
     <p>
-      {signupLead(true)} A free account has {WEEKLY_QUESTION_LIMIT} study questions a week. Full access adds
+      {signupLead(true)} Full access adds
       the exam day and study blocks without the weekly allowance.
     </p>
   );
@@ -117,7 +116,7 @@ const sections: LegalSection[] = [
     body: (
       <>
         <ul>
-          <li>A <a href="/sample">sample block</a> of five questions, open without an account.</li>
+
           <li>
             Study blocks of 10, 20, 30 or 40 questions, timed at exam pace, with your score and an answer
             key when a block ends.

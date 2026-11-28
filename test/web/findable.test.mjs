@@ -42,10 +42,9 @@ test('robots.txt lets crawlers in, keeps them out of what is behind sign-in, and
   for (const path of ['/api/', '/auth/', '/exam', '/dashboard', '/account']) {
     assert.match(body, new RegExp(`^Disallow: ${path}$`, 'm'), `robots.txt does not disallow ${path}`);
   }
-  // The public pages and the sample block must not be shut out by a rule
-  // that was meant for something else.
+  // Every page listed for search must be reachable by a crawler.
   const disallowed = [...body.matchAll(/^Disallow: (.+)$/gm)].map((m) => m[1]);
-  for (const path of [...INDEXED, '/sample', '/sample/index.html']) {
+  for (const path of INDEXED) {
     const hit = disallowed.find((rule) => path.startsWith(rule));
     assert.equal(hit, undefined, `${path} is disallowed by "${hit}"`);
   }
@@ -95,12 +94,6 @@ for (const path of ['/exam', '/exam/index.html', '/dashboard', '/account/passwor
     assert.match(res.headers.get('x-robots-tag') ?? '', /noindex/, `${path} (${res.status}) has no X-Robots-Tag`);
   });
 }
-
-test('the sample block is not kept out of search', async () => {
-  const res = await fetch(BASE + '/sample/index.html');
-  assert.equal(res.status, 200);
-  assert.equal(res.headers.get('x-robots-tag'), null);
-});
 
 test('the icons a browser, a phone and a crawler ask for are served', async () => {
   for (const [path, type] of [

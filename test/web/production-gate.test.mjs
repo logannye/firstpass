@@ -49,34 +49,23 @@ for (const path of PROTECTED) {
   });
 }
 
-// The public sample block is the one place the exam shell is served without a
-// session. In production it must give out its own five questions and nothing
-// from behind the sign-in.
-test('production /sample opens the sample page signed out',
-  { skip: !BASE && 'PROD_BASE_URL not set' }, async () => {
-  const res = await fetch(BASE + '/sample/index.html', { redirect: 'manual' });
-  assert.equal(res.status, 200);
-  const html = await res.text();
-  assert.match(html, /src="js\/sample-api\.js"/);
-  assert.doesNotMatch(html, /src="js\/api\.js"|questions\.js/);
-  // Every script the page names must be in the deployed function: a file
-  // missing from the build trace is a blank exam screen in production only.
-  for (const [, file] of html.matchAll(/<script src="([^"]+)"/g)) {
-    const asset = await fetch(`${BASE}/sample/${file}`, { redirect: 'manual' });
-    assert.equal(asset.status, 200, `/sample/${file} returned ${asset.status}`);
-  }
-});
+for (const path of ['/sample', '/sample.html', '/sample/index.html']) {
+  test(`production ${path} permanently redirects to free signup`,
+    { skip: !BASE && 'PROD_BASE_URL not set' }, async () => {
+    const res = await fetch(BASE + path, { redirect: 'manual' });
+    assert.equal(res.status, 308);
+    assert.equal(new URL(res.headers.get('location'), BASE).href, new URL('/signup', BASE).href);
+  });
+}
 
-// data/right-answers.json is the key of every question, by id. It is in the
-// repository beside the two data files the shell does load.
 for (const path of [
-  '/sample/data/questions.js', '/sample/data/right-answers.json',
+  '/sample/js/sample-api.js', '/sample/js/app.js', '/sample/css/sample.css',
+  '/sample/data/sample-items.js', '/sample/data/questions.js', '/sample/data/right-answers.json',
   '/sample/img/auth-probe.png', '/sample/img/q281-rhythm-strip.svg',
 ]) {
   test(`production ${path} is not served`, { skip: !BASE && 'PROD_BASE_URL not set' }, async () => {
     const res = await fetch(BASE + path, { redirect: 'manual' });
     assert.equal(res.status, 404, `${path} returned ${res.status}`);
-    assert.doesNotMatch(await res.text(), /STEP1_QUESTIONS|<svg|"first"|"answer"/);
+    assert.doesNotMatch(await res.text(), /STEP1_QUESTIONS|^\s*(?:<\?xml[^>]*>\s*)?<svg\b|"first"|"answer"/i);
   });
 }
-

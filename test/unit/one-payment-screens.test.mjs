@@ -175,7 +175,7 @@ async function purchasePage(plan) {
   const module = loadTypeScript(new URL('../../app/full-access/page.tsx', import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link,
     'next/navigation': { notFound() { throw new Error('not found'); }, redirect(to) { throw new Error(`redirect ${to}`); } },
-    '@/components/site/AuthShell': { AuthShell },
+    '@/components/site/AuthShell': { AuthShell }, '@/lib/site/pricing-copy': pricingCopy,
     '@/app/dashboard/PlanActions': {
       FullAccessPurchase: ({ paymentsLeft }) => jsx.jsx('div', { 'data-purchase': 'monthly', 'data-left': String(paymentsLeft) }),
       OnePaymentPurchase: props => jsx.jsx('div', { 'data-purchase': 'one-payment', 'data-props': JSON.stringify(props) }),

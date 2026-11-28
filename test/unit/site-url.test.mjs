@@ -33,16 +33,13 @@ test('no page meant for search sits under a path crawlers are kept out of', () =
   }
 });
 
-test('the shell policy names the start line of both shell pages by its hash', () => {
+test('the exam shell policy allows its own scripts and the hash of its start line', () => {
   const policy = shellHeaders().find((h) => h.key === 'Content-Security-Policy').value;
-  for (const page of ['index.html', 'sample.html']) {
-    const bodies = inlineScripts(readFileSync(join(root, page), 'utf8'));
-    assert.equal(bodies.length, 1, `${page} has ${bodies.length} inline scripts`);
-    const expected = `'sha256-${createHash('sha256').update(bodies[0], 'utf8').digest('base64')}'`;
-    assert.equal(scriptHash(bodies[0]), expected);
-    assert.ok(policy.includes(expected), `the shell policy does not name ${page}'s inline script`);
-  }
-  assert.doesNotMatch(policy.match(/script-src[^;]*/)[0], /unsafe-inline|unsafe-eval/);
+  const bodies = inlineScripts(readFileSync(join(root, 'index.html'), 'utf8'));
+  assert.equal(bodies.length, 1, 'the exam shell must have one inline start line');
+  const expected = `'sha256-${createHash('sha256').update(bodies[0], 'utf8').digest('base64')}'`;
+  assert.equal(scriptHash(bodies[0]), expected);
+  assert.equal(policy.match(/script-src[^;]*/)[0], `script-src 'self' ${expected}`);
 });
 
 test('inlineScripts sees inline scripts and ignores the ones loaded by src', () => {

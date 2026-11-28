@@ -1,3 +1,4 @@
+import { guideClosing } from '@/lib/site/pricing-copy';
 import { billingLive, billingOffersLive } from '@/lib/billing/runtime';
 import Link from 'next/link';
 import { ExamPreview } from '@/components/site/ExamPreview';
@@ -267,14 +268,8 @@ const sections: GuideSection[] = [
     title: 'Where to practice',
     body: (
       <>
-        <p>Reading about a screen is not the same as using one. There are three places to use this one.</p>
+        <p>Reading about a screen is not the same as using one. Here are two ways to practice.</p>
         <ul>
-          <li>
-            {/* A plain link: /sample is the exam shell, served by a route
-                handler, and not a page the router can move to. */}
-            <a href="/sample">The sample block</a> on firstpass: five questions on the full screen, with the
-            clock running. It needs no account.
-          </li>
           <li>
             A study block on firstpass: 10 to 40 questions at exam pace, with every tool on this page.
             {/* Said to a visitor only: a reader who is signed in has one. */}
@@ -313,24 +308,19 @@ export default function ExamScreenGuide() {
           <figcaption className="mt-4 max-w-[70ch] text-sm leading-relaxed text-muted">
             This is the firstpass exam screen, working. firstpass is an independent rebuild, measured from
             the exam software, so each part sits where it does on test day. Choose an answer, strike one
-            out, or mark the question. For the whole screen with the clock running,{' '}
-            <a href="/sample" className="font-semibold text-chrome underline underline-offset-4 hover:text-chrome-deep">
-              take a five-question sample block
-            </a>
-            . It needs no account.
+            out, or mark the question.
           </figcaption>
           {/* Phones only. The sample above drops the question list and the
               toolbar buttons under 760px so that it fits. */}
           <p className="mt-2 max-w-[46ch] text-sm leading-relaxed text-muted sm:hidden">
-            On a phone, this sample leaves out the question list and the toolbar buttons so that it fits.
-            The sample block opens the full screen. Turn the phone sideways to read it.
+            This preview hides the question list and toolbar on narrow screens. For a full-width practice block, use a laptop or turn your phone sideways.
           </p>
         </figure>
       }
       sections={sections}
       close={{
         title: 'Step 1, exactly as you will take it.',
-        text: 'Open the whole screen with the clock running. The sample block is five questions and needs no account.',
+        text: guideClosing(billingLive(), billingOffersLive()),
       }}
     />
   );

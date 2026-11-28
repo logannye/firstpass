@@ -32,7 +32,7 @@ for (const name of Object.keys(before)) {
 test('the regions hold the invitations, so the comparison is of something', () => {
   const all = Object.values(before).join('\n');
   for (const words of ['Sign in', 'Create account', 'Create your account', 'Already have an account?', 'Create a free account',
-    'Get full access', 'An account is free', 'Try a sample block', 'Create an account and take your first block today.']) {
+    'Get full access', 'An account is free', 'Choose an organ system or subject and start practicing today.']) {
     assert.ok(all.includes(words), words);
   }
   // Real class names are compared, not stand-ins.

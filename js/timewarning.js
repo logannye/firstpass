@@ -37,7 +37,7 @@
   //     starts under five minutes gets none, as on the driver. One that starts
   //     at exactly five minutes gets none here either; by the driver's test it
   //     would warn at once (read, not tried: no block is that short).
-  //   - Study Mode and the public sample have one clock: their "day" is set to
+  //   - Study Mode has one clock. Its "day" is set to
   //     the block's time and counts down with it. By the driver's rule every
   //     block's warning there would be the Day one, so only the block warning
   //     is given outside Exam Mode.

@@ -7,9 +7,9 @@ const { indexedPaths } = await import('../../lib/site/url.ts');
 
 test('billing-off copy stays free; enabled copy describes a free entry plan', () => {
   assert.equal(signupLead(false), 'Free. No card needed.');
-  assert.equal(signupLead(true), 'Free to start. No card needed.');
-  assert.match(searchDescription(false), / Free\.$/);
-  assert.match(searchDescription(true), / Free to start\.$/);
+  assert.equal(signupLead(true), 'Practice 100 questions a week for free. No card needed.');
+  assert.match(searchDescription(false), /Practice free with no card\.$/);
+  assert.match(searchDescription(true), /100 free questions each week\.$/);
   for (const on of [false, true]) assert.ok(searchDescription(on).length <= 160);
 });
 
@@ -41,7 +41,7 @@ test('payment controls use a same-origin authenticated request before navigating
 
 test('pricing states the allowance, cancellation, preserved reports and voluntary repurchase', () => {
   const pricing = read('app/pricing/page.tsx');
-  assert.match(pricing, /100 questions a week/);
+  assert.match(pricing, /\{weeklyQuestionAllowance\}/);
   assert.match(pricing, /Stop any time/);
   assert.match(pricing, /Reports for days you have already sat stay yours/);
   assert.match(pricing, /choose to buy again/);

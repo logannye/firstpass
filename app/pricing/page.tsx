@@ -5,8 +5,8 @@ import { annualReferralOffered, billingOffersLive } from '@/lib/billing/runtime'
 import { LEGAL } from '@/lib/site/legal';
 import {
   accessSentence, priceSentence,
-  onePaymentAccessSentence, onePaymentPriceSentence, onePaymentRefundLine, plansDescription, shownOffer,
-  renewingAccessSentence, renewingPriceSentence, renewingRefundLine,
+  onePaymentAccessSentence, onePaymentPriceSentence, onePaymentRefundLine, plansDescription, plansHeadline, plansLead, shownOffer,
+  renewingAccessSentence, renewingPriceSentence, renewingRefundLine, weeklyQuestionAllowance,
 } from '@/lib/site/pricing-copy';
 import { pageMetadata } from '@/lib/site/page-metadata';
 import { SiteFooter, SiteHeader, buttonPrimary, buttonQuiet } from '@/components/site/SiteChrome';
@@ -68,14 +68,13 @@ export default function Pricing() {
       <SiteHeader />
       <main className="mx-auto w-full max-w-6xl flex-1 px-5 pb-20 pt-10 sm:px-8 sm:pb-28 sm:pt-14">
         <h1 className="text-balance font-display text-[2.5rem] font-medium leading-[1.06] tracking-[-0.02em] text-ink sm:text-6xl">
-          <span className="block">Practice through medical school.</span>{' '}
-          <span className="block">Rehearse the whole day.</span>
+          {plansHeadline}
         </h1>
-        <p className="mt-5 max-w-[58ch] text-lg leading-relaxed text-muted">Start with timed Step 1 questions on the subjects you’re studying. Full access lets you practice beyond the weekly allowance and rehearse the eight-hour exam day. No card needed to start.</p>
+        <p className="mt-5 max-w-[58ch] text-lg leading-relaxed text-muted">{plansLead}</p>
         <div className="mt-10 grid gap-6 md:grid-cols-2">
           <section aria-labelledby="free-plan" className="rounded-md border border-rule p-7 sm:p-9">
             <h2 id="free-plan" className="font-display text-3xl font-medium text-ink">Free</h2>
-            <p className="mt-4 text-lg text-ink">100 questions a week</p>
+            <p className="mt-4 text-lg text-ink">{weeklyQuestionAllowance}</p>
             <ForPlan
               signedOut={
                 <div className="mt-4">

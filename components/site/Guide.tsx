@@ -24,7 +24,7 @@ const onChromeButton =
 // One frame for the pages that answer a search (lib/site/guides.ts): the
 // answer in the first screen, a figure the full width of the page, then the
 // sections in one readable column, with a list of them beside it at desktop
-// widths. Every guide ends the same way: at the sample block, and at account
+// widths. Every guide ends the same way: at account
 // creation. A reader who is signed in needs neither, so for them the header
 // and that last band lead to the dashboard instead (./Viewer.tsx).
 //
@@ -121,12 +121,7 @@ export function GuidePage({ guide, title, lede, note, figure, sections, close }:
                   <Link href="/dashboard" className={onChromeButton}>{SIGNED_IN.go}</Link>
                 }
                 signedOut={<>
-                  {/* A plain link: /sample is the exam shell, served by a route
-                      handler, and not a page the router can move to. */}
-                  <a href="/sample" className={onChromeButton}>
-                    Try a sample block
-                  </a>
-                  <Link href="/signup" className="whitespace-nowrap text-base font-semibold text-white underline underline-offset-4 hover:text-white/80">
+                  <Link href="/signup" className={onChromeButton}>
                     Create account
                   </Link>
                 </>}

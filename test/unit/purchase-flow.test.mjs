@@ -39,7 +39,7 @@ function purchasePage({ user = { id: 'owner' }, plan, offers = true, fail = fals
   const seen = { reads: 0 };
   const module = loadTypeScript(new URL('../../app/full-access/page.tsx', import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link, 'next/navigation': navigation,
-    '@/components/site/AuthShell': { AuthShell },
+    '@/components/site/AuthShell': { AuthShell }, '@/lib/site/pricing-copy': pricingCopy,
     '@/app/dashboard/PlanActions': { FullAccessPurchase: ({ paymentsLeft }) => jsx.jsx('button', { 'data-payments-left': paymentsLeft, children: 'Agree and continue to payment' }) },
     '@/lib/billing/membership': { planFor: async (_db, id, _now, live) => { seen.reads++; seen.user = id; seen.live = live; if (fail) throw new Error('read unavailable'); return plan; } },
     '@/lib/billing/runtime': { billingLive: () => true, billingOffersLive: () => offers },
@@ -154,7 +154,7 @@ test('an invited student can create a free account before deciding whether to bu
 test('without a destination the sign-up page is exactly the free one', async () => {
   for (const params of [{}, ...HOSTILE.map(next => ({ next })), { next: '/dashboard' }]) {
     const page = renderToStaticMarkup(await signupPage()(params));
-    assert.match(page, /Free to start\. No card needed\./, JSON.stringify(params));
+    assert.match(page, /Get 100 free questions each week from a bank of 8,000 original Step 1 questions\. No card needed\./, JSON.stringify(params));
     assert.match(page, /data-next="none"/); assert.match(page, /href="\/login"/);
     assert.doesNotMatch(page, /Payment for full access/);
   }
@@ -240,7 +240,7 @@ test('a spent weekly allowance says full access is on sale only when it is', () 
 test('the plans page states the price and both plans up front and folds the fine print', () => {
   const pricing = read('app/pricing/page.tsx');
   // Up front: the two plans, the price, and what happens after the last payment.
-  for (const wording of ['100 questions a week', '{priceSentence()}', '{accessSentence()}', 'Create a free account', 'Get full access']) {
+  for (const wording of ['{weeklyQuestionAllowance}', '{priceSentence()}', '{accessSentence()}', 'Create a free account', 'Get full access']) {
     assert.ok(pricing.indexOf(wording) > 0 && pricing.indexOf(wording) < pricing.indexOf('<details'), `${wording} is not above the fold`);
   }
   // Folded, and still on the page: nothing a buyer could read before is gone.

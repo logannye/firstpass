@@ -3,7 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { BASE as WEB_BASE } from './server.mjs';
-import { searchDescription } from '../../lib/site/pricing-copy.ts';
+import { freeAccountLead, searchDescription, signupLead } from '../../lib/site/pricing-copy.ts';
 
 const BASE = process.env.BILLING_PAGE_BASE || WEB_BASE;
 const live = process.env.BILLING_PAGE_LIVE === '1';
@@ -25,7 +25,7 @@ test(`pricing ${live ? 'is offered' : 'is absent'} in the selected server mode`,
   for (const wording of ['$15 a month, including tax. The fourth payment is the last.', '730 days from that payment', '100 questions a week', 'Stop any time', 'choose to buy again', 'Reports for days you have already sat stay yours']) {
     assert.ok(text.includes(wording), `missing ${wording}`);
   }
-  assert.doesNotMatch(text.replace('100 questions a week', ''), /\b\d{3,}\s+(questions|items|images)\b/);
+  assert.doesNotMatch(text.replaceAll('100 questions a week', ''), /\b\d{3,}\s+(questions|items|images)\b/);
 });
 
 test(`the purchase ${live ? 'takes a visitor without an account to sign up and back' : 'is absent'} in the selected server mode`, async () => {
@@ -50,7 +50,7 @@ test(`the purchase ${live ? 'takes a visitor without an account to sign up and b
   const hostile = await page('/signup?next=https://example.com/full-access');
   assert.equal(hostile.status, 200);
   assert.doesNotMatch(hostile.html, /name="next"/);
-  assert.match(visible(hostile.html), /Free to start\. No card needed\./);
+  assert.ok(visible(hostile.html).includes(freeAccountLead));
 });
 
 test('signup and landing match the enabled offer without changing account creation', async () => {
@@ -58,7 +58,7 @@ test('signup and landing match the enabled offer without changing account creati
     const { status, html } = await page(path);
     assert.equal(status, 200);
     const text = visible(html);
-    assert.match(text, live ? /Free to start\. No card needed\./ : /Free\. No card needed\./);
+    assert.ok(text.includes(live && path === '/signup' ? freeAccountLead : signupLead(live)));
     if (live) assert.doesNotMatch(text, /Free\. No card needed\./);
   }
 });

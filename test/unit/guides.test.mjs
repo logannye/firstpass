@@ -2,7 +2,7 @@
 // like (/step-1-exam-screen) and how the test day runs (/step-1-test-day).
 // docs/POSITIONING.md, "Search", says why they exist. These tests hold what
 // has to stay true of them: the text a search result shows fits, each page is
-// in the sitemap and ends at the sample block and at account creation, the
+// in the sitemap and ends at account creation, the
 // copy keeps to the positioning's limits, and the example day adds up to the
 // exam day firstpass runs. test/web/site.test.mjs reads the built pages.
 import { test } from 'node:test';
@@ -95,14 +95,11 @@ test('a shared link to a guide says what the guide is, and keeps the site’s pi
   }
 });
 
-// /sample and /exam are served by route handlers. A router link to either
-// starts a prefetch that never finishes, so the link has to be a plain one.
-test('every guide ends at the sample block and at account creation, under the disclaimer', () => {
+test('every guide ends at account creation, under the disclaimer', () => {
   const frame = read('components/site/Guide.tsx');
   const closing = frame.slice(frame.lastIndexOf('<section'));
-  assert.match(closing, /<a\s+href="\/sample"/, 'the closing section has no plain link to the sample block');
+  assert.doesNotMatch(closing, /href="\/sample"/);
   assert.match(closing, /<Link href="\/signup"[^>]*>\s*Create account\s*<\/Link>/, 'the closing section has no Create account link');
-  assert.ok(closing.indexOf('"/sample"') < closing.indexOf('"/signup"'));
   assert.match(frame, /<SiteFooter \/>/, 'the frame lost the footer, which carries the disclaimer');
   for (const file of COPY_FILES.filter((f) => f.endsWith('.tsx'))) {
     assert.doesNotMatch(read(file), /<Link[^>]*href=["'{`]+\/(sample|exam)\b/, `${file} links to the exam shell through the router`);
@@ -345,11 +342,12 @@ test('the page about the 2026 changes states both formats, and the current one i
 // Every guide closes on the same three sentences, which follow the billing
 // switches. One place, so a paused offer is paused on every guide at once.
 test('the guides\u2019 closing words follow the billing switches and come from one place', () => {
-  assert.match(guideClosing(true, true), /choose full access for the whole day\.$/);
+  assert.match(guideClosing(true, true), /100 questions a week\.$/);
   assert.match(guideClosing(true, false), /New purchases of full access are paused\.$/);
   assert.doesNotMatch(guideClosing(false, false), /full access|paused/);
   for (const text of [guideClosing(true, true), guideClosing(true, false), guideClosing(false, false)]) {
-    assert.match(text, /^Start with the sample block: five questions, no account\./);
+    assert.match(text, /8,000 original (practice )?questions/);
+    assert.doesNotMatch(text, /sample block/i);
   }
   for (const key of ['testDay', 'changes2026']) {
     const src = read(pageFile(GUIDES[key]));

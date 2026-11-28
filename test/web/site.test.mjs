@@ -54,10 +54,10 @@ for (const path of ['/', ...GUIDE_PATHS, '/about', '/login', '/signup', '/forgot
 }
 
 // The pages written to be found in a search (lib/site/guides.ts). What a
-// results page shows of each has to fit it, and each ends at the sample block
-// and at account creation. test/unit/guides.test.mjs holds their sources.
+// results page shows of each has to fit it, and each ends at free
+// account creation. test/unit/guides.test.mjs holds their sources.
 for (const path of GUIDE_PATHS) {
-  test(`${path} fits a search result, and ends at the sample block and at account creation`, async () => {
+  test(`${path} fits a search result, and ends at account creation`, async () => {
     const html = await (await fetch(BASE + path)).text();
     const title = (html.match(/<title>([^<]*)<\/title>/) ?? [])[1] ?? '';
     const description = (html.match(/<meta name="description" content="([^"]*)"/) ?? [])[1] ?? '';
@@ -88,7 +88,8 @@ for (const path of GUIDE_PATHS) {
     const main = (html.match(/<main[\s\S]*<\/main>/) ?? [''])[0];
     const links = [...main.matchAll(/<a [^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g)]
       .map((m) => [m[1], visible(m[2]).trim()]);
-    assert.deepEqual(links.slice(-2), [['/sample', 'Try a sample block'], ['/signup', 'Create account']]);
+    assert.deepEqual(links.at(-1), ['/signup', 'Create account']);
+    assert.ok(!links.some(([url]) => url.startsWith('/sample')));
     // Every other guide is one click away, from the page's own column and
     // not only from the footer: the frame lists them under the last section,
     // in the words every link to them uses.

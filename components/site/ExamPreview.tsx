@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { UNANSWERED, chooseAnswer, toggleStrikeout } from '@/lib/site/preview-answer';
 
-// A working sample of the exam screen for the landing page. The question is
+// An interactive preview of the exam screen for the landing page. The question is
 // written for this page and is not in the bank; nothing here reveals a key,
 // because the exam does not either.
 const OPTIONS = [
@@ -143,7 +143,7 @@ export function ExamPreview({ total = 40, block = '1 of 1', blockSeconds = 49 * 
         </p>
 
         <fieldset className="xp-options">
-          <legend className="sr-only">Sample question: choose one answer</legend>
+          <legend className="sr-only">Choose one answer</legend>
           {OPTIONS.map(([letter, text]) => {
             const isStruck = answer.struck.includes(letter);
             return (

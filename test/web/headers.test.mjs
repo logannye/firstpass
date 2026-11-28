@@ -14,9 +14,9 @@ const directives = (csp) => Object.fromEntries((csp ?? '').split(';').map((d) =>
 const head = (path) => fetch(BASE + path, { redirect: 'manual' });
 
 const SITE_PAGES = ['/', '/step-1-exam-screen', '/step-1-test-day', '/login', '/signup', '/forgot-password', '/privacy', '/terms', '/credits', '/no-such-page'];
-const SHELL = ['/sample/index.html', '/sample/js/app.js', '/sample/css/tokens.css'];
+const SHELL = ['/exam/index.html', '/exam/js/app.js', '/exam/css/tokens.css'];
 // Signed out, these redirect. The headers belong on the redirect as well.
-const GATED = ['/exam', '/exam/index.html', '/dashboard', '/api/block'];
+const GATED = ['/exam', '/dashboard', '/api/block'];
 
 for (const path of [...SITE_PAGES, ...SHELL, ...GATED, '/robots.txt', '/sitemap.xml']) {
   test(`${path} carries the headers every response must`, async () => {
@@ -45,24 +45,19 @@ for (const path of [...SITE_PAGES, ...SHELL, ...GATED, '/robots.txt', '/sitemap.
 
 // The exam shell is where question text is written into the page, so it is
 // the page that must not run anything written into it.
-for (const path of [...SHELL, '/exam/index.html']) {
+const shellHtml = readFileSync(new URL('../../index.html', import.meta.url), 'utf8');
+for (const path of SHELL) {
   test(`${path} allows only the shell's own scripts and its one start line`, async () => {
     const csp = directives((await head(path)).headers.get('content-security-policy'));
     assert.ok(!csp['script-src'].includes("'unsafe-inline'"), 'the shell allows inline scripts');
-    for (const page of ['index.html', 'sample.html']) {
-      const html = readFileSync(new URL(`../../${page}`, import.meta.url), 'utf8');
-      const inline = [...html.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
-      assert.equal(inline.length, 1, `${page} has ${inline.length} inline scripts`);
-      const hash = `'sha256-${createHash('sha256').update(inline[0], 'utf8').digest('base64')}'`;
-      assert.ok(csp['script-src'].includes(hash), `the policy does not name ${page}'s start line`);
-    }
+    const inline = [...shellHtml.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+    assert.equal(inline.length, 1, 'the exam shell must have one inline start line');
+    const hash = `'sha256-${createHash('sha256').update(inline[0], 'utf8').digest('base64')}'`;
+    assert.deepEqual(csp['script-src'], ["'self'", hash]);
   });
 }
 
-test('the shell\'s pages carry no inline event handlers the policy would silently drop', () => {
-  for (const page of ['index.html', 'sample.html']) {
-    const html = readFileSync(new URL(`../../${page}`, import.meta.url), 'utf8');
-    assert.doesNotMatch(html, /\son[a-z]+\s*=\s*["']/i, `${page} has an inline event handler`);
-    assert.doesNotMatch(html, /javascript:/i);
-  }
+test('the exam shell carries no inline event handlers the policy would silently drop', () => {
+  assert.doesNotMatch(shellHtml, /\son[a-z]+\s*=\s*["']/i);
+  assert.doesNotMatch(shellHtml, /javascript:/i);
 });

@@ -14,7 +14,7 @@
 //   picture or request from another host, no framing, no form posting
 //   elsewhere, no plugin content.
 //
-// - The exam shell (index.html and sample.html) is a fixed document, and it
+// - The exam shell (index.html) is a fixed document, and it
 //   is where question text is written into the page. It gets the strict
 //   policy: its own script files plus the one inline line that starts it,
 //   named by its hash. Anything else written into that page does not run.
@@ -36,13 +36,8 @@ export function scriptHash(body: string): string {
 }
 
 function shellScriptHashes(): string[] {
-  const hashes = new Set<string>();
-  for (const page of ['index.html', 'sample.html']) {
-    for (const body of inlineScripts(readFileSync(join(process.cwd(), page), 'utf8'))) {
-      hashes.add(scriptHash(body));
-    }
-  }
-  return [...hashes];
+  const html = readFileSync(join(process.cwd(), 'index.html'), 'utf8');
+  return inlineScripts(html).map(scriptHash);
 }
 
 function policy(scriptSrc: string[]): string {

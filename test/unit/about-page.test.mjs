@@ -109,7 +109,7 @@ test('with an offer on sale, the page states that offer’s price and its refund
     const page = text(STATES[name]);
     assert.match(html(STATES[name]), /<a href="\/pricing">/, name);
     assert.ok(page.includes(pricingCopy.signupLead(true)), name);
-    assert.ok(page.includes(`A free account has ${WEEKLY_QUESTION_LIMIT} study questions a week.`), name);
+    assert.ok(page.includes(pricingCopy.signupLead(true)), name);
     assert.doesNotMatch(page, /paused/, name);
   }
 });
@@ -122,7 +122,7 @@ test('with purchases paused, the page states no price and does not link to the p
   const page = text(state);
   assert.doesNotMatch(html(state), /US\$|href="\/pricing"/);
   assert.match(page, /New purchases of full access are paused\./);
-  assert.ok(page.includes(`A free account has ${WEEKLY_QUESTION_LIMIT} study questions a week.`));
+  assert.ok(page.includes(pricingCopy.signupLead(true)));
 });
 
 test('with billing off, the page says firstpass is free and says nothing of plans', () => {
@@ -151,7 +151,7 @@ test('the page names who runs firstpass, where to write, and that it is independ
 test('the page says nothing about the operator’s profession, and gives no size for the bank', () => {
   for (const [name, state] of Object.entries(STATES)) {
     assert.doesNotMatch(text(state), /physician|\bdoctors?\b|board[- ]certified|\bM\.D\.|\bclinician/i, name);
-    assert.doesNotMatch(text(state).replace(`${WEEKLY_QUESTION_LIMIT} study questions a week`, ''), /\b\d{3,}\s+(\w+\s+)?(questions|items|images)\b/i, name);
+    assert.doesNotMatch(text(state).replace(pricingCopy.signupLead(true), ''), /\b\d{3,}\s+(\w+\s+)?(questions|items|images)\b/i, name);
   }
 });
 
@@ -181,15 +181,15 @@ test('the day the page describes is the day the exam shell runs', () => {
   assert.ok(text(STATES['billing off']).includes(sizes));
 });
 
-test('the page links to each guide by the guide’s own words, to the exam’s materials, and plainly to the sample block', () => {
+test('the page links to the public guides and the USMLE’s own materials, with no retired sample route', () => {
   const page = html(STATES['billing off']);
   for (const guide of Object.values(guides.GUIDES)) {
     assert.ok(page.includes(`<a href="${guide.path}">${guide.link}</a>`), `no link to ${guide.path}`);
   }
   assert.ok(page.includes(`href="${guides.USMLE_STEP1_MATERIALS}"`));
-  // /sample is served by a route handler: a router link to it never finishes.
+  // Public guidance leads to normal account practice.
   const source = read('app/about/page.tsx');
-  assert.match(source, /<a href="\/sample">/);
+  assert.doesNotMatch(source, /href="\/sample"/);
   assert.doesNotMatch(source, /<Link[^>]*href=["'{`]+\/(sample|exam)\b/);
 });
 

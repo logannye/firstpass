@@ -11,15 +11,11 @@ site to this page.
 
 ## The position
 
-**firstpass is an exact rehearsal of USMLE Step 1 test day.** A student
-practices on the same screen, with the same tools, against the same clock and
-through the same eight-hour schedule, as many times as it takes for none of
-it to be new. Then the real exam is one more block.
-
-Everything else firstpass has (the question bank, the blueprint weighting,
-the score on a study block, the in-depth explanations read after it) is there
-to make that rehearsal real and worth doing again. None of it is the
-headline.
+Lead with the question bank and the exam interface. FirstPass gives students
+8,000 original Step 1 practice questions in a pixel-matched recreation of the
+2026 USMLE Step 1 exam screen. The free plan includes 100 questions a week
+with no card. Students can build course-based blocks from first year onward
+or use the full exam day to rehearse timing, tools and breaks closer to Step 1.
 
 ### Who it is for
 
@@ -43,16 +39,16 @@ firstpass makes no health claim.
 
 | Where | Line |
 | --- | --- |
-| Headline | Make Step 1 feel like just another practice block. |
-| One line (structured data, the web manifest, a bio) | An exact rehearsal of USMLE Step 1 test day. |
-| Social card, under the headline | The same screen, the same clock, the same eight-hour day. |
-| Search title | firstpass \| USMLE Step 1, exactly as on test day |
-| Closing line | Walk in having done this before. |
+| Headline | 8,000 original Step 1 practice questions. |
+| One line (structured data, the web manifest, a bio) | 8,000 original practice questions for USMLE Step 1 on a pixel-matched exam screen. |
+| Social card, under the headline | 100 free every week on a pixel-matched Step 1 exam screen. |
+| Search title | firstpass \| 8,000 USMLE Step 1 practice questions |
+| Closing line | Start your next practice block. |
 | The idea, in the reader's own words | How you practice is how you test. |
 
 The promise, under the headline:
 
-> Practice the organ system you’re studying in class. Then take an exact rehearsal of Step 1 test day with the same screen, the same tools, the same clock and the same eight-hour schedule.
+> Practice on a pixel-matched recreation of the 2026 USMLE Step 1 exam screen, with the question list, lab values, calculator and clock where you’ll find them on test day.
 
 Headlines that say the same thing and were not chosen, for tests and for
 places the first one does not fit:
@@ -74,7 +70,7 @@ visitor can see for themselves on the landing page.
 
 1. **The screen.** The colors, the type and the dimensions were measured from
    the exam software, not estimated. The landing page shows the screen
-   working, and the sample block opens the whole of it without an account.
+   working. The practice block opens the full exam interface.
 2. **The tools.** Question list, Mark, strikeout, highlighting, notes, lab
    values with search and both unit systems, the calculator, text size and
    contrast: each where it is on test day.
@@ -105,13 +101,10 @@ that day: firstpass says that it includes in-depth explanations.
 - **Where it is said.** Include explanations on the About page and in the
   README. Course-based study is a way to begin rehearsing from first year.
 - **Where the claim stops.** Describe the teaching point and the answer
-  rationales. Only approved explanations are served. The student-facing
-  copy does not need a bank size or a coverage percentage.
+  rationales. Only approved explanations are served. The verified bank size and the free weekly allowance are separate from any claim of coverage.
 - **A question without one.** Nothing is shown in its place. No page points
   out that an explanation is missing.
-- **Not a question bank, still.** Explanations make a rehearsal worth
-  reading afterwards. They do not make firstpass the answer to "which
-  question bank", and no page says so.
+- **The question bank.** Describe the original questions, the two choices for feedback, and the exam interface in which students practice.
 
 `test/unit/positioning.test.mjs` holds the README's opening and `/about` to
 this section.
@@ -137,8 +130,11 @@ a hurry.
   beside the two counts it came from, and says once that it is not a
   predicted Step 1 result. It is called "your report", never a result, and
   it is never set against a passing mark.
-- **No numbers it cannot keep.** Not the size of the bank, not a count of
-  users, not "a thousand reps". Figures of speech stay figures of speech.
+- **Publish verified numbers.** The 8,000-question milestone was checked
+  against the live and study-eligible bank. Use the value in
+  `lib/site/product-facts.ts`. Verify live availability before raising it.
+  The 100-question free weekly allowance comes from the billing configuration.
+  Do not infer a user count or score outcome from either number.
 - **No invented praise.** No testimonial, rating or review until a real one
   exists and its author has agreed to it.
 - **No rank.** Not "the only", "the best", "the most realistic". No
@@ -147,9 +143,8 @@ a hurry.
 - **The known gaps, said plainly when asked.** Some dialog wording is
   reconstructed. It is not a secure browser and not a test center: no
   check-in, no proctor, no locker. The exam screen has one layout, the
-  exam's, so a phone shows it small. The bank is smaller than a commercial
-  question bank. The strength to describe is the practice it offers on the exam screen.
-- **Free practice and full access.** The sample needs no account. When billing is active, a free account includes 100 study questions a week. Full access includes the full exam day and study blocks without the weekly allowance.
+  exam's, so a phone shows it small. FirstPass uses original questions in an independently recreated exam interface.
+- **Free practice and full access.** An account needs no card. When billing is active, a free account includes 100 study questions a week. Full access includes the full exam day and study blocks without the weekly allowance.
 
 Students can repeat the rehearsal. A single exam day avoids repeated questions
 within that day. Questions may recur across different blocks and exam days.
@@ -210,7 +205,7 @@ fact:
 - an exam day ends on a screen with no score, as the real day does, and its
   report is on the dashboard afterwards, in the paragraph about the day;
 - the exam screen is sized for a laptop, said to a phone visitor beside the
-  sample link.
+  exam preview.
 
 The last is a gap in the product and not only in the wording. If it is
 closed, its sentence is rewritten the same day. The one before it was a gap
@@ -232,8 +227,7 @@ for, and what a page about it should be called:
 - practice in the real format: "Step 1 practice exam", "Step 1 test day
   simulation", "free Step 1 practice block"
 
-Each group has a plain, accurate page of its own, which ends at the sample
-block and at account creation: `/step-1-exam-screen` (the screen, tool by
+Each group has a plain, accurate page of its own, which ends at account creation: `/step-1-exam-screen` (the screen, tool by
 tool), `/step-1-test-day` (the day, hour by hour), `/step-1-2026-changes`
 (what changed on May 14, 2026, and what did not) and `/step-1-practice-exam`
 (how to rehearse the whole day, and what each kind of practice is for). Their
@@ -286,7 +280,7 @@ work is the same as for a search engine, with more weight on the last step:
    and say in the post that you are the maker.
 
 What firstpass can be the answer to is its one job: rehearsing the test day.
-It is not written to be the answer to "which question bank", and no page
+The guides answer questions about the test format, and no page
 pretends to be.
 
 `/llms.txt` (`lib/site/llms.ts`) is a short plain-text index of the pages
@@ -388,8 +382,7 @@ they are for, and firstpass by its one job.
 | The exam's own sample questions and self-assessments | The closest look at real question style, and a score | Do them. firstpass is the same experience again, as often as you want it. |
 | A full-length practice exam from a prep company | Stamina, and a predicted score | firstpass rehearses the exam's own screen and schedule, measured from the exam software, and gives no predicted score. |
 
-The one-sentence answer to "how is this different": *the others teach you
-the medicine; firstpass makes the exam itself familiar.*
+Describe the difference concretely. Students can practice course topics using the original bank and learn the location and behavior of the exam tools at the same time.
 
 ## Paid plans behind the switch
 
@@ -414,8 +407,7 @@ payment of US$59 until November 17, 2026, and the renewing plans since.
 The new renewing plans are US$9 a month or US$99 a year, tax included.
 Annual plans bought at US$89 keep that renewal price. Each plan renews at
 the agreed price until the buyer cancels. The owner's wording for what they buy is "Study blocks with no weekly
-allowance, and the full exam day." No page says "unlimited", and no page states
-or implies how many questions there are. The plans page and the purchase screen
+allowance, and the full exam day." No page says "unlimited". The bank size is the verified public milestone. The plans page and the purchase screen
 say that the plan renews, how to cancel, and that the 14-day full refund covers
 the first payment only. The plans do not carry the further-year promise, so
 neither of those two screens mentions it.

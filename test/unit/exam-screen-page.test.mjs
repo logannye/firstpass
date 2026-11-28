@@ -81,8 +81,7 @@ function says(id, sentence) {
 // --- Lab Values search -------------------------------------------------------
 //
 // The rule is in js/labs.js; test/unit/labs.test.mjs holds it in full,
-// `npm run test:labs` compares the drawn panel with the exam's, and
-// test/sample-flow.test.mjs reads the underline off the page a visitor gets.
+// `npm run test:labs` compares the drawn panel with the exam's.
 
 // Four tabs under the names the page gives them. The rows are this test's own:
 // a name, and no range.

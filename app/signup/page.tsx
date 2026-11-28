@@ -1,5 +1,5 @@
 import { annualReferralOffered, billingLive, billingOffersLive } from '@/lib/billing/runtime';
-import { signupLead } from '@/lib/site/pricing-copy';
+import { freeAccountLead, signupLead } from '@/lib/site/pricing-copy';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
@@ -24,7 +24,7 @@ export default async function Signup({ searchParams }: { searchParams: Promise<{
   const { data } = await supabase.auth.getUser();
   if (data.user) redirect(next);
 
-  let lead = signupLead(billingLive());
+  let lead = billingLive() ? freeAccountLead : signupLead(false);
   if (next === '/full-access' && billingOffersLive()) {
     lead = 'Create your account to continue to secure payment.';
   } else if (signupReferralPath(next) && annualReferralOffered()) {

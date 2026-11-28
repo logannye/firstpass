@@ -200,7 +200,7 @@ async function purchasePage(plan) {
   const module = loadTypeScript(new URL('../../app/full-access/page.tsx', import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link,
     'next/navigation': { notFound() { throw new Error('not found'); }, redirect(to) { throw new Error(`redirect ${to}`); } },
-    '@/components/site/AuthShell': { AuthShell },
+    '@/components/site/AuthShell': { AuthShell }, '@/lib/site/pricing-copy': pricingCopy,
     '@/app/dashboard/PlanActions': {
       FullAccessPurchase: ({ paymentsLeft }) => jsx.jsx('div', { 'data-purchase': 'monthly', 'data-left': String(paymentsLeft) }),
       OnePaymentPurchase: props => jsx.jsx('div', { 'data-purchase': 'one-payment', 'data-props': JSON.stringify(props) }),
@@ -217,7 +217,7 @@ test('the purchase page shows the purchase the account\'s plan carries, in the w
     await withSwitch(on, async () => {
       const renewing = await purchasePage(summary({ offer: 'renewing' }));
       assert.match(renewing, /data-purchase="renewing" data-props="\{\}"/, 'the page hands the screen no price');
-      assert.ok(visible(renewing).includes('Practice beyond the free weekly allowance. Rehearse the eight-hour Step 1 exam and review your performance by block and subject.'));
+      assert.ok(visible(renewing).includes('Practice from the same bank of 8,000 original Step 1 questions with no weekly limit. Rehearse the eight-hour exam and review your results by block and subject.'));
       assert.doesNotMatch(renewing, /data-purchase="(monthly|one-payment)"/);
       // An account part-way through an earlier monthly purchase keeps it.
       assert.match(await purchasePage(summary({ offer: 'capped', paymentsLeft: 3 })), /data-purchase="monthly" data-left="3"/);
@@ -256,7 +256,7 @@ test('with the switch on the plans page states both prices, that they renew, how
   await withSwitch(true, () => {
     const html = pricingPage(); const page = visible(html);
     inOrder(page, [
-      '100 questions a week', 'Create a free account',
+      '8,000 original Step 1 practice questions.', '100 questions a week for free', 'a pixel-matched recreation of the 2026 USMLE Step 1 exam screen', 'Create a free account',
       'US$9 a month, or US$99 a year. Tax included.',
       'Your plan renews each month or each year until you cancel. Cancel any time on your dashboard.',
       'Get full access', 'Your first payment is refunded in full if you ask within 14 days of it. The refund covers the first payment only, not renewals.',
@@ -276,7 +276,7 @@ test('with the switch on the plans page states both prices, that they renew, how
     assert.equal(html.match(/<details/g).length, 5, 'every other heading keeps its place');
     assert.equal(html.match(/href="\/full-access"/g).length, 1); assert.match(html, /href="\/terms#paid-plans"/);
     const metadata = pricingCopy.plansDescription(pricingCopy.shownOffer());
-    assert.equal(metadata, 'Practice USMLE Step 1 by subject for free. Full access includes an eight-hour exam rehearsal. US$9 a month, or US$99 a year. Tax included.');
+    assert.equal(metadata, '8,000 original USMLE Step 1 questions on a pixel-matched exam screen. Get 100 a week free. US$9 a month, or US$99 a year. Tax included.');
     assert.ok(metadata.length <= 160, 'a search result cuts the line near 160 characters');
   });
 });
@@ -397,7 +397,7 @@ test('a renewing page that is pending, or was opened earlier, uses the check tha
 test('a free account is shown the offer in the words chosen for it, at the price it would pay', () => {
   const { FullAccessPrompt } = planModule();
   const prompt = offer => visible(renderToStaticMarkup(jsx.jsx(FullAccessPrompt, { offer })));
-  assert.equal(prompt('renewing'), 'You are on the free plan. Full access lifts the weekly allowance and lets you rehearse the eight-hour Step 1 exam. Your report shows how you did by block and subject. US$9 a month, or US$99 a year. Tax included. Get full access See the plans');
+  assert.equal(prompt('renewing'), 'You are on the free plan. You can practice 100 questions a week. Full access lifts that limit and adds the eight-hour Step 1 rehearsal with a report by block and subject. US$9 a month, or US$99 a year. Tax included. Get full access See the plans');
   assert.ok(prompt('one_payment').includes('One payment of US$59, including tax, for 730 days of full access.'));
   assert.ok(prompt(undefined).includes('US$15 a month, including tax. The fourth payment is the last.'));
 });

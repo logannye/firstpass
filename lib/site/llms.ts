@@ -12,8 +12,7 @@ import { ALTERNATE_NAMES, type ShownOffer } from './structured-data.ts';
 // guide's line and the About page's are that page's own title and
 // description, and the tagline, the promise, the independence sentence and
 // the price are read from where the site keeps them. Three lines are typed
-// here: the sentence that says which firstpass this is, and what the sample
-// block and an account are. app/llms.txt/route.ts serves the file;
+// here: the service identity and its free access. app/llms.txt/route.ts serves the file;
 // test/unit/llms.test.mjs holds it.
 //
 // A price is given only for an offer that is on sale, and the plans page is
@@ -41,7 +40,6 @@ export function llmsText(siteUrl: string, offer: ShownOffer): string {
     '## firstpass',
     '',
     line(ABOUT.heading, ABOUT.path, ABOUT.description),
-    line('Sample block', '/sample', 'Five questions on the exam screen, open without an account.'),
     line('Create an account', '/signup', 'An account is free and needs no card.'),
     ...(price ? [line('Plans', '/pricing', price + ' The free plan includes 100 study questions a week. Full access includes the full exam day.')] : []),
     '',

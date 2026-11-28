@@ -9,6 +9,7 @@ import { planFor } from '@/lib/billing/membership';
 import { createClient } from '@/lib/supabase/server';
 import { serviceClient } from '@/lib/exam/db';
 import { referralCode } from '@/lib/site/referral-path';
+import { freeAccountLead } from '@/lib/site/pricing-copy';
 import { LEGAL } from '@/lib/site/legal';
 import { saveForFree } from './actions';
 
@@ -49,7 +50,7 @@ export default async function Invitation({ params, searchParams }: {
     {!data.user ? <div className="space-y-4">
       <Link className={buttonPrimary} href={'/signup?next=' + encodeURIComponent(path)}>Create a free account</Link>
       <p className="text-muted">Already have an account? <Link className={linkStyle} href={'/login?next=' + encodeURIComponent(path)}>Sign in</Link></p>
-      <p className="text-sm text-muted">Try 100 questions a week free before deciding. Annual access renews at US${LEGAL.payments.annualUsd} a year until you cancel.</p>
+      <p className="text-sm text-muted">{freeAccountLead} Annual access renews at US${LEGAL.payments.annualUsd} a year until you cancel.</p>
     </div> : <>
       {error && <p role="alert" className="mb-4 text-red-800">{error === 'ineligible'
         ? 'We could not apply this invitation. You may already have a referral or payment on your account, or this may be your own link.'

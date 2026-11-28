@@ -179,12 +179,6 @@ const sections: GuideSection[] = [
           How to take the whole day once before it counts:{' '}
           <Link href={GUIDES.fullRehearsal.path}>a full rehearsal, step by step</Link>.
         </p>
-        <p>
-          To try the screen before anything else, the five-question{' '}
-          {/* A plain link: /sample is the exam shell, served by a route
-              handler, and not a page the router can move to. */}
-          <a href="/sample">sample block</a> needs no account.
-        </p>
       </>
     ),
   },

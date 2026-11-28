@@ -4,6 +4,7 @@ import * as jsx from 'react/jsx-runtime';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
 import { LEGAL } from '../../lib/site/legal.ts';
+import * as pricingCopy from '../../lib/site/pricing-copy.ts';
 import * as referralPath from '../../lib/site/referral-path.ts';
 import * as reset from '../../lib/site/reset.ts';
 import { annualReferralOffered } from '../../lib/billing/runtime.ts';
@@ -53,12 +54,13 @@ test('public invitation retains the code through both auth choices, checks avail
       '@/lib/billing/referrals': { inviteAvailable: async (_db, c) => { codeRead = c; if (available instanceof Error) throw available; return available; } },
       '@/lib/billing/membership': { planFor: async () => ({ offer: 'renewing', canCheckout: planOk }) },
       '@/lib/supabase/server': userAuth(user), '@/lib/exam/db': { serviceClient: () => ({}) },
-      '@/lib/site/referral-path': referralPath, '@/lib/site/legal': { LEGAL }, './actions': { saveForFree() {} },
+      '@/lib/site/referral-path': referralPath, '@/lib/site/legal': { LEGAL }, '@/lib/site/pricing-copy': pricingCopy, './actions': { saveForFree() {} },
     }).default;
     return renderToStaticMarkup(await page({ params: Promise.resolve({ code: value }), searchParams: Promise.resolve({}) }));
   }
   const guest = await invite();
   assert.match(guest, /US\$99/); assert.match(guest, /\$10 back/); assert.match(guest, /\$20/);
+  assert.match(guest, /Get 100 free questions each week from a bank of 8,000 original Step 1 questions/);
   for (const route of ['/signup', '/login']) assert.ok(guest.includes(route + '?next=' + encodeURIComponent(path)));
   user = { id: 'buyer' };
   assert.match(await invite(), new RegExp(code + '</button>')); assert.equal(codeRead, code);

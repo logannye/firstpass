@@ -53,8 +53,18 @@ async function assertClean({ seen, refused }, where) {
 test('the control: a page that breaks the policy is caught by this file\'s own watcher', async () => {
   const w = await watchedPage();
   try {
-    await w.page.goto(BASE + '/sample/index.html');
-    await w.page.waitForSelector('#beginBlock');
+    // Use the exam route's actual response policy on a local control document.
+    // This exercises the watcher even when signed-in test credentials are absent.
+    const exam = await fetch(BASE + '/exam/index.html', { redirect: 'manual' });
+    const csp = exam.headers.get('content-security-policy');
+    assert.ok(csp, 'the exam route must send its policy');
+    const url = BASE + '/exam-policy-control';
+    await w.page.route(url, (route) => route.fulfill({
+      contentType: 'text/html',
+      headers: { 'content-security-policy': csp },
+      body: '<!doctype html><title>Exam policy control</title><p>Exam policy control</p>',
+    }));
+    await w.page.goto(url);
     // An injected inline script and a script from another host: exactly what
     // the shell's policy exists to stop.
     await w.page.evaluate(() => {
@@ -77,8 +87,7 @@ test('the landing page loads, starts and responds with nothing refused', async (
   const w = await watchedPage();
   try {
     await w.page.goto(BASE + '/', { waitUntil: 'networkidle' });
-    // The sample question on the page is live only once the page's scripts
-    // have run.
+    // Selecting an answer exercises the homepage's interactive exam preview.
     await w.page.click('.xp-option:nth-of-type(2) input[type="radio"]');
     assert.equal(await w.page.$eval('.xp-option:nth-of-type(2) input[type="radio"]', (r) => r.checked), true);
     await assertClean(w, 'landing page');
@@ -96,24 +105,16 @@ for (const path of ['/step-1-exam-screen', '/step-1-test-day', '/login', '/signu
   });
 }
 
-test('the sample block runs from start to answer key with nothing refused', async () => {
+test('a retired block bookmark lands on a working signup form', async () => {
   const w = await watchedPage();
   try {
-    await w.page.goto(BASE + '/sample');
-    await w.page.waitForSelector('#beginBlock');
-    await w.page.click('#beginBlock');
-    await w.page.waitForSelector('.ITSStemText');
-    const count = await w.page.$$eval('#leftnav li[data-index]', (rows) => rows.length);
-    for (let i = 0; i < count; i++) {
-      await w.page.click(`#leftnav li[data-index="${i}"]`);
-      await w.page.click('.ITSMCOptionMarker:not([disabled])');
-    }
-    for (const tool of ['#LabValues', '#Calculator', '#Note']) await w.page.click(tool);
-    await w.page.click('#EndBlock');
-    await w.page.click('.dialog button[data-action="end"]');
-    await w.page.waitForSelector('#blockEnded .answerKey');
-    assert.equal(await w.page.$$eval('.answerKey tbody tr', (rows) => rows.length), count);
-    await assertClean(w, 'sample block');
+    const res = await w.page.goto(BASE + '/sample', { waitUntil: 'networkidle' });
+    assert.equal(res.status(), 200);
+    assert.equal(new URL(w.page.url()).pathname, '/signup');
+    const form = w.page.locator('form').filter({ has: w.page.locator('input[name="password"]') });
+    await form.locator('input[name="password"]').fill('blue');
+    await form.getByText('8 more characters to go.', { exact: true }).waitFor();
+    await assertClean(w, 'free signup from a retired bookmark');
   } finally { await w.context.close(); }
 });
 

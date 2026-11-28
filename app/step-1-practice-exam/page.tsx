@@ -181,10 +181,7 @@ const sections: GuideSection[] = [
         <p>
           For a shorter rehearsal, choose a 20-question mixed study block on the same screen. The clock
           gives you 30 minutes. Between lectures you can choose an organ system or subject instead.
-          {billingLive() && <> The free plan includes 100 study questions a week.</>} To see the screen first, the five-question{' '}
-          {/* A plain link: /sample is the exam shell, served by a route
-              handler, and not a page the router can move to. */}
-          <a href="/sample">sample block</a> needs no account.
+          {billingLive() && <> The free plan includes 100 study questions a week.</>}
         </p>
       </>
     ),
