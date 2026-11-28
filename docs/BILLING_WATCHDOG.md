@@ -1,6 +1,6 @@
 # Independent billing health notification
 
-## What is running: November 15, 2026
+## What is running as of November 27, 2026
 
 An outside service asks the site whether new purchases are healthy, and emails
 `support@firstpassmd.com` when the answer changes. It is Checkly, on its free
@@ -11,8 +11,13 @@ watchdog in the rest of this file is still prepared code, and still off.
 | --- | --- | --- | --- | --- |
 | FirstPass billing health | API check | 10 minutes | `GET https://firstpassmd.com/api/billing/health` with `Authorization: Bearer {{BILLING_HEALTH_TOKEN}}` | the answer is 200 and `$.healthy` is `true` |
 | FirstPass home page | URL monitor | 5 minutes | `GET https://firstpassmd.com/` | the answer is 200 |
-| FirstPass sample block | URL monitor | 10 minutes | `GET https://firstpassmd.com/sample/index.html` | the answer is 200 |
+| FirstPass free signup | URL monitor | 10 minutes | `GET https://firstpassmd.com/signup` | the answer is 200 |
 | FirstPass API closed to signed-out visitors | URL monitor | 10 minutes | `GET https://firstpassmd.com/api/block`, redirects not followed | the answer is not 200 and is below 500 (today 307, to the sign-in page) |
+
+On November 27, 2026 (01:56 UTC on November 28), the existing sample block
+monitor was renamed and pointed directly at free signup. The live signup page
+returned 200. Checkly’s readback confirmed the same schedule, redirect behavior,
+status assertion and alert subscription.
 
 Each check runs from one place, N. Virginia (`us-east-1`). A run that fails is
 tried once more a minute later. If that fails too, Checkly sends one email to

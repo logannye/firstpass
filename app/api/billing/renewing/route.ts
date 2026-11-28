@@ -1,12 +1,14 @@
 import { createClient } from '@/lib/supabase/server';
 import { serviceClient } from '@/lib/exam/db';
-import { billingLive, renewingOffered } from '@/lib/billing/runtime';
+import { annualReferralOffered, billingLive, renewingOffered } from '@/lib/billing/runtime';
 import { sameOrigin, billingConfig, billingStripe, assertBillingBinding } from '@/lib/billing/stripe';
+import { referralCode } from '@/lib/site/referral-path';
+import { claimInvite } from '@/lib/billing/referrals';
 import { startRenewing } from '@/lib/billing/renewing';
 import { RENEWING_TERMS_VERSION, renewingPlan } from '@/lib/billing/terms';
 
 export const runtime = 'nodejs';
-// Opens Stripe Checkout for a renewing plan: US$9 a month or US$89 a year,
+// Opens Stripe Checkout for a renewing plan: US$9 a month or US$99 a year,
 // charged again each period until the buyer cancels. The route exists only
 // while the server's switch offers the plans: with the switch off it is a 404
 // before anything is read, and the two earlier purchase routes beside it
@@ -28,6 +30,12 @@ export async function POST(request: Request) {
     }
     const db = serviceClient(), stripe = billingStripe(config);
     await assertBillingBinding(db, stripe, config);
+    if (Object.hasOwn(body, 'referralCode')) {
+      if (body.plan !== 'annual' || body.usReferralEligible !== true || !annualReferralOffered() || !referralCode(body.referralCode) ||
+          !await claimInvite(db, data.user.id, body.referralCode)) {
+        return Response.json({ error: 'This referral is unavailable for your account or the ten places are taken. Your payment has not been started.' }, { status: 409 });
+      }
+    }
     // { url } for Stripe Checkout, or { settled: true } when a page this
     // account already paid on has just been confirmed.
     return Response.json(await startRenewing(db, stripe, config, data.user.id, Date.now(), { version: body.termsVersion, plan: body.plan }));

@@ -1,12 +1,12 @@
 import type { Metadata, ResolvingMetadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { billingOffersLive } from '@/lib/billing/runtime';
+import { annualReferralOffered, billingOffersLive } from '@/lib/billing/runtime';
 import { LEGAL } from '@/lib/site/legal';
 import {
   accessSentence, priceSentence,
-  onePaymentAccessSentence, onePaymentPriceSentence, onePaymentRefundLine, plansDescription, shownOffer,
-  renewingAccessSentence, renewingPriceSentence, renewingRefundLine,
+  onePaymentAccessSentence, onePaymentPriceSentence, onePaymentRefundLine, plansDescription, plansHeadline, plansLead, shownOffer,
+  renewingAccessSentence, renewingPriceSentence, renewingRefundLine, weeklyQuestionAllowance,
 } from '@/lib/site/pricing-copy';
 import { pageMetadata } from '@/lib/site/page-metadata';
 import { SiteFooter, SiteHeader, buttonPrimary, buttonQuiet } from '@/components/site/SiteChrome';
@@ -68,14 +68,13 @@ export default function Pricing() {
       <SiteHeader />
       <main className="mx-auto w-full max-w-6xl flex-1 px-5 pb-20 pt-10 sm:px-8 sm:pb-28 sm:pt-14">
         <h1 className="text-balance font-display text-[2.5rem] font-medium leading-[1.06] tracking-[-0.02em] text-ink sm:text-6xl">
-          <span className="block">Practice through medical school.</span>{' '}
-          <span className="block">Rehearse the whole day.</span>
+          {plansHeadline}
         </h1>
-        <p className="mt-5 max-w-[58ch] text-lg leading-relaxed text-muted">Start free, with no card. Choose full access when you want to rehearse the full exam day.</p>
+        <p className="mt-5 max-w-[58ch] text-lg leading-relaxed text-muted">{plansLead}</p>
         <div className="mt-10 grid gap-6 md:grid-cols-2">
           <section aria-labelledby="free-plan" className="rounded-md border border-rule p-7 sm:p-9">
             <h2 id="free-plan" className="font-display text-3xl font-medium text-ink">Free</h2>
-            <p className="mt-4 text-lg text-ink">100 questions a week</p>
+            <p className="mt-4 text-lg text-ink">{weeklyQuestionAllowance}</p>
             <ForPlan
               signedOut={
                 <div className="mt-4">
@@ -90,9 +89,9 @@ export default function Pricing() {
               unknown={null}
             />
             <ul className="mt-5 space-y-3 border-t border-rule pt-6 leading-relaxed text-muted">
-              <li>Timed study blocks with your score and answer key.</li>
-              <li>Your dashboard and progress by subject.</li>
-              <li>A sample block without an account.</li>
+              <li>Timed study blocks with mixed questions or a focus on an organ system or subject.</li>
+              <li>Answer feedback after each question or at the end of the block.</li>
+              <li>Your scores, missed questions and progress by subject on your dashboard.</li>
             </ul>
           </section>
           <section aria-labelledby="full-plan" className="order-first rounded-md border-2 border-chrome p-7 sm:p-9 md:order-none">
@@ -132,13 +131,18 @@ export default function Pricing() {
             </ul>
           </section>
         </div>
+        {renewing && annualReferralOffered() && <p className="mt-6 max-w-prose text-sm leading-relaxed text-muted">
+          Refer a classmate who buys an eligible annual plan. They get US$10 back and you earn US$20. The first ten eligible purchases qualify.{' '}
+          <Link href="/refer" className="font-semibold text-chrome underline underline-offset-4">Get your referral link</Link>{' · '}
+          <Link href="/terms#annual-referrals" className="font-semibold text-chrome underline underline-offset-4">Referral details</Link>
+        </p>}
         <section aria-labelledby="plan-details" className="mt-14 max-w-3xl">
           <h2 id="plan-details" className="font-display text-2xl font-medium text-ink">The details</h2>
           <div className="mt-4 divide-y divide-rule border-y border-rule">
             <details className={fold}>
               <summary className={foldTitle}>{renewing ? 'Renewal and cancelling' : onePayment ? 'When your access ends' : 'Stop any time'}</summary>
               {renewing ? <div className={foldBody}>
-                <p>A monthly plan is US${LEGAL.payments.monthlyUsd} when you buy and US${LEGAL.payments.monthlyUsd} each month after that. An annual plan is US${LEGAL.payments.annualUsd} when you buy and US${LEGAL.payments.annualUsd} each year after that. Each renews until you cancel.</p>
+                <p>A new monthly plan is US${LEGAL.payments.monthlyUsd} when you buy and US${LEGAL.payments.monthlyUsd} each month after that. An annual plan is US${LEGAL.payments.annualUsd} when you buy and US${LEGAL.payments.annualUsd} each year after that. Each renews until you cancel. If you subscribed at US${LEGAL.payments.previousAnnualUsd} a year, your plan continues at that price until you cancel.</p>
                 <p>Cancel any time with Cancel renewal on your dashboard. You are not charged again, and you keep full access to the end of the month or year you have paid for. You then return to the free plan unless other paid or complimentary access remains.</p>
                 <p>Reports for days you have already sat stay yours, whether or not you have full access. A day already in progress can be finished.</p>
               </div> : onePayment ? <div className={foldBody}>

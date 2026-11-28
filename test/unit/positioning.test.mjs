@@ -23,17 +23,14 @@ test('the search title and description fit a results page', () => {
   assert.match(POSITIONING.title, /^firstpass \| /);
 });
 
-test('every line says which exam, and says the practice is exact', () => {
+test('the homepage and compact summaries lead with the verified original bank and measured interface', () => {
   for (const key of ['title', 'description', 'tagline']) {
-    assert.match(POSITIONING[key], /USMLE Step 1/, `${key} does not name the exam`);
-    assert.match(POSITIONING[key], /\bexact(ly)?\b/, `${key} lost the claim`);
+    assert.match(POSITIONING[key], /USMLE Step 1/);
+    assert.match(POSITIONING[key], /8,000/);
   }
-  assert.match(POSITIONING.headline, /Step 1/);
-  assert.match(POSITIONING.promise, /\bexact\b/);
-  // What is the same as test day, named, so "exact" is a list and not a mood.
-  for (const thing of ['screen', 'tools', 'clock', 'eight-hour schedule']) {
-    assert.match(POSITIONING.promise, new RegExp(`same ${thing}`), `the promise no longer names the ${thing}`);
-  }
+  assert.match(POSITIONING.headline, /8,000 original Step 1 practice questions/);
+  assert.match(POSITIONING.promise, /pixel-matched recreation of the 2026 USMLE Step 1 exam screen/);
+  assert.match(POSITIONING.cardLine, /100 free every week/);
 });
 
 // These lines go where there is no room for a disclaimer beside them: a search
@@ -45,7 +42,7 @@ test('no line claims a tie to the exam, a result, a rank or a number', () => {
     [/\breal (exam )?questions\b|\bactual (exam )?questions\b|\bidentical\b/i, 'the exam’s own questions'],
     [/\bguarantee|\bpass rate\b|\bhigher score\b|\bscore (boost|increase)\b|\bimprove your score\b/i, 'a result'],
     [/#1\b|\bbest\b|\bonly\b|\bleading\b|\bmost (accurate|realistic)\b/i, 'a rank among other products'],
-    [/\d{3,}|\bthousands?\b|\bhundreds?\b/i, 'a count'],
+    [/\bthousands? of students\b|\bhundreds? of users\b/i, 'unverified user count'],
   ];
   for (const [key, text] of Object.entries(POSITIONING)) {
     for (const [pattern, what] of banned) {
@@ -168,8 +165,7 @@ test('the README opens with what firstpass is, who it is for, and where the clai
     [/\bguarantee|\bpass rates?\b|\bhigher score\b|\bscore (boost|increase)\b|\bimprove your score\b|\bpredicted score\b/i, 'a result'],
     [/#1\b|(?<![-\w])(best|only|leading)(?![-\w])|\bmost (accurate|realistic)\b/i, 'a rank among other products'],
     [/\bsimulat\w*|\breplicas?\b|\bclones?\b|\bmock\b|\bquiz(zes)?\b/i, 'a word firstpass does not use for itself'],
-    // Three digits is the size of the bank, or a count of something else.
-    [/\d{3,}|\bthousands?\b|\bhundreds?\b|\bstudents (use|trust|love)\b|\btestimonial/i, 'a count or praise'],
+    [/\bstudents (use|trust|love)\b|\btestimonial/i, 'unsourced praise'],
     [/\buworld\b|\bamboss\b|\bkaplan\b|\btruelearn\b|\busmle-?rx\b|\bboards and beyond\b|\bpathoma\b|\bsketchy\b|\banki\b/i, 'another product by name'],
     // `![` opens a picture in Markdown.
     [/!(?![=\w(.[-])/, 'an exclamation mark'],
@@ -250,8 +246,8 @@ test('explanations are called in-depth, said where the site says what is in it, 
     assert.match(text, /in-depth explanations?/i, `${where} does not say firstpass has in-depth explanations`);
     // What one holds, in the order a student reads it.
     assert.match(text, /what (a|the) question is testing, why the right answer is right, and why each of the others is not/, where);
-    // And that they are still being added, said once and as a fact.
-    assert.match(text, /in reviewed batches/, `${where} does not say explanations are still being added`);
+    assert.match(text, /after each question or after the block/i, where + ' does not describe the study feedback choice');
+    assert.match(text, /In Exam Mode, answers and explanations open after the (full|whole) day ends/, where + ' does not give the exam feedback boundary');
     assert.doesNotMatch(text, /(every|each|all) (of the |of its )?questions?[^.]{0,60}explanation|explanations? (for|to|on|with) (every|each|all)\b|fully explained|complete explanations/i,
       `${where} says or suggests that every question has an explanation`);
   }

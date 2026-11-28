@@ -29,8 +29,7 @@
   //     the page. The driver's own list has gaps that look like accidents of
   //     its frames (its toolbar buttons do not count); they are not reproduced.
   //   - where it applies: only where the unauthorized-break guard already
-  //     applies, state.strictProctoring, which is Exam Mode. Study Mode and the
-  //     public sample are not watched.
+  //     applies, state.strictProctoring, which is Exam Mode.
   //   - the wording is this build's own. The driver's sentence is not copied.
   //   - no time is charged apart from the clocks, which keep running.
   var LIMIT_MS = 270000;

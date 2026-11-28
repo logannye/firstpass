@@ -133,7 +133,7 @@
 
   function currentStudyBlock() {
     var state = root.S1.state && root.S1.state.get();
-    return state && state.mode === "study" && state.blockId && state.blockStarted && !root.S1.sample ? state : null;
+    return state && state.mode === "study" && state.blockId && state.blockStarted ? state : null;
   }
 
   function helpMarkup() {
@@ -198,9 +198,7 @@
 
   // Where a finished Study Mode block is read again, one question at a time:
   // the review page of the site (app/dashboard/blocks/[id]). The address is
-  // the server's, from its answer to /end. Nothing here builds one, so the
-  // sample, which has no block on the server, has no review to link to. An
-  // address of any other shape is no address.
+  // the server's, from its answer to /end. Only accept the block review route.
   var REVIEW_ADDRESS = /^\/dashboard\/blocks\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
   function reviewAddress(result) {
     var at = result && result.review;
@@ -287,7 +285,7 @@
   }
 
   // The Study confirmation reflects the live responses in block order.
-  // The full exam and public sample retain the exam driver's prompts.
+  // The full exam retains the exam driver's prompts.
   function studyConfirmMarkup(kind) {
     if (kind !== "complete" && kind !== "incomplete") return null;
     var state = currentStudyBlock();
@@ -582,7 +580,7 @@
       ? '<p>You answered <strong>' + score.right + ' of ' + score.total + '</strong> correctly.</p>'
       : '<p>Your answers were saved, but the results could not be loaded. ' +
         'Nothing has been lost.</p>';
-    var review = score && !root.S1.sample ? reviewAddress(result) : null;
+    var review = score ? reviewAddress(result) : null;
     var summary = review ? summaryAddress(result, currentState.blockId) : null;
     panel.className = review ? "studyBlockResult" : "";
     panel.innerHTML = review ? studyResultMarkup(score, result, review, currentState) :

@@ -23,8 +23,8 @@ function denied(body, pattern) { const r = query(`begin;${body}rollback;`); asse
 
 const user = '00000000-0000-4000-8000-000000000081', other = '00000000-0000-4000-8000-000000000082';
 const racer = '00000000-0000-4000-8000-000000000083', run = '00000000-0000-4000-8000-000000000084';
-const TERMS = 'firstpass-renewing-step1-v1', ONE_TERMS = 'firstpass-one-payment-step1-v1';
-const PLAN = { monthly: [900, 'price_renewmonthly'], annual: [8900, 'price_renewannual'] };
+const TERMS = 'firstpass-renewing-step1-v2', ONE_TERMS = 'firstpass-one-payment-step1-v1';
+const PLAN = { monthly: [900, 'price_renewmonthly'], annual: [9900, 'price_renewannual'] };
 const account = `insert into auth.users(id) values ('${user}'), ('${other}');`;
 const reserve = (who = user, plan = 'monthly') => `select reserve_billing_renewing('${who}','${plan}','${TERMS}',${PLAN[plan][0]},'${PLAN[plan][1]}');`;
 const attempt = (who = user) => `(select attempt from billing_renewing_subscriptions where user_id='${who}' order by created_at desc limit 1)`;
@@ -102,6 +102,21 @@ test('the reservation records exactly what was agreed, for either plan, and leas
   }
   denied(`${account}select reserve_billing_renewing('${user}','monthly','${TERMS}',0,'price_renewmonthly');`, /amount_cents/);
   denied(`${account}select reserve_billing_renewing('${user}','monthly','${TERMS}',900,'prod_notaprice');`, /price_id/);
+});
+
+test('annual price is bound to consent across the cutover and existing attempts keep their price', { skip }, () => {
+  const prior = 'firstpass-renewing-step1-v1';
+  const annual = (version, amount, priceId) =>
+    `select reserve_billing_renewing('${user}','annual','${version}',${amount},'${priceId}');`;
+  const legacy = annual(prior, 8900, 'price_legacyannual');
+  const current = annual(TERMS, 9900, 'price_renewannual');
+  const priorRow = JSON.parse(last(`begin;${account}${legacy}${current}rollback;`));
+  assert.equal(priorRow.created, false);
+  assert.deepEqual([priorRow.purchase.terms_version, priorRow.purchase.amount_cents, priorRow.purchase.price_id],
+    [prior, 8900, 'price_legacyannual']);
+  for (const [version, amount] of [[prior, 9900], [TERMS, 8900], ['unknown', 9900]]) {
+    denied(`${account}${annual(version, amount, 'price_annual')}`, /billing_renewing_plan_amount_cents_for_terms/);
+  }
 });
 
 test('one attempt at a time: a second reservation returns the first, whichever plan it names', { skip }, () => {

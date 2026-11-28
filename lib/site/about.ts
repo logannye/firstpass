@@ -11,8 +11,7 @@ export const ABOUT = {
   title: 'About firstpass | USMLE Step 1 test-day rehearsal',
   absoluteTitle: true,
   description:
-    'What firstpass is, who it is for, what it costs and who runs it: an independent practice tool ' +
-    'that rehearses USMLE Step 1 test day on the same screen and clock.',
+    'An independent practice tool for medical students. Learn how to study by organ system during a course and rehearse the full USMLE Step 1 test day.',
   // The page's own heading, and its name in its structured data.
   heading: 'About firstpass',
   // The step below the site in a breadcrumb, and the footer's link.

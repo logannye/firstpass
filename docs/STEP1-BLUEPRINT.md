@@ -1462,24 +1462,6 @@ The following notes describe the bank at 684. `docs/BANK-AUDIT.md` contains the 
   not a step of this process: by his decision of 2026-11-14, neither merging
   a batch nor loading it into the live database waits for it. What he has
   read is not recorded here.
-- **The public sample block has five questions of its own**
-  (`data/sample-items.js`, served at `/sample` with no account). They are not
-  in the bank and are not counted above; `test/unit/sample.test.mjs` fails if
-  one shares an id, a stem or an opening with a bank item. One question each
-  on immunology, renal pharmacology, biostatistics, communication and
-  biochemistry, with five different keyed letters. They had the bank's blind
-  read, five times: all five as written (5 of 5 keys agreed), the three
-  changed (3 of 3), all five again by a new reader (5 of 5), the three changed
-  after that (3 of 3), and the one changed after that (1 of 1). Every reader
-  landed on every key, and the last three readings, which were asked for it
-  question by question, found no second defensible answer. What the readers
-  did find was two cues, one now closed and one recorded: the table of changes could be
-  narrowed by taking the commoner word in a column (its six rows now read
-  three Decreased and three Increased in every column, and the unit test holds
-  that), and in the communication question the key is the only open,
-  non-judgmental response. The last reader called that a property of the
-  question type on the real exam and not a defect of this one; it stands. As
-  with the bank, the readers were automated, not physicians.
 
 ## 11. Outside content guides
 

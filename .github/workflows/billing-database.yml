@@ -53,6 +53,7 @@ jobs:
           createdb --host=127.0.0.1 --username=postgres firstpass_billing_health_test
           createdb --host=127.0.0.1 --username=postgres firstpass_one_payment_test
           createdb --host=127.0.0.1 --username=postgres firstpass_renewing_test
+          createdb --host=127.0.0.1 --username=postgres firstpass_annual_referrals_test
       - name: Durable cap recovery
         env:
           FIRSTPASS_CAP_TEST_DATABASE_URL: postgresql://postgres:test-only@127.0.0.1:5432/firstpass_cap_recovery_test
@@ -73,3 +74,7 @@ jobs:
         env:
           FIRSTPASS_RENEWING_TEST_DATABASE_URL: postgresql://postgres:test-only@127.0.0.1:5432/firstpass_renewing_test
         run: node --test test/database/renewing.test.mjs
+      - name: Annual referral eligibility and ten-slot payout ledger
+        env:
+          FIRSTPASS_ANNUAL_REFERRALS_TEST_DATABASE_URL: postgresql://postgres:test-only@127.0.0.1:5432/firstpass_annual_referrals_test
+        run: node --test test/database/annual-referrals.test.mjs

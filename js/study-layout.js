@@ -102,7 +102,7 @@
   }
 
   function mount(closeSettingsMenu) {
-    if (root.S1.sample || viewport) return;
+    if (viewport) return;
     viewport = root.matchMedia("(max-width: 1023px)");
     closeSettings = closeSettingsMenu;
     var icons = root.S1.icons;

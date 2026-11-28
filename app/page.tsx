@@ -106,18 +106,12 @@ export default function Home() {
           <div className="mt-14 sm:mt-20">
             <ExamPreview />
             <p className="mt-4 max-w-[70ch] text-sm leading-relaxed text-muted">
-              This is the exam screen, working. Choose an answer, strike one out, or mark the question. To use
-              the whole screen with the clock running,{' '}
-              {/* A plain link: /sample is the exam shell, served by a route
-                  handler, and not a page the router can move to. */}
-              <a href="/sample" className={inlineLink}>take a five-question sample block</a>
-              . It needs no account.
+              The practice interface uses the exam’s measured layout. Choose an answer, strike one out, or mark the question.
             </p>
             {/* Phones only. The exam shell has one layout, the exam's own,
                 and a phone held upright shows it very small. */}
             <p className="mt-2 max-w-[46ch] text-sm leading-relaxed text-muted sm:hidden">
-              The sample block opens the full exam screen, which is sized for a laptop like the exam itself.
-              On a phone, turn it sideways.
+              The full exam interface is sized for a laptop. On a phone, turn it sideways.
             </p>
           </div>
         </section>
@@ -182,15 +176,17 @@ export default function Home() {
                   <Link href={GUIDES.changes2026.path} className={inlineLink}>{GUIDES.changes2026.link}</Link>
                   <Link href={GUIDES.fullRehearsal.path} className={inlineLink}>{GUIDES.fullRehearsal.link}</Link>
                 </p>
-                {billingOffersLive() && <p className="mt-3 text-sm leading-relaxed text-muted">Full exam days require <Link href="/pricing" className="font-semibold text-chrome underline underline-offset-4">full access</Link>.</p>}
+                {billingLive() && <p className="mt-3 text-sm leading-relaxed text-muted">Full exam days require {billingOffersLive()
+                  ? <Link href="/pricing" className="font-semibold text-chrome underline underline-offset-4">full access</Link> : 'full access'}.</p>}
                 <div className="mt-8"><DayRuler /></div>
               </div>
 
               <div>
                 <h3 className="text-xl font-semibold text-ink">Study block</h3>
                 <p className="mt-2 max-w-[46ch] leading-relaxed text-muted">
-                  One timed block at exam pace, on the same screen. End it to see your score and the answer
-                  key.
+                  Practice the organ system or subject you’re covering in class, or choose a mixed block.
+                  See feedback after each question or save it until the end. Every finished block has a score and answer key.
+                  {billingLive() && <> The free plan includes 100 study questions a week.</>}
                 </p>
                 <table className="mt-8 w-full border-collapse text-left">
                   <thead className="sr-only"><tr><th>Block length</th><th>Time allowed</th></tr></thead>
@@ -231,10 +227,10 @@ export default function Home() {
           <div className="mx-auto flex max-w-6xl flex-col items-start gap-8 px-5 py-20 sm:px-8 lg:flex-row lg:items-end lg:justify-between lg:py-24">
             <div>
               <h2 className="font-display text-[2.25rem] font-medium leading-[1.08] tracking-[-0.015em] sm:text-5xl">
-                Walk in having done this before.
+                Start your next practice block.
               </h2>
               <p className="mt-4 max-w-[52ch] text-lg leading-relaxed text-white/80">
-                <ForViewer signedIn={SIGNED_IN.nextBlock} signedOut="Create an account and take your first block today." />
+                <ForViewer signedIn={SIGNED_IN.nextBlock} signedOut="Choose an organ system or subject and start practicing today." />
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
@@ -244,9 +240,6 @@ export default function Home() {
                   <Link href="/signup" className={onChromeButton}>
                     Create account
                   </Link>
-                  <a href="/sample" className="whitespace-nowrap text-base font-semibold text-white underline underline-offset-4 hover:text-white/80">
-                    Try a sample block
-                  </a>
                 </>}
               />
             </div>

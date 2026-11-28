@@ -1,6 +1,7 @@
 import { cookies } from 'next/headers';
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
+import { SIGNUP_REFERRAL_COOKIE, signupReferralPath } from '@/lib/site/referral-path';
 import { RESET_COOKIE, afterEmailLink } from '@/lib/site/reset';
 
 // Where the links in Supabase's own default emails land: they arrive as
@@ -43,5 +44,11 @@ export async function GET(request: Request) {
   // not open leaves it: the reset page is still "Check your email", where a
   // newer email may be waiting and "Send a new link" is one press away.
   if (opened) jar.delete(RESET_COOKIE);
+  const invite = signupReferralPath(jar.get(SIGNUP_REFERRAL_COOKIE)?.value);
+  if (invite && !asked && !reset) {
+    if (opened) jar.delete(SIGNUP_REFERRAL_COOKIE);
+    const dest = opened ? invite : '/login?error=link&next=' + encodeURIComponent(invite);
+    return NextResponse.redirect(origin + dest);
+  }
   return NextResponse.redirect(`${origin}${afterEmailLink({ opened, reset, asked })}`);
 }

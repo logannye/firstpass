@@ -170,20 +170,14 @@ const sections: GuideSection[] = [
         </p>
         <h3>firstpass</h3>
         <p>
-          firstpass runs the current format. A study block is 20 questions in 30 minutes, on the same
-          screen. Exam day is the whole of it: the five-minute tutorial, fourteen 30-minute blocks, 55
+          firstpass runs the current format. Choose a 20-question study block to practice the new
+          30-minute pace on the same screen. Exam day is the whole of it: the five-minute tutorial, fourteen 30-minute blocks, 55
           minutes of break time that grows when you finish early, and eight hours on the clock.
-          {billingOffersLive() && <> Full exam days require <Link href="/pricing">full access</Link>.</>}
+          {billingLive() && <> Full exam days require {billingOffersLive() ? <Link href="/pricing">full access</Link> : 'full access'}.</>}
         </p>
         <p>
           How to take the whole day once before it counts:{' '}
           <Link href={GUIDES.fullRehearsal.path}>a full rehearsal, step by step</Link>.
-        </p>
-        <p>
-          To try the screen before anything else, the five-question{' '}
-          {/* A plain link: /sample is the exam shell, served by a route
-              handler, and not a page the router can move to. */}
-          <a href="/sample">sample block</a> needs no account.
         </p>
       </>
     ),

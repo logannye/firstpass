@@ -145,7 +145,6 @@
       S1.studyLayout.focusQuestion(focusStem);
     }
     // How the block is taken (js/activity.js): last, and it cannot throw.
-    // The sample does not load it.
     if (S1.activity) S1.activity.moved();
   }
 
@@ -580,7 +579,7 @@
   // screen after a block, the reader is still someone who came to study.
   var studyAskedFor = sizeAskedFor !== null || /[?&]start=study(?:&|$)/.test(addressQuery);
   var launchParams = new URLSearchParams(addressQuery);
-  var hasReportTopic = (launchParams.has("system") || launchParams.has("discipline")) && !S1.sample;
+  var hasReportTopic = launchParams.has("system") || launchParams.has("discipline");
   var reportFocus = null;
   if (hasReportTopic) {
     var topicField = launchParams.has("system") ? "system" : "discipline";
@@ -598,7 +597,6 @@
   // A plain URL only chooses a size. The dashboard writes a tab-local intent
   // on an actual activation, and the exam consumes it before any network wait.
   function takeQuickStudyIntent() {
-    if (S1.sample) return false;
     try {
       var key = "firstpass.quick-study";
       var requested = root.sessionStorage.getItem(key);
@@ -639,7 +637,7 @@
     var first = el.querySelector && (el.querySelector(order[0]) || el.querySelector(order[1]));
     if (!first || !first.focus) return;
     var title = el.querySelector(".launchTitle");
-    if (!title) { first.focus(); return; } // The public sample has its own launcher.
+    if (!title) { first.focus(); return; }
     el.scrollTop = 0;
     var viewport = el.getBoundingClientRect();
     var action = first.getBoundingClientRect();
@@ -733,7 +731,6 @@
       return { kind: "study" };
     }
     if (S1.api.resumeWork) return S1.api.resumeWork().then(install).catch(function () { return "unreachable"; });
-    // The public sample keeps its own local adapter.
     var sessionRequest = S1.api.activeExamSession ? S1.api.activeExamSession() : Promise.resolve({});
     return sessionRequest.then(function (result) {
       return result && result.session ? install(result) : S1.api.activeBlock().then(install);
@@ -1136,7 +1133,7 @@
 
     // Replace the finished exam screen with the owner's saved results. Back
     // from a question and Reload both return to the receipt without grading
-    // again. A sample or an older grade response uses its local result panel.
+    // again. An older grade response uses the local result panel.
     document.addEventListener("s1:blockended", function (event) {
       if (S1.studyLayout) S1.studyLayout.setSession(null);
       closeTransientTools();

@@ -69,8 +69,8 @@ test('a visitor is shown the sign-up form and the way to sign in, as before', ()
   assert.doesNotMatch(html, new RegExp(SIGNED_IN.welcome));
   assert.doesNotMatch(html, /href="\/dashboard"/);
   const closing = band(html);
-  assert.match(closing, /Create an account and take your first block today\./);
-  assert.deepEqual(links(closing), [['/signup', 'Create account'], ['/sample', 'Try a sample block']]);
+  assert.match(closing, /Choose an organ system or subject and start practicing today\./);
+  assert.deepEqual(links(closing), [['/signup', 'Create account']]);
 });
 
 test('a signed-in reader is shown a card that says so and leads to the dashboard, and no form', () => {
@@ -105,7 +105,7 @@ test('the page still says what firstpass is to a reader who is signed in', () =>
 test('the landing page ends at the dashboard for a signed-in reader', () => {
   reader = { id: 'u1', email: EMAIL };
   const closing = band(home());
-  assert.match(closing, /Walk in having done this before\./);
+  assert.match(closing, /Start your next practice block\./);
   assert.match(closing, new RegExp(SIGNED_IN.nextBlock));
   assert.doesNotMatch(closing, /Create an account/);
   assert.deepEqual(links(closing), [['/dashboard', SIGNED_IN.go]]);

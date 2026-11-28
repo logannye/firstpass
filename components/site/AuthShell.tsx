@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { PRACTICE_QUESTIONS } from '@/lib/site/product-facts';
 import { Disclaimer } from './SiteChrome';
 import { Wordmark } from './Wordmark';
 
@@ -38,16 +39,16 @@ export function AuthShell({ title, lead, children, footer }: {
         </p>
         <dl className="grid gap-6 border-t border-white/25 pt-8 text-white/80">
           <div>
-            <dt className="text-lg font-semibold text-white">The same screen</dt>
-            <dd className="mt-1 leading-relaxed">The question list, the clock, lab values, the calculator and strikeout, each where it will be on test day.</dd>
+            <dt className="text-lg font-semibold text-white">{PRACTICE_QUESTIONS} original Step 1 questions</dt>
+            <dd className="mt-1 leading-relaxed">Practice with mixed blocks or focus on the organ system or subject you’re studying.</dd>
           </div>
           <div>
-            <dt className="text-lg font-semibold text-white">The same day</dt>
-            <dd className="mt-1 leading-relaxed">Fourteen timed blocks and 55 minutes of break, eight hours on the clock.</dd>
+            <dt className="text-lg font-semibold text-white">Pixel-matched exam screen</dt>
+            <dd className="mt-1 leading-relaxed">The question list, clock, lab values, calculator and strikeout are where you’ll find them on test day.</dd>
           </div>
           <div>
-            <dt className="text-lg font-semibold text-white">Original questions</dt>
-            <dd className="mt-1 leading-relaxed">Clinical vignettes weighted to the published Step 1 content outline.</dd>
+            <dt className="text-lg font-semibold text-white">The eight-hour rehearsal</dt>
+            <dd className="mt-1 leading-relaxed">Fourteen timed blocks and 55 minutes of break.</dd>
           </div>
         </dl>
       </aside>

@@ -5,6 +5,7 @@ import { AuthShell } from '@/components/site/AuthShell';
 import { FullAccessPurchase, OnePaymentPurchase, RenewingPurchase } from '@/app/dashboard/PlanActions';
 import { planFor } from '@/lib/billing/membership';
 import { billingLive, billingOffersLive } from '@/lib/billing/runtime';
+import { fullAccessLead } from '@/lib/site/pricing-copy';
 import { serviceClient } from '@/lib/exam/db';
 import { createClient } from '@/lib/supabase/server';
 
@@ -49,7 +50,7 @@ export default async function FullAccess() {
     <AuthShell
       title="Full access"
       lead={plan.offer === 'renewing'
-        ? 'Study blocks with no weekly allowance, and the full exam day.'
+        ? fullAccessLead
         : 'The full exam day and its report, and study blocks without the weekly allowance.'}
       footer={<>Not today? <Link href="/dashboard" className="font-semibold text-chrome underline-offset-4 hover:underline">Back to your dashboard</Link></>}
     >

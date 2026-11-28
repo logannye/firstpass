@@ -12,7 +12,7 @@ import { questionHash, approvedParts, textOf } from '../../lib/exam/explanations
 import { validateManifest, loadExplanations } from '../../tools/approved-explanations.mjs';
 import { loadBank } from '../../tools/right-answers.mjs';
 import { validateDrafts, approveDrafts, sheetOf, loadDrafts, LAST_BOOK_PAGE } from '../../tools/draft-explanations.mjs';
-import { resolveAsset, resolveSampleAsset } from '../../lib/exam-assets.ts';
+import { resolveAsset } from '../../lib/exam-assets.ts';
 
 const question = (id = 'fixture') => ({
   id, system: 'cardiovascular', stem: 'Fixture <b>question</b>', answer: 'B',
@@ -125,7 +125,6 @@ test('the sheet shows each draft with its question, its key and its pages, and r
 
 test('the drafts file is not a file the site serves, signed in or not', () => {
   assert.equal(resolveAsset(['data', 'draft-explanations.json']), null);
-  assert.equal(resolveSampleAsset(['data', 'draft-explanations.json']), null);
 });
 
 function unqualifiedPageReference(text, citeAs) {

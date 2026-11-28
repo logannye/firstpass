@@ -142,9 +142,9 @@ test('SignOut is the form the dashboard uses: a POST to /auth/signout with one b
   assert.match(html, new RegExp(`<button type="submit" class="k">${SIGNED_IN.signOut}</button>`));
 });
 
-test('a guide ends at the sample block and account creation for a visitor', () => {
+test('a guide ends at account creation for a visitor', () => {
   const closing = band(guide());
-  assert.deepEqual(links(closing), [['/sample', 'Try a sample block'], ['/signup', 'Create account']]);
+  assert.deepEqual(links(closing), [['/signup', 'Create account']]);
   assert.match(closing, /The closing words for a visitor\./);
   assert.doesNotMatch(closing, new RegExp(SIGNED_IN.nextBlock));
 });

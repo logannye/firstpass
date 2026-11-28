@@ -58,8 +58,7 @@
    capture: there, the only way off this screen is to begin. It takes the 56px
    the sheet leaves above its title and gives the sheet none, so the title is
    where it was: 56px down, measured before and after at 1280, 1000 and 375px.
-   It shares the title's left edge and colour. The sample's start screen has
-   no such line and keeps the sheet's own 56px. */
+   It shares the title's left edge and colour. */
 .launchHome {
   box-sizing: border-box; height: 56px; max-width: 1024px;
   margin: 0 auto; padding: 18px 0 0; font-size: .9em;
@@ -73,15 +72,12 @@ html.white-on-black .launchHome a:focus-visible { outline-color: #fff; }
 
 /* The line at the top of the exam's start screen is its title: the page's
    one <h1>, in the section headings' colour and a step larger than they are.
-   It keeps the left edge the instruction block has in the capture.
-   .launchLead is the public sample's opening sentence (js/sample.js), which
-   is a sentence and stays one. */
+   It keeps the left edge the instruction block has in the capture. */
 .launchTitle {
   color: #283294; font-weight: bold; font-size: 1.375em; line-height: 1.25;
   margin: 0 0 6px;
 }
 html.white-on-black .launchTitle { color: var(--dark-accent); }
-.launchLead { font-weight: bold; margin: 0 0 4px; }
 .launchSheet hr {
   border: 0; border-top: 1px solid #3852a4; margin: 22px 0;
 }
@@ -106,7 +102,7 @@ html.white-on-black .launchHeading { color: var(--dark-accent); }
 }
 .launchExam p { max-width: 64ch; margin: 8px auto 12px; }
 /* At larger text sizes, the format sentence needs more room inside the
-   framed Exam section. The sample and the Study panel keep their original widths. */
+   framed Exam section. The Study panel keeps its original width. */
 .launchExam:has(> .launchExamFormat) { max-width: max(740px, 41em); font-size: medium; }
 .launchExam .launchExamFormat { max-width: none; text-wrap: balance; }
 .launchFacts {

@@ -201,8 +201,8 @@ export function OnePaymentPurchase() {
 // test/unit/renewing-screens.test.mjs holds the two together.
 const RENEWING_CHOICES: readonly RenewingPlan[] = ['monthly', 'annual'];
 
-export function RenewingPurchase() {
-  const [plan, setPlan] = useState<RenewingPlan>('monthly');
+export function RenewingPurchase({ referralCode }: { referralCode?: string } = {}) {
+  const [plan, setPlan] = useState<RenewingPlan>(referralCode ? 'annual' : 'monthly');
   const [pending, setPending] = useState(false);
   const [problem, setProblem] = useState('');
 
@@ -211,7 +211,7 @@ export function RenewingPurchase() {
     setProblem('');
     setPending(true);
     try {
-      const result = await billingRequest('renewing', { termsAccepted: true, termsVersion: RENEWING_TERMS_VERSION, plan });
+      const result = await billingRequest('renewing', { termsAccepted: true, termsVersion: RENEWING_TERMS_VERSION, plan, ...(referralCode && { referralCode, usReferralEligible: true }) });
       // `settled`: a payment already made on an earlier page has just been
       // confirmed, so there is nothing to pay and the dashboard shows the
       // plan. Either way the button is held until the browser has left, so a
@@ -226,9 +226,9 @@ export function RenewingPurchase() {
   return (
     <div>
       <fieldset disabled={pending}>
-        <legend className="text-sm text-muted">Choose your plan</legend>
+        <legend className="text-sm text-muted">{referralCode ? 'Your referral plan' : 'Choose your plan'}</legend>
         <div className="mt-2 divide-y divide-rule rounded-md border border-rule">
-          {RENEWING_CHOICES.map(choice => (
+          {(referralCode ? ['annual'] as const : RENEWING_CHOICES).map(choice => (
             <label key={choice} className="flex cursor-pointer items-start gap-3 px-4 py-3">
               <input type="radio" name="renewing-plan" value={choice} checked={plan === choice} onChange={() => setPlan(choice)}
                 className="mt-1 h-4 w-4 shrink-0 accent-chrome" />
@@ -241,6 +241,7 @@ export function RenewingPurchase() {
         </div>
       </fieldset>
       <p aria-live="polite" className="mt-4 font-semibold text-ink">{renewingRenewalLine(plan)}</p>
+      {referralCode && <p className="mt-3 text-sm leading-relaxed text-muted">By continuing to payment, you confirm you can receive a US PayPal or Venmo payout.</p>}
       <button type="button" disabled={pending} onClick={pay} className={`${button} ${primary} mt-6 w-full text-base`}>
         {pending ? 'Opening secure payment…' : 'Agree and continue to payment'}
       </button>

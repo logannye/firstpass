@@ -7,7 +7,7 @@
 // whose code is being typed, and /auth/callback reads it to know a link that
 // would not open was a reset asked for here. One hour, the life of the code.
 // (The link in Supabase's default email has less: LINK_LASTS, below.) It is
-// the one cookie the privacy policy says the site sets for itself, and
+// the reset cookie described in the privacy policy, and
 // test/unit/legal.test.mjs holds that.
 export const RESET_COOKIE = 'fp_reset';
 

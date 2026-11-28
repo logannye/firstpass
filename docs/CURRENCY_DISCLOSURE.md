@@ -282,6 +282,16 @@ seven changed screens were compared with the revision before this change and
 rendered the same markup, byte for byte, in every state tried. No sandbox or
 live purchase has been run with it.
 
+## Renewing plans (v2)
+
+New annual purchases are US$99 on signup and each year until cancelled.
+The monthly plan costs US$9. Both include tax. The plan picker displays both
+prices, and the selected plan's amount and billing interval appear in the
+agreement above Stripe Checkout. The consent recorded for this wording is
+`firstpass-renewing-step1-v2`. Existing annual subscribers who agreed to v1
+continue at US$89. The dashboard displays the amount saved for their plan.
+The exact v2 wording is exercised by `test/unit/renewing-screens.test.mjs`.
+
 ## Renewing plans (v1)
 
 Prepared November 17, 2026. **Live since November 18, 2026, 00:10 UTC**

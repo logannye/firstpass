@@ -3,7 +3,7 @@ import { LocalTime } from '@/components/site/LocalTime';
 import { LEGAL } from '@/lib/site/legal';
 import { CancelRenewal, ConfirmPayment, PlanAction, RefreshPlan } from './PlanActions';
 import type { PaymentState } from '@/lib/billing/membership';
-import { offerPriceSentence } from '@/lib/site/pricing-copy';
+import { offerPriceSentence, weeklyQuestionAllowance } from '@/lib/site/pricing-copy';
 
 export type PlanSummary = {
   full: boolean;
@@ -47,7 +47,7 @@ export function FullAccessPrompt({ offer }: { offer?: PlanSummary['offer'] }) {
       <p className="max-w-[60ch] leading-relaxed text-muted">
         <strong className="font-semibold text-ink">You are on the free plan.</strong>{' '}
         {offer === 'renewing'
-          ? 'Full access gives you study blocks with no weekly allowance, and the full exam day and its report.'
+          ? `You can practice ${weeklyQuestionAllowance}. Full access lifts that limit and adds the eight-hour Step 1 rehearsal with a report by block and subject.`
           : 'Full access opens the full exam day and its report, and study blocks without the weekly allowance.'}{' '}
         {offerPriceSentence(offer)}
       </p>

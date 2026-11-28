@@ -5,7 +5,7 @@ import React from 'react';
 import * as jsx from 'react/jsx-runtime';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
-import { resolveAsset, resolveSampleAsset } from '../../lib/exam-assets.ts';
+import { resolveAsset } from '../../lib/exam-assets.ts';
 
 test('actual active/resumed item delivery strips explanation content and audit fields', async () => {
   const privateItem = { id:'q1', stem:'Fixture', options:[{label:'A',text:'First'}], answer:'A', explanation:{text:'PRIVATE',source:'PRIVATE'} };
@@ -25,9 +25,8 @@ test('actual active/resumed item delivery strips explanation content and audit f
   }
 });
 
-test('private explanation manifest is never a signed-in or sample asset',()=>{
+test('private explanation manifest is never an exam asset',()=>{
   assert.equal(resolveAsset(['data','approved-explanations.json']),null);
-  assert.equal(resolveSampleAsset(['data','approved-explanations.json']),null);
 });
 
 test('ending an Exam block during a running day never reads or returns keys or explanations', async()=>{

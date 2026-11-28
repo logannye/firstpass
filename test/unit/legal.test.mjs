@@ -95,7 +95,7 @@ test('"you can delete your account yourself from your dashboard" matches the cod
 test('Study notes and highlights are saved for review while Exam notes and struck choices stay local', () => {
   says(PRIVACY, /in Study Mode, the notes you write and the passages you highlight for your own question review/, 'saved Study annotations');
   says(PRIVACY, /The specific answers you strike out stay on your device/, 'strikeout contents are local');
-  says(PRIVACY, /In Exam Mode and the public sample, the contents of notes and highlights also stay on your device/, 'local-only modes');
+  says(PRIVACY, /In Exam Mode, the contents of notes and highlights also stay on your device/, 'local-only modes');
   says(PRIVACY, /Your account still holds your saved Study Mode notes and highlights with the corresponding block/, 'clearing a local copy leaves the saved record');
   // Two of the counts are of what is there (js/activity.js takes the size of
   // each list), not of how many times a tool was used. The page says which.

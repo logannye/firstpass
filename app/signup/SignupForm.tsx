@@ -36,7 +36,7 @@ export function SignupForm({ autoFocus = false, next }: { autoFocus?: boolean; n
         </p>
         <p className="mt-4 text-[0.9375rem] text-muted">
           Wrong address?{' '}
-          <a href="/signup" className="font-semibold text-chrome underline-offset-4 hover:underline">Start again</a>
+          <a href={next ? `/signup?next=${encodeURIComponent(next)}` : '/signup'} className="font-semibold text-chrome underline-offset-4 hover:underline">Start again</a>
         </p>
       </div>
     );

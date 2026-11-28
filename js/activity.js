@@ -16,8 +16,7 @@
   // ⚠️ NOTHING HERE MAY BREAK THE EXAM. Every function below is called from
   // the exam screen's own handlers, after they have done their work, and
   // every one swallows its own errors: a fault here costs a figure in a
-  // report, never an answer or a second of the clock. It is not loaded by
-  // the public sample (sample.html), which records nothing.
+  // report, never an answer or a second of the clock.
   //
   // The record is part of the block's state (S1.state.get().activity), so it
   // is saved, loaded and cleared with the block and survives a reload:
